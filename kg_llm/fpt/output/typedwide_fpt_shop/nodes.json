@@ -1,0 +1,50 @@
+[
+ {
+  "id": "fpt shop",
+  "name": "FPT Shop",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bán lẻ kỹ thuật số fpt",
+  "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cửa hàng fpt số 20 đông các",
+  "name": "Cửa hàng FPT số 20 Đông Các",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt shop chi nhánh số 8 láng hạ",
+  "name": "FPT Shop chi nhánh số 8 Láng Hạ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt shop số 1 kim đồng",
+  "name": "FPT Shop - Số 1 Kim Đồng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cao bằng",
+  "name": "Cao Bằng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "chi nhánh fpt shop tại linh đàm",
+  "name": "Chi nhánh FPT Shop tại Linh Đàm",
+  "aliases": [],
+  "attrs": {}
+ }
+]

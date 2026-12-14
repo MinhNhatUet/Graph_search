@@ -1,0 +1,648 @@
+[
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hoàng nam tiến thành viên hội đồng sáng lập nguyên ủy viên hđqt fpt nguyên chủ tịch fpt software nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "cardinal peak",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "năm 2023 fpt tiến hành 04 thương vụ m a và đầu tư chiến lược vào các intertec international cardinal peak aosis landing ai",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "partner_of",
+  "end": "microsoft",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "ngày 18 tháng 11 năm 2006 microsoft và fpt ký thoả thuận liên minh chiến lược",
+   "raw_predicates": [
+    "partner_of"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "subsidiary_of",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "đơn vị trực thuộc trường đại học fpt sendo vn",
+   "raw_predicates": [
+    "subsidiary_of"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "acquired",
+  "end": "giải pháp phần mềm fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 25 tháng 12 năm 2006 chủ tịch hđqt fpt đã ký quyết hợp nhất các hệ thống thông tin fpt giải pháp phần mềm fpt và trung tâm dịch vụ erp kể từ ngày 01 01 2007",
+   "raw_predicates": [
+    "acquired"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 3 năm 2019 fpt đã bổ nhiệm ông nguyễn văn khoa phó tổng giám đốc fpt kiêm tổng giám đốc hệ thống thông tin fpt đảm trách vị trí tổng giám đốc fpt thay thế ông bùi quang ngọc hết nhiệm kỳ",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "intel capital",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 24 tháng 10 năm 2006 fpt đã công bố quyết định phát hành thêm cổ phiếu cho hai nhà đầu tư chiến lược là quỹ đầu tư texas pacific group và intel capital",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "acquired",
+  "end": "trung tâm dịch vụ erp",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 25 tháng 12 năm 2006 chủ tịch hđqt fpt đã ký quyết hợp nhất các hệ thống thông tin fpt giải pháp phần mềm fpt và trung tâm dịch vụ erp kể từ ngày 01 01 2007",
+   "raw_predicates": [
+    "acquired"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 9 năm 2022 phó thủ tướng chính phủ singapore heng swee keat thăm fpt software đẩy mạnh hoạt động liên kết hợp tác giữa các doanh nghiệp khu vực tư nhân giữa việt nam và singapore",
+   "raw_predicates": [
+    "subsidiary_of"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 2 năm 2011 hội đồng quản trị fpt có nghị quyết bổ nhiệm ông trương đình anh làm tổng giám đốc thay thế cho ông nguyễn thành nam",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "đỗ cao bảo",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "đỗ cao bảo thành viên sáng lập ủy viên hđqt fpt nguyên phó tổng giám đốc fpt nguyên chủ tịch fpt is",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hoàng nam tiến thành viên hội đồng sáng lập nguyên ủy viên hđqt fpt nguyên chủ tịch fpt software nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt automotive",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 12 năm 2023 fpt thành lập fpt automotive chuyên về dịch vụ và sản phẩm phần mềm cho ngành công nghiệp ô tô",
+   "raw_predicates": [
+    "founded_by"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "trương đình anh thành viên hội đồng sáng lập nguyên tổng giám đốc fpt nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt digital",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt digital",
+   "raw_predicates": [
+    "subsidiary_of"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "quảng cáo fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 13 tháng 3 năm 2007 thành lập quảng cáo fpt và phần mềm châu á thái bình dương đặt tại singapore",
+   "raw_predicates": [
+    "founded_by"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "trương đình anh thành viên hội đồng sáng lập nguyên tổng giám đốc fpt nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "partner_of"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "tpg ventures",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "fpt nhận được một khoản đầu tư là 36 5 triệu usd thông qua quỹ đầu tư tpg ventures và intel capital",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "đặt trụ sở chính tại tòa nhà fpt số 10 phố phạm văn bạch phuờng cầu giấy thành phố hà nội với 7 thành viên và 3 liên kết",
+   "raw_predicates": [
+    "located_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "lts inc",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 10 năm 2022 fpt trở thành cổ đông chiến lược của lts inc",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "nguyễn thành nam thành viên sáng lập nguyên tổng giám đốc fpt nguyên chủ tịch fpt software",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "partner_of",
+  "end": "mila",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "tháng 6 năm 2020 fpt ký kết thỏa thuận hợp tác chiến lược với viện nghiên cứu trí tuệ nhân tạo hàng đầu thế giới mila mở ra cơ hội cọ xát nâng cao năng lực công nghệ cho cộng đồng công nghệ trẻ của việt nam",
+   "raw_predicates": [
+    "partner_of"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "landing ai",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "năm 2023 fpt tiến hành 04 thương vụ m a và đầu tư chiến lược vào các intertec international cardinal peak aosis landing ai",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "works_for",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "tháng 3 năm 2019 fpt đã bổ nhiệm ông nguyễn văn khoa phó tổng giám đốc fpt kiêm tổng giám đốc hệ thống thông tin fpt đảm trách vị trí tổng giám đốc fpt thay thế ông bùi quang ngọc hết nhiệm kỳ",
+   "raw_predicates": [
+    "works_for"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 24 tháng 12 năm 2008 fpt công bố quyết định bổ nhiệm tổng giám đốc mới là ông nguyễn thành nam thay ông trương gia bình",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 8 năm 2017 fpt chuyển nhượng 30 vốn tại bán lẻ kỹ thuật số fpt cho vina capital và dragon capital giảm tỷ lệ sở hữu của tại fpt retail xuống còn 55",
+   "raw_predicates": [
+    "owns"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "đinh tiến dũng",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "đinh tiến dũng nghệ sĩ diễn viên hài nổi tiếng với vai giáo sư cù trọng xoay trưởng ban văn hóa tinh thần fpt",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "aosis",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2023 fpt tiến hành 04 thương vụ m a và đầu tư chiến lược vào các intertec international cardinal peak aosis landing ai",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 31 tháng 7 năm 2013 hội đồng quản trị fpt fpt đã thông qua nghị quyết bổ nhiệm ông bùi quang ngọc tiến sĩ về cơ sở dữ liệu làm tổng giám đốc fpt thay thế ông trương đình anh",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "bán lẻ fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 1 tháng 1 năm 2007 fpt thành lập bán lẻ fpt với mô hình một thành viên",
+   "raw_predicates": [
+    "founded_by"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "texas pacific group",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 24 tháng 10 năm 2006 fpt đã công bố quyết định phát hành thêm cổ phiếu cho hai nhà đầu tư chiến lược là quỹ đầu tư texas pacific group và intel capital",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 24 tháng 12 năm 2008 fpt công bố quyết định bổ nhiệm tổng giám đốc mới là ông nguyễn thành nam thay ông trương gia bình",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "base vn",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "tháng 5 năm 2021 fpt đầu tư chiến lược vào nền tảng quản trị doanh nghiệp số 1 việt nam base vn thúc đẩy chuyển đổi số doanh nghiệp smes",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "intertec international",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "accepted",
+   "confidence": 0.6,
+   "evidence": "tháng 7 năm 2021 fpt mua intertec international doanh nghiệp cung cấp dịch vụ công nghệ thông tin có hơn 20 năm kinh nghiệm ở châu mỹ latinh",
+   "raw_predicates": [
+    "invests_in"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hoàng nam tiến thành viên hội đồng sáng lập nguyên ủy viên hđqt fpt nguyên chủ tịch fpt software nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "acquired",
+  "end": "hệ thống thông tin fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 25 tháng 12 năm 2006 chủ tịch hđqt fpt đã ký quyết hợp nhất các hệ thống thông tin fpt giải pháp phần mềm fpt và trung tâm dịch vụ erp kể từ ngày 01 01 2007",
+   "raw_predicates": [
+    "acquired"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt smart cloud",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt smart cloud",
+   "raw_predicates": [
+    "subsidiary_of"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương quý hải",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "trương quý hải nhạc sĩ nổi tiếng với bài hà nội vắng những cơn mưa nguyên chánh văn phòng đoàn thể fpt",
+   "raw_predicates": [
+    "holds_position"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ }
+]

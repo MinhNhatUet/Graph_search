@@ -1,0 +1,421 @@
+[
+ {
+  "start": "vinhomes",
+  "type": "develops",
+  "end": "vinhomes ocean park",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park (còn được gọi là Ocean City) là quần thể đô thị do Vinhomes, thành viên của Vingroup, phát triển tại phía đông thành phố Hà Nội và tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "vinhomes",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park (còn được gọi là Ocean City) là quần thể đô thị do Vinhomes, thành viên của Vingroup, phát triển tại phía đông thành phố Hà Nội và tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "vinhomes ocean park",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park (còn được gọi là Ocean City) là quần thể đô thị do Vinhomes, thành viên của Vingroup, phát triển tại phía đông thành phố Hà Nội và tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "vinhomes ocean park",
+  "type": "located_in",
+  "end": "hưng yên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park (còn được gọi là Ocean City) là quần thể đô thị do Vinhomes, thành viên của Vingroup, phát triển tại phía đông thành phố Hà Nội và tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 1",
+  "type": "part_of",
+  "end": "vinhomes ocean park",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Quần thể gồm ba khu đô thị thành phần: Vinhomes Ocean Park 1, 2 và 3, với tổng diện tích quy hoạch khoảng 1.200 ha."
+  }
+ },
+ {
+  "start": "vinhomes",
+  "type": "develops",
+  "end": "vinhomes ocean park 1",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park 1 được khởi công và phát triển đầu tiên từ năm 2018 tại huyện Gia Lâm, Hà Nội.",
+   "since": "2018"
+  }
+ },
+ {
+  "start": "vinhomes ocean park 1",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park 1 được khởi công và phát triển đầu tiên từ năm 2018 tại huyện Gia Lâm, Hà Nội."
+  }
+ },
+ {
+  "start": "vinhomes",
+  "type": "develops",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đến năm 2022, chủ đầu tư tiếp tục ra mắt Vinhomes Ocean Park 2 (tháng 4) và Vinhomes Ocean Park 3 (tháng 10) tại địa bàn tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "vinhomes",
+  "type": "develops",
+  "end": "vinhomes ocean park 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đến năm 2022, chủ đầu tư tiếp tục ra mắt Vinhomes Ocean Park 2 (tháng 4) và Vinhomes Ocean Park 3 (tháng 10) tại địa bàn tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 2",
+  "type": "located_in",
+  "end": "hưng yên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đến năm 2022, chủ đầu tư tiếp tục ra mắt Vinhomes Ocean Park 2 (tháng 4) và Vinhomes Ocean Park 3 (tháng 10) tại địa bàn tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 3",
+  "type": "located_in",
+  "end": "hưng yên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đến năm 2022, chủ đầu tư tiếp tục ra mắt Vinhomes Ocean Park 2 (tháng 4) và Vinhomes Ocean Park 3 (tháng 10) tại địa bàn tỉnh Hưng Yên."
+  }
+ },
+ {
+  "start": "masterise homes",
+  "type": "develops",
+  "end": "masteri waterfront",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Masteri Waterfront (do Masterise Homes phát triển)"
+  }
+ },
+ {
+  "start": "vinhomes ocean park 2 the empire",
+  "type": "located_in",
+  "end": "nghĩa trụ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park 2 – The Empire nằm tại xã Nghĩa Trụ, Hưng Yên, có diện tích khoảng 458 ha."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 2 the empire",
+  "type": "located_in",
+  "end": "hưng yên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park 2 – The Empire nằm tại xã Nghĩa Trụ, Hưng Yên, có diện tích khoảng 458 ha."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 2",
+  "type": "part_of",
+  "end": "ocean park",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Khu đô thị được giới thiệu ra thị trường năm 2022 như một hợp phần của chuỗi dự án Ocean Park."
+  }
+ },
+ {
+  "start": "viện dưỡng lão diên hồng cơ sở 6",
+  "type": "part_of",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 2 có các cơ sở cung cấp dịch vụ chăm sóc, an dưỡng dành cho người cao tuổi, trong đó có Viện dưỡng lão Diên Hồng cơ sở 6, Viện dưỡng lão VinMedtech và Trung tâm Dưỡng lão Tâm An."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 3 the crown",
+  "type": "located_in",
+  "end": "nghĩa trụ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park 3 – The Crown nằm tại xã Nghĩa Trụ và Như Quỳnh, tỉnh Hưng Yên, có diện tích quy hoạch khoảng 294 ha."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 3 the crown",
+  "type": "located_in",
+  "end": "như quỳnh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park 3 – The Crown nằm tại xã Nghĩa Trụ và Như Quỳnh, tỉnh Hưng Yên, có diện tích quy hoạch khoảng 294 ha."
+  }
+ },
+ {
+  "start": "vinhomes ocean park 3 the crown",
+  "type": "located_in",
+  "end": "hưng yên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinhomes Ocean Park 3 – The Crown nằm tại xã Nghĩa Trụ và Như Quỳnh, tỉnh Hưng Yên, có diện tích quy hoạch khoảng 294 ha."
+  }
+ },
+ {
+  "start": "vịnh xanh",
+  "type": "located_in",
+  "end": "sông bắc hưng hải",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vịnh Xanh: 748 căn nằm trải dọc theo sông Bắc Hưng Hải ở phía bắc dự án, thiết kế theo kiến trúc Hy Lạp tân cổ điển."
+  }
+ },
+ {
+  "start": "viện dưỡng lão diên hồng cơ sở 6",
+  "type": "branch_of",
+  "end": "viện dưỡng lão diên hồng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Viện dưỡng lão Diên Hồng cơ sở 6, Viện dưỡng lão VinMedtech và Trung tâm Dưỡng lão Tâm An."
+  }
+ },
+ {
+  "start": "hồ ngọc trai",
+  "type": "part_of",
+  "end": "vinhomes ocean park 1",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 1 có hồ Ngọc Trai, biển hồ nước mặn nhân tạo 6,1 ha, công viên, khu thể thao ngoài trời có máy tập, công viên BBQ bố trí điểm nướng, quảng trường cá voi, hồ San Hô, sân chơi trẻ em, bể bơi 4 mùa mái kính và ngoài trời, trung tâm thương mại Vincom Mega Mall Ocean Park."
+  }
+ },
+ {
+  "start": "vincom mega mall ocean park",
+  "type": "part_of",
+  "end": "vinhomes ocean park 1",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 1 có hồ Ngọc Trai, biển hồ nước mặn nhân tạo 6,1 ha, công viên, khu thể thao ngoài trời có máy tập, công viên BBQ bố trí điểm nướng, quảng trường cá voi, hồ San Hô, sân chơi trẻ em, bể bơi 4 mùa mái kính và ngoài trời, trung tâm thương mại Vincom Mega Mall Ocean Park."
+  }
+ },
+ {
+  "start": "empire park",
+  "type": "part_of",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 2 có công viên tạo sóng VinWonders Wave Park, các công viên nội khu (Empire Park) và khu thương mại Vincom Mega Mall Ocean Park 2, giải trí, trục đường Kingdom Avenue, The K-Town."
+  }
+ },
+ {
+  "start": "vincom mega mall ocean park 2",
+  "type": "part_of",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 2 có công viên tạo sóng VinWonders Wave Park, các công viên nội khu (Empire Park) và khu thương mại Vincom Mega Mall Ocean Park 2, giải trí, trục đường Kingdom Avenue, The K-Town."
+  }
+ },
+ {
+  "start": "kingdom avenue",
+  "type": "part_of",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 2 có công viên tạo sóng VinWonders Wave Park, các công viên nội khu (Empire Park) và khu thương mại Vincom Mega Mall Ocean Park 2, giải trí, trục đường Kingdom Avenue, The K-Town."
+  }
+ },
+ {
+  "start": "the k town",
+  "type": "part_of",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 2 có công viên tạo sóng VinWonders Wave Park, các công viên nội khu (Empire Park) và khu thương mại Vincom Mega Mall Ocean Park 2, giải trí, trục đường Kingdom Avenue, The K-Town."
+  }
+ },
+ {
+  "start": "royal wave park",
+  "type": "part_of",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Đến tháng 4 năm 2023, tại Vinhomes Ocean Park 2, VietKings xác lập hai kỷ lục Việt Nam cho Royal Wave Park (\"Tổ hợp hồ nước mặn tạo sóng nhân tạo có diện tích lớn nhất Việt Nam\") và hồ Laguna (\"Hồ nước mặn nhân tạo lớn nhất Việt Nam\");"
+  }
+ },
+ {
+  "start": "hồ laguna",
+  "type": "part_of",
+  "end": "vinhomes ocean park 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Đến tháng 4 năm 2023, tại Vinhomes Ocean Park 2, VietKings xác lập hai kỷ lục Việt Nam cho Royal Wave Park (\"Tổ hợp hồ nước mặn tạo sóng nhân tạo có diện tích lớn nhất Việt Nam\") và hồ Laguna (\"Hồ nước mặn nhân tạo lớn nhất Việt Nam\");"
+  }
+ },
+ {
+  "start": "vinwonders water park",
+  "type": "part_of",
+  "end": "vinhomes ocean park 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 3 có công viên nước VinWonders Water Park cùng các hạng mục hồ bơi, công viên và khu thể thao, hồ nước mặn nhân tạo Tropical Lagoon, bể bơi bốn mùa Four Seasons, vịnh trượt nước Aqua Bay, Quảng trường sự kiện Marina Square, Mega Grand World."
+  }
+ },
+ {
+  "start": "tropical lagoon",
+  "type": "part_of",
+  "end": "vinhomes ocean park 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 3 có công viên nước VinWonders Water Park cùng các hạng mục hồ bơi, công viên và khu thể thao, hồ nước mặn nhân tạo Tropical Lagoon, bể bơi bốn mùa Four Seasons, vịnh trượt nước Aqua Bay, Quảng trường sự kiện Marina Square, Mega Grand World."
+  }
+ },
+ {
+  "start": "four seasons",
+  "type": "part_of",
+  "end": "vinhomes ocean park 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 3 có công viên nước VinWonders Water Park cùng các hạng mục hồ bơi, công viên và khu thể thao, hồ nước mặn nhân tạo Tropical Lagoon, bể bơi bốn mùa Four Seasons, vịnh trượt nước Aqua Bay, Quảng trường sự kiện Marina Square, Mega Grand World."
+  }
+ },
+ {
+  "start": "aqua bay",
+  "type": "part_of",
+  "end": "vinhomes ocean park 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 3 có công viên nước VinWonders Water Park cùng các hạng mục hồ bơi, công viên và khu thể thao, hồ nước mặn nhân tạo Tropical Lagoon, bể bơi bốn mùa Four Seasons, vịnh trượt nước Aqua Bay, Quảng trường sự kiện Marina Square, Mega Grand World."
+  }
+ },
+ {
+  "start": "marina square",
+  "type": "part_of",
+  "end": "vinhomes ocean park 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 3 có công viên nước VinWonders Water Park cùng các hạng mục hồ bơi, công viên và khu thể thao, hồ nước mặn nhân tạo Tropical Lagoon, bể bơi bốn mùa Four Seasons, vịnh trượt nước Aqua Bay, Quảng trường sự kiện Marina Square, Mega Grand World."
+  }
+ },
+ {
+  "start": "mega grand world",
+  "type": "part_of",
+  "end": "vinhomes ocean park 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinhomes Ocean Park 3 có công viên nước VinWonders Water Park cùng các hạng mục hồ bơi, công viên và khu thể thao, hồ nước mặn nhân tạo Tropical Lagoon, bể bơi bốn mùa Four Seasons, vịnh trượt nước Aqua Bay, Quảng trường sự kiện Marina Square, Mega Grand World."
+  }
+ },
+ {
+  "start": "lotte center hà nội",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Lotte Center Hà Nội – tổ hợp thương mại và dịch vụ quy mô lớn tại khu vực nội đô Hà Nội"
+  }
+ },
+ {
+  "start": "ecopark",
+  "type": "located_in",
+  "end": "văn giang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ecopark – khu đô thị sinh thái lân cận tại huyện Văn Giang, tỉnh Hưng Yên"
+  }
+ },
+ {
+  "start": "ecopark",
+  "type": "located_in",
+  "end": "hưng yên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ecopark – khu đô thị sinh thái lân cận tại huyện Văn Giang, tỉnh Hưng Yên"
+  }
+ }
+]

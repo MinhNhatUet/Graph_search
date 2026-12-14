@@ -1,0 +1,10 @@
+[
+ {
+  "attributes": [],
+  "evidence": "Sen Do Joint Stock Company is a Vietnamese e-commerce retailer and online commerce platform. It is a subsidiary of Vietnamese software conglomerate FPT Corporation.",
+  "object": "FPT Corporation",
+  "predicate": "subsidiary_of",
+  "subject": "Sen Do Joint Stock Company",
+  "chunk": 0
+ }
+]

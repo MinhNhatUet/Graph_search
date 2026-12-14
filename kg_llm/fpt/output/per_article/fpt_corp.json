@@ -1,0 +1,519 @@
+{
+  "entities": [
+    "Những ngọn nến trong đêm",
+    "Công ty Cổ phần Dịch vụ Trực tuyến FPT (FPT Online)",
+    "Cardinal Peak",
+    "FPT",
+    "Intellinet Consulting",
+    "Hà Nội",
+    "Trương Đình Anh",
+    "Trương Quý Hải",
+    "Synnex",
+    "Công ty TNHH FPT Smart Cloud (FPT Smart Cloud)",
+    "New York",
+    "QS",
+    "Công ty TNHH Đầu tư FPT (FPT Investment)",
+    "Intertec International",
+    "Công ty Cổ phần Synnex FPT (Synnex FPT)",
+    "Nhật Bản",
+    "Heng Swee Keat",
+    "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+    "Slovakia",
+    "Giáo sư Cù Trọng Xoay",
+    "Sendo.vn",
+    "RWE",
+    "FPT School",
+    "Dragon Capital",
+    "Nguyễn Thành Nam",
+    "Giải thưởng Chuyển đổi số Việt Nam",
+    "Intel Capital",
+    "Đinh Tiến Dũng",
+    "FPT Shop",
+    "FPT eCovax",
+    "AsiaMoney",
+    "Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh (HoSE)",
+    "Trung tâm Dịch vụ ERP (FES)",
+    "Global CSR & ESG Summit and Awards 2023",
+    "VioEdu",
+    "Silvaco",
+    "Việt Nam",
+    "Công ty Cổ phần Quảng cáo FPT (FPT Promo JSC)",
+    "Hoàng Nam Tiến",
+    "FPT Software",
+    "Copenhagen",
+    "Vina Capital",
+    "IAOP",
+    "Tập đoàn FPT",
+    "Nhà thuốc Long Châu",
+    "Nguyễn Ngọc Kiều Duy",
+    "HoSE",
+    "Nguyễn Văn Khoa",
+    "Tòa nhà FPT",
+    "TreSemi",
+    "Pháp",
+    "VTV1",
+    "Stevie Awards",
+    "Đại học FPT",
+    "Trường Đại học FPT",
+    "Công ty TNHH Giáo dục FPT (FPT Education)",
+    "Bùi Quang Ngọc",
+    "Công ty Cổ phần Viễn thông FPT (FPT Telecom)",
+    "Lê Trường Tùng",
+    "FPT Automotive",
+    "FPT Retail",
+    "Công ty Cổ phần Thương mại FPT",
+    "FPT Smart Cloud",
+    "Công ty TNHH Hệ thống Thông tin FPT (FIS)",
+    "FPT Play",
+    "Hà Nội vắng những cơn mưa",
+    "Base.vn",
+    "Mỹ",
+    "Forbes Việt Nam",
+    "Đỗ Cao Bảo",
+    "FPT Media",
+    "Hoa hậu quốc gia Việt Nam 2024",
+    "Công ty TNHH Phần mềm FPT (FPT Software)",
+    "FPT Corporation",
+    "Công ty TNHH Bán lẻ FPT",
+    "FPT Trading",
+    "Công ty Cổ phần FPT",
+    "FPT Telecom",
+    "ASOCIO 2023",
+    "LTS, Inc.",
+    "Great Place to Work",
+    "TPG Ventures",
+    "Công ty TNHH FPT Digital (FPT Digital)",
+    "Công ty TNHH Giải pháp Phần mềm FPT (FSS)",
+    "Singapore",
+    "Công ty TNHH FPT IS (FPT IS)",
+    "Công ty TNHH Phần mềm Châu Á Thái Bình Dương (FAPAC)",
+    "Bắc Mỹ",
+    "Công ty TNHH Hệ thống Thông tin FPT",
+    "Đà Nẵng",
+    "Landing AI",
+    "FPT UniSchool Hà Nam",
+    "AOSIS",
+    "Microsoft",
+    "Mila",
+    "Trương Gia Bình",
+    "Cầu Giấy",
+    "Texas Pacific Group",
+    "RWE IT Slovakia",
+    "Trường Hy Vọng",
+    "Đan Mạch",
+    "FPT University",
+    "Phố Phạm Văn Bạch",
+    "Công ty Phần mềm FPT (FSOFT)",
+    "Mai Thu Huyền"
+  ],
+  "edges": [
+    "partner_of",
+    "holds_position",
+    "part_of",
+    "sponsors",
+    "located_in",
+    "owns",
+    "works_for",
+    "subsidiary_of",
+    "invests_in",
+    "founded_by",
+    "acquired",
+    "organizes",
+    "participates_in"
+  ],
+  "relations": [
+    [
+      "Đà Nẵng",
+      "located_in",
+      "Trường Hy Vọng"
+    ],
+    [
+      "Hoàng Nam Tiến",
+      "holds_position",
+      "FPT Software"
+    ],
+    [
+      "FPT Corporation",
+      "holds_position",
+      "Trương Gia Bình"
+    ],
+    [
+      "Trương Gia Bình",
+      "founded_by",
+      "FPT"
+    ],
+    [
+      "FPT",
+      "located_in",
+      "Tòa nhà FPT"
+    ],
+    [
+      "FPT Corporation",
+      "acquired",
+      "Công ty TNHH Hệ thống Thông tin FPT (FIS)"
+    ],
+    [
+      "FPT",
+      "acquired",
+      "Intertec International"
+    ],
+    [
+      "Cầu Giấy",
+      "located_in",
+      "Hà Nội"
+    ],
+    [
+      "Nguyễn Thành Nam",
+      "holds_position",
+      "FPT Software"
+    ],
+    [
+      "Trương Đình Anh",
+      "holds_position",
+      "FPT Telecom"
+    ],
+    [
+      "FPT Shop",
+      "part_of",
+      "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)"
+    ],
+    [
+      "FPT",
+      "located_in",
+      "New York"
+    ],
+    [
+      "Đỗ Cao Bảo",
+      "founded_by",
+      "FPT"
+    ],
+    [
+      "FPT",
+      "organizes",
+      "FPT UniSchool Hà Nam"
+    ],
+    [
+      "Hà Nội",
+      "located_in",
+      "Việt Nam"
+    ],
+    [
+      "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+      "owns",
+      "Dragon Capital"
+    ],
+    [
+      "Intel Capital",
+      "invests_in",
+      "Tập đoàn FPT"
+    ],
+    [
+      "Phố Phạm Văn Bạch",
+      "located_in",
+      "Cầu Giấy"
+    ],
+    [
+      "FPT Corporation",
+      "holds_position",
+      "Trương Đình Anh"
+    ],
+    [
+      "Tập đoàn FPT",
+      "subsidiary_of",
+      "Sendo.vn"
+    ],
+    [
+      "FPT",
+      "located_in",
+      "Copenhagen"
+    ],
+    [
+      "Nguyễn Ngọc Kiều Duy",
+      "part_of",
+      "Đại học FPT"
+    ],
+    [
+      "FPT",
+      "invests_in",
+      "Cardinal Peak"
+    ],
+    [
+      "Hoàng Nam Tiến",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "FPT Corporation",
+      "founded_by",
+      "Công ty Cổ phần Quảng cáo FPT (FPT Promo JSC)"
+    ],
+    [
+      "Trương Gia Bình",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "Texas Pacific Group",
+      "invests_in",
+      "Tập đoàn FPT"
+    ],
+    [
+      "Trương Quý Hải",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "FPT Corporation",
+      "holds_position",
+      "Bùi Quang Ngọc"
+    ],
+    [
+      "FPT Automotive",
+      "founded_by",
+      "FPT"
+    ],
+    [
+      "Đỗ Cao Bảo",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "Trương Gia Bình",
+      "holds_position",
+      "Trường Đại học FPT"
+    ],
+    [
+      "Trương Đình Anh",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+      "subsidiary_of",
+      "Tập đoàn FPT"
+    ],
+    [
+      "FPT",
+      "owns",
+      "FPT Retail"
+    ],
+    [
+      "Nguyễn Thành Nam",
+      "holds_position",
+      "Công ty Phần mềm FPT (FSOFT)"
+    ],
+    [
+      "FPT Corporation",
+      "acquired",
+      "Công ty TNHH Giải pháp Phần mềm FPT (FSS)"
+    ],
+    [
+      "FPT Corporation",
+      "located_in",
+      "Việt Nam"
+    ],
+    [
+      "Tập đoàn FPT",
+      "sponsors",
+      "VTV1"
+    ],
+    [
+      "Đinh Tiến Dũng",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "FPT Corporation",
+      "owns",
+      "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)"
+    ],
+    [
+      "FPT",
+      "invests_in",
+      "Base.vn"
+    ],
+    [
+      "Lê Trường Tùng",
+      "holds_position",
+      "Trường Đại học FPT"
+    ],
+    [
+      "FPT Corporation",
+      "participates_in",
+      "Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh (HoSE)"
+    ],
+    [
+      "FPT Corporation",
+      "holds_position",
+      "Nguyễn Thành Nam"
+    ],
+    [
+      "TPG Ventures",
+      "invests_in",
+      "Tập đoàn FPT"
+    ],
+    [
+      "FPT",
+      "invests_in",
+      "Landing AI"
+    ],
+    [
+      "FPT eCovax",
+      "organizes",
+      "FPT"
+    ],
+    [
+      "Nguyễn Thành Nam",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "RWE IT Slovakia",
+      "part_of",
+      "RWE"
+    ],
+    [
+      "Microsoft",
+      "partner_of",
+      "Tập đoàn FPT"
+    ],
+    [
+      "FPT Corporation",
+      "founded_by",
+      "Công ty TNHH Bán lẻ FPT"
+    ],
+    [
+      "Mila",
+      "partner_of",
+      "FPT"
+    ],
+    [
+      "Bùi Quang Ngọc",
+      "founded_by",
+      "FPT"
+    ],
+    [
+      "Tập đoàn FPT",
+      "subsidiary_of",
+      "Trường Đại học FPT"
+    ],
+    [
+      "Tòa nhà FPT",
+      "located_in",
+      "Phố Phạm Văn Bạch"
+    ],
+    [
+      "FPT",
+      "participates_in",
+      "Global CSR & ESG Summit and Awards 2023"
+    ],
+    [
+      "FPT",
+      "acquired",
+      "Intellinet Consulting"
+    ],
+    [
+      "FPT",
+      "invests_in",
+      "LTS, Inc."
+    ],
+    [
+      "RWE IT Slovakia",
+      "located_in",
+      "Slovakia"
+    ],
+    [
+      "Mai Thu Huyền",
+      "holds_position",
+      "FPT Media"
+    ],
+    [
+      "Synnex",
+      "acquired",
+      "Công ty Cổ phần Thương mại FPT"
+    ],
+    [
+      "FPT Corporation",
+      "acquired",
+      "RWE IT Slovakia"
+    ],
+    [
+      "Copenhagen",
+      "located_in",
+      "Đan Mạch"
+    ],
+    [
+      "Công ty TNHH Phần mềm Châu Á Thái Bình Dương (FAPAC)",
+      "located_in",
+      "Singapore"
+    ],
+    [
+      "Nguyễn Thành Nam",
+      "founded_by",
+      "FPT"
+    ],
+    [
+      "Tập đoàn FPT",
+      "located_in",
+      "Hà Nội"
+    ],
+    [
+      "Nhà thuốc Long Châu",
+      "part_of",
+      "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)"
+    ],
+    [
+      "Nguyễn Văn Khoa",
+      "works_for",
+      "FPT"
+    ],
+    [
+      "Bùi Quang Ngọc",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "Nguyễn Văn Khoa",
+      "holds_position",
+      "FPT"
+    ],
+    [
+      "FPT",
+      "invests_in",
+      "AOSIS"
+    ],
+    [
+      "Hoàng Nam Tiến",
+      "holds_position",
+      "FPT Telecom"
+    ],
+    [
+      "FPT Corporation",
+      "acquired",
+      "Trung tâm Dịch vụ ERP (FES)"
+    ],
+    [
+      "FPT Corporation",
+      "founded_by",
+      "Công ty TNHH Phần mềm Châu Á Thái Bình Dương (FAPAC)"
+    ],
+    [
+      "FPT Software",
+      "subsidiary_of",
+      "FPT"
+    ],
+    [
+      "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+      "owns",
+      "Vina Capital"
+    ],
+    [
+      "FPT",
+      "invests_in",
+      "Intertec International"
+    ]
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

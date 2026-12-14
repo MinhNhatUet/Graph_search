@@ -1,0 +1,24 @@
+[
+ {
+  "start": "vincom landmark 81",
+  "type": "part_of",
+  "end": "vinhomes central park",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vincom Landmark 81, hay đơn giản là Landmark 81 hoặc còn được gọi là The Landmark 81, là tòa nhà chọc trời siêu cao ở Thành phố Hồ Chí Minh thuộc tổ hợp dự án Vinhomes Central Park trị giá 1,4 tỷ USD do Công ty Cổ phần Đầu tư xây dựng Tân Liên Phát thuộc Vingroup làm chủ đầu tư."
+  }
+ },
+ {
+  "start": "đầu tư xây dựng tân liên phát",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vincom Landmark 81, hay đơn giản là Landmark 81 hoặc còn được gọi là The Landmark 81, là tòa nhà chọc trời siêu cao ở Thành phố Hồ Chí Minh thuộc tổ hợp dự án Vinhomes Central Park trị giá 1,4 tỷ USD do Công ty Cổ phần Đầu tư xây dựng Tân Liên Phát thuộc Vingroup làm chủ đầu tư."
+  }
+ }
+]

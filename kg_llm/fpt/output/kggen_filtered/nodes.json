@@ -1,0 +1,807 @@
+[
+ {
+  "id": "fpt",
+  "name": "Tập đoàn FPT",
+  "aliases": [
+   "Công ty Cổ phần FPT"
+  ],
+  "attrs": {
+   "english_name": [
+    "FPT Corporation"
+   ],
+   "founded": [
+    "13 tháng 9 năm 1988",
+    "Chương trình đào tạo Lập trình viên quốc tế FPT Aptech",
+    "Chương trình đào tạo Mỹ thuật Đa phương tiện FPT Arena",
+    "Công ty Công nghệ Thực phẩm",
+    "Công ty Cổ phần Quảng cáo FPT",
+    "Công ty TNHH Bán lẻ FPT",
+    "Công ty TNHH Phần mềm Châu Á Thái Bình Dương",
+    "Trường Đại học FPT"
+   ],
+   "abbreviation": [
+    "FPT Corporation"
+   ]
+  }
+ },
+ {
+  "id": "tpg ventures",
+  "name": "TPG Ventures",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "công nghệ",
+  "name": "Công nghệ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương đình anh",
+  "name": "Trương Đình Anh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục nghề nghiệp",
+  "name": "Giáo dục nghề nghiệp",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục",
+  "name": "Giáo dục",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hoàng nam tiến",
+  "name": "Hoàng Nam Tiến",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt telecom",
+  "name": "FPT Telecom",
+  "aliases": [],
+  "attrs": {
+   "launched": [
+    "2001",
+    "2016-2019",
+    "22/8/2025",
+    "FPT Camera",
+    "FPT Play",
+    "FPT Smart Home",
+    "Internet SpeedX",
+    "VnExpress",
+    "iTV"
+   ],
+   "founded": [
+    "1988-01-01",
+    "1997"
+   ]
+  }
+ },
+ {
+  "id": "fpt shop",
+  "name": "FPT Shop",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "Tháng 8/2007"
+   ]
+  }
+ },
+ {
+  "id": "bán lẻ kỹ thuật số fpt",
+  "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT",
+  "aliases": [
+   "Công ty Bán lẻ Kỹ thuật số FPT",
+   "Công ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT"
+  ],
+  "attrs": {
+   "abbreviation": [
+    "FPT Retail"
+   ],
+   "english_name": [
+    "FPT Digital Retail Joint Stock Company"
+   ]
+  }
+ },
+ {
+  "id": "phần mềm fpt",
+  "name": "Công ty Phần mềm FPT",
+  "aliases": [
+   "Công ty TNHH Phần mềm FPT"
+  ],
+  "attrs": {
+   "abbreviation": [
+    "FPT Software",
+    "FSOFT"
+   ]
+  }
+ },
+ {
+  "id": "nguyễn thành nam",
+  "name": "Nguyễn Thành Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt software",
+  "name": "FPT Software",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "1998",
+    "1999-01-01",
+    "2006",
+    "FPT University"
+   ]
+  }
+ },
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "2006",
+    "Quyết định số 208/2006/QĐ-TTg"
+   ],
+   "english_name": [
+    "FPT University"
+   ]
+  }
+ },
+ {
+  "id": "rwe",
+  "name": "Tập đoàn RWE",
+  "aliases": [],
+  "attrs": {
+   "industry": [
+    "Châu Âu"
+   ]
+  }
+ },
+ {
+  "id": "giáo dục phổ thông",
+  "name": "Giáo dục phổ thông",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hệ thống thông tin fpt",
+  "name": "Công ty TNHH Hệ thống Thông tin FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FIS"
+   ]
+  }
+ },
+ {
+  "id": "fpt is",
+  "name": "FPT IS",
+  "aliases": [],
+  "attrs": {
+   "industry": [
+    "Công nghệ",
+    "Giáo dục"
+   ],
+   "founded": [
+    "FPT Automotive",
+    "Tháng 12 năm 2023"
+   ]
+  }
+ },
+ {
+  "id": "trương gia bình",
+  "name": "Trương Gia Bình",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tư vấn chuyển đổi số",
+  "name": "Tư vấn chuyển đổi số",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phần mềm châu á thái bình dương",
+  "name": "Công ty TNHH Phần mềm Châu Á Thái Bình Dương",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FAPAC"
+   ]
+  }
+ },
+ {
+  "id": "công nghệ thực phẩm",
+  "name": "Công ty Công nghệ Thực phẩm",
+  "aliases": [],
+  "attrs": {
+   "industry": [
+    "Công nghệ sấy",
+    "Công nghệ thông tin",
+    "Công nghệ tự động hóa"
+   ]
+  }
+ },
+ {
+  "id": "bùi quang ngọc",
+  "name": "Bùi Quang Ngọc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dịch vụ trực tuyến fpt",
+  "name": "Công ty Cổ phần Dịch vụ Trực tuyến FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FPT Online"
+   ]
+  }
+ },
+ {
+  "id": "sendo vn",
+  "name": "Sendo.vn",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "2012"
+   ]
+  }
+ },
+ {
+  "id": "giải pháp phần mềm fpt",
+  "name": "Công ty TNHH Giải pháp Phần mềm FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FSS"
+   ]
+  }
+ },
+ {
+  "id": "trung tâm dịch vụ erp",
+  "name": "Trung tâm dịch vụ ERP",
+  "aliases": [],
+  "attrs": {
+   "industry": [
+    "ERP"
+   ]
+  }
+ },
+ {
+  "id": "nhà thuốc long châu",
+  "name": "Nhà thuốc Long Châu",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "2007"
+   ],
+   "english_name": [
+    "Long Chau Pharmacy"
+   ]
+  }
+ },
+ {
+  "id": "sàn chứng khoán thành phố hồ chí minh",
+  "name": "Sàn chứng khoán Thành phố Hồ Chí Minh",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "HoSE"
+   ]
+  }
+ },
+ {
+  "id": "đầu tư fpt",
+  "name": "Công ty TNHH Đầu tư FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FPT Investment"
+   ]
+  }
+ },
+ {
+  "id": "đầu tư và phát triển công nghệ",
+  "name": "Công ty Đầu tư và Phát triển Công nghệ",
+  "aliases": [],
+  "attrs": {
+   "english_name": [
+    "The Corporation for Financing Promoting Technology"
+   ]
+  }
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục đại học",
+  "name": "Giáo dục đại học",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "doanh nghiệp ứng phó covid 19 hiệu quả nhất",
+  "name": "Doanh nghiệp Ứng phó Covid-19 hiệu quả nhất",
+  "aliases": [],
+  "attrs": {
+   "english_name": [
+    "Most Valuable Corporate Response"
+   ]
+  }
+ },
+ {
+  "id": "viễn thông fpt",
+  "name": "Công ty Cổ phần Viễn thông FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FPT Telecom"
+   ],
+   "founded": [
+    "2005-2012"
+   ]
+  }
+ },
+ {
+  "id": "cuộc sống số",
+  "name": "Cuộc sống số",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục fpt",
+  "name": "Công ty TNHH Giáo dục FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FPT Education"
+   ]
+  }
+ },
+ {
+  "id": "quảng cáo fpt",
+  "name": "Công ty Cổ phần Quảng cáo FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FPT Promo JSC"
+   ]
+  }
+ },
+ {
+  "id": "intel capital",
+  "name": "Intel Capital",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "quỹ đầu tư texas pacific group",
+  "name": "Quỹ đầu tư Texas Pacific Group",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "TPG"
+   ]
+  }
+ },
+ {
+  "id": "tổ chức giáo dục fpt",
+  "name": "Tổ chức Giáo dục FPT",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "1999",
+    "2009",
+    "FPT Jetking",
+    "Trường Cao đẳng FPT Polytechnic",
+    "Trường Trung học phổ thông FPT tại Hòa Lạc",
+    "Viện Quản trị và Công nghệ FSB",
+    "Đại học Công nghệ Swinburne tại Việt Nam"
+   ],
+   "english_name": [
+    "FPT Education"
+   ],
+   "industry": [
+    "Việt Nam"
+   ]
+  }
+ },
+ {
+  "id": "trường trung học phổ thông fpt tại hòa lạc",
+  "name": "Trường Trung học phổ thông FPT tại Hòa Lạc",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "2013"
+   ]
+  }
+ },
+ {
+  "id": "fpt jetking",
+  "name": "FPT Jetking",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "2011"
+   ]
+  }
+ },
+ {
+  "id": "trường cao đẳng fpt polytechnic",
+  "name": "Trường Cao đẳng FPT Polytechnic",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "2010"
+   ]
+  }
+ },
+ {
+  "id": "chương trình đào tạo lập trình viên quốc tế fpt aptech",
+  "name": "Chương trình đào tạo Lập trình viên quốc tế FPT Aptech",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "1999"
+   ]
+  }
+ },
+ {
+  "id": "dược phẩm fpt long châu",
+  "name": "Công ty CP Dược phẩm FPT Long Châu",
+  "aliases": [
+   "Công ty Cổ phần Dược phẩm FPT Long Châu",
+   "Dược phẩm FPT Long Châu"
+  ],
+  "attrs": {
+   "founded": [
+    "FPT Retail",
+    "quý 3 năm 2018"
+   ]
+  }
+ },
+ {
+  "id": "hoàng trung kiên",
+  "name": "Hoàng Trung Kiên",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt retail",
+  "name": "FPT Retail",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "Dược phẩm FPT Long Châu",
+    "Việt Nam",
+    "năm 2012",
+    "thành lập FPT Retail",
+    "tháng 03/2012"
+   ]
+  }
+ },
+ {
+  "id": "nguyễn bạch điệp",
+  "name": "Nguyễn Bạch Điệp",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt play",
+  "name": "FPT Play",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tiktok",
+  "name": "TikTok",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "shopping tv",
+  "name": "Shopping TV",
+  "aliases": [],
+  "attrs": {
+   "launched": [
+    "Ngày 15 tháng 6 năm 2020"
+   ]
+  }
+ },
+ {
+  "id": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "name": "Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "VOH"
+   ]
+  }
+ },
+ {
+  "id": "fpt play iq",
+  "name": "FPT Play IQ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giải bóng đá ngoại hạng anh",
+  "name": "Giải bóng đá Ngoại hạng Anh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt play box",
+  "name": "FPT Play Box",
+  "aliases": [
+   "FPT Play Box (bộ giải mã FPT Play)"
+  ],
+  "attrs": {
+   "launched": [
+    "Năm 2015",
+    "Năm 2019",
+    "Tháng 9 năm 2022"
+   ]
+  }
+ },
+ {
+  "id": "radio",
+  "name": "Radio",
+  "aliases": [],
+  "attrs": {
+   "launched": [
+    "Cuối năm 2021",
+    "FPT Play"
+   ]
+  }
+ },
+ {
+  "id": "các giải đấu cấp câu lạc bộ của uefa",
+  "name": "Các giải đấu cấp câu lạc bộ của UEFA",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "các giải bóng đá chuyên nghiệp việt nam",
+  "name": "Các giải bóng đá chuyên nghiệp Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vietnam airlines",
+  "name": "Vietnam Airlines",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại hội đồng cổ đông năm 2020",
+  "name": "Đại hội đồng cổ đông năm 2020",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt pharma",
+  "name": "FPT Pharma",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "13/9/2018"
+   ]
+  }
+ },
+ {
+  "id": "f studio by fpt",
+  "name": "F.Studio By FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "điện thoại di động",
+  "name": "điện thoại di động",
+  "aliases": [
+   "Điện thoại di động"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "dụng cụ y khoa",
+  "name": "Dụng cụ y khoa",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "máy tính bảng",
+  "name": "máy tính bảng",
+  "aliases": [
+   "Máy tính bảng"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "laptop",
+  "name": "laptop",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dược phẩm",
+  "name": "dược phẩm",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thực phẩm chức năng",
+  "name": "thực phẩm chức năng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phụ kiện",
+  "name": "phụ kiện",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dịch vụ công nghệ",
+  "name": "dịch vụ công nghệ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phụ kiện điện tử",
+  "name": "Phụ kiện điện tử",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dịch vụ bảo hành",
+  "name": "dịch vụ bảo hành",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "máy tính xách tay",
+  "name": "Máy tính xách tay",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "chăm sóc khách hàng",
+  "name": "chăm sóc khách hàng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hanoi",
+  "name": "Hanoi",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "jasmine international",
+  "name": "Jasmine International",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dịch vụ viễn thông",
+  "name": "Dịch vụ viễn thông",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "data center",
+  "name": "Data Center",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "internet dial up",
+  "name": "Internet dial-up",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fox",
+  "name": "FOX",
+  "aliases": [],
+  "attrs": {
+   "founded": [
+    "31/01/1997"
+   ]
+  }
+ },
+ {
+  "id": "opennet",
+  "name": "OpenNet",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "monomax",
+  "name": "Monomax",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "campuchia",
+  "name": "Campuchia",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trung tâm dịch vụ trực tuyến fpt",
+  "name": "Trung tâm Dịch vụ Trực tuyến FPT",
+  "aliases": [],
+  "attrs": {
+   "abbreviation": [
+    "FOX"
+   ]
+  }
+ },
+ {
+  "id": "hệ thống cáp quang biển quốc tế",
+  "name": "Hệ thống cáp quang biển quốc tế",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục sengsavanh",
+  "name": "Tập đoàn Giáo dục Sengsavanh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lào",
+  "name": "Lào",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thương mại điện tử",
+  "name": "Thương mại điện tử",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt edu",
+  "name": "FPT Edu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "chương trình đào tạo",
+  "name": "chương trình đào tạo",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "kỹ thuật phần mềm",
+  "name": "Kỹ thuật phần mềm",
+  "aliases": [],
+  "attrs": {}
+ }
+]

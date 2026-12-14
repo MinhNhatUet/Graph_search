@@ -1,0 +1,1329 @@
+[
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "tpg ventures",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt nhận được một khoản đầu tư là 36 5 triệu usd thông qua quỹ đầu tư tpg ventures và intel capital",
+   "raw_predicates": [
+    "nhận khoản đầu tư thông qua"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "produces",
+  "end": "công nghệ",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt tên chính thức là fpt được biết đến rộng rãi dưới cái tên fpt là thuộc top 20 doanh nghiệp tư nhân lớn nhất tại việt nam với hai lĩnh vực kinh doanh cốt lõi gồm công nghệ và giáo dục",
+   "raw_predicates": [
+    "có lĩnh vực kinh doanh cốt lõi"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 2 năm 2011 hội đồng quản trị fpt có nghị quyết bổ nhiệm ông trương đình anh làm tổng giám đốc thay thế cho ông nguyễn thành nam",
+   "raw_predicates": [
+    "được bổ nhiệm làm Tổng Giám đốc"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Tổng Giám đốc"
+  }
+ },
+ {
+  "start": "giáo dục nghề nghiệp",
+  "type": "part_of",
+  "end": "giáo dục",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "giáo dục giáo dục phổ thông giáo dục nghề nghiệp và giáo dục đại học",
+   "raw_predicates": [
+    "bao gồm"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hoàng nam tiến thành viên hội đồng sáng lập nguyên ủy viên hđqt fpt nguyên chủ tịch fpt software nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "là nguyên Chủ tịch của"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "subsidiary_of",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.75,
+   "evidence": "fpt shop thương hiệu trực thuộc bán lẻ kỹ thuật số fpt thành viên fpt",
+   "raw_predicates": [
+    "là thương hiệu trực thuộc",
+    "thuộc"
+   ],
+   "articles": [
+    "fpt_corp",
+    "fpt_shop"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "nguyễn thành nam thành viên sáng lập nguyên tổng giám đốc fpt nguyên chủ tịch fpt software",
+   "raw_predicates": [
+    "là nguyên Chủ tịch của"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "giáo dục phổ thông",
+  "type": "part_of",
+  "end": "giáo dục",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt school hệ thống giáo dục phổ thông của fpt",
+   "raw_predicates": [
+    "bao gồm"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 24 tháng 12 năm 2008 fpt công bố quyết định bổ nhiệm tổng giám đốc mới là ông nguyễn thành nam thay ông trương gia bình",
+   "raw_predicates": [
+    "là Phó Chủ tịch Hội đồng Quản trị của"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "produces",
+  "end": "giáo dục",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt tên chính thức là fpt được biết đến rộng rãi dưới cái tên fpt là thuộc top 20 doanh nghiệp tư nhân lớn nhất tại việt nam với hai lĩnh vực kinh doanh cốt lõi gồm công nghệ và giáo dục",
+   "raw_predicates": [
+    "có lĩnh vực kinh doanh cốt lõi"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "tư vấn chuyển đổi số",
+  "type": "part_of",
+  "end": "công nghệ",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "công nghệ bao gồm tư vấn chuyển đổi số",
+   "raw_predicates": [
+    "bao gồm"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 9 năm 2022 phó thủ tướng chính phủ singapore heng swee keat thăm fpt software đẩy mạnh hoạt động liên kết hợp tác giữa các doanh nghiệp khu vực tư nhân giữa việt nam và singapore",
+   "raw_predicates": [
+    "là công ty thành viên của"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 31 tháng 7 năm 2013 hội đồng quản trị fpt fpt đã thông qua nghị quyết bổ nhiệm ông bùi quang ngọc tiến sĩ về cơ sở dữ liệu làm tổng giám đốc fpt thay thế ông trương đình anh",
+   "raw_predicates": [
+    "là Phó Chủ tịch Hội đồng Quản trị của",
+    "được bổ nhiệm làm Tổng Giám đốc"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "subsidiary_of",
+  "end": "sendo vn",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "đơn vị trực thuộc trường đại học fpt sendo vn",
+   "raw_predicates": [
+    "có đơn vị trực thuộc"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu",
+  "type": "subsidiary_of",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.75,
+   "evidence": "nhà thuốc long châu thương hiệu trực thuộc bán lẻ kỹ thuật số fpt thành viên fpt",
+   "raw_predicates": [
+    "là thương hiệu trực thuộc",
+    "trực thuộc"
+   ],
+   "articles": [
+    "fpt_corp",
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "trương đình anh thành viên hội đồng sáng lập nguyên tổng giám đốc fpt nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "là nguyên Chủ tịch của"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 24 tháng 12 năm 2008 fpt công bố quyết định bổ nhiệm tổng giám đốc mới là ông nguyễn thành nam thay ông trương gia bình",
+   "raw_predicates": [
+    "được bổ nhiệm làm Tổng Giám đốc"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Tổng Giám đốc"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "đặt trụ sở chính tại tòa nhà fpt số 10 phố phạm văn bạch phuờng cầu giấy thành phố hà nội với 7 thành viên và 3 liên kết",
+   "raw_predicates": [
+    "có trụ sở chính tại"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "subsidiary_of",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "đơn vị trực thuộc trường đại học fpt sendo vn",
+   "raw_predicates": [
+    "có đơn vị trực thuộc"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "giáo dục đại học",
+  "type": "part_of",
+  "end": "giáo dục",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt university hệ thống giáo dục đại học của fpt",
+   "raw_predicates": [
+    "bao gồm"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hoàng nam tiến thành viên hội đồng sáng lập nguyên ủy viên hđqt fpt nguyên chủ tịch fpt software nguyên chủ tịch fpt telecom",
+   "raw_predicates": [
+    "là nguyên Chủ tịch của"
+   ],
+   "articles": [
+    "fpt_corp"
+   ],
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "sponsors",
+  "end": "cuộc sống số",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2006 fpt trở thành nhà tài trợ chương trình cuộc sống số trên vtv1",
+   "raw_predicates": [
+    "tài trợ chương trình"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "intel capital",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 24 tháng 10 năm 2006 fpt đã công bố quyết định phát hành thêm cổ phiếu cho hai nhà đầu tư chiến lược là quỹ đầu tư texas pacific group và intel capital",
+   "raw_predicates": [
+    "nhận khoản đầu tư thông qua"
+   ],
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "thực thể tổ chức giáo dục fpt",
+   "raw_predicates": [
+    "là đơn vị thành viên của"
+   ],
+   "articles": [
+    "fpt_education"
+   ]
+  }
+ },
+ {
+  "start": "bán lẻ kỹ thuật số fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "nhà thuốc long châu là thương hiệu trực thuộc bán lẻ kỹ thuật số fpt thành viên fpt hệ thống nhà thuốc long châu là một trong những chuỗi bán lẻ dược phẩm tại việt nam",
+   "raw_predicates": [
+    "là thành viên của"
+   ],
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "nhà thuốc long châu là thương hiệu trực thuộc bán lẻ kỹ thuật số fpt thành viên fpt hệ thống nhà thuốc long châu là một trong những chuỗi bán lẻ dược phẩm tại việt nam",
+   "raw_predicates": [
+    "hoạt động tại"
+   ],
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "hoàng trung kiên",
+  "type": "holds_position",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ông hoàng trung kiên là tổng giám đốc fpt retail",
+   "raw_predicates": [
+    "là Tổng giám đốc"
+   ],
+   "articles": [
+    "fpt_long_chau"
+   ],
+   "title": "Tổng Giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn bạch điệp",
+  "type": "holds_position",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "bà nguyễn bạch điệp là chủ tịch hội đồng quản trị fpt retail kiêm tổng giám đốc hệ thống nhà thuốc và trung tâm tiêm chủng long châu",
+   "raw_predicates": [
+    "là Chủ tịch Hội đồng Quản trị"
+   ],
+   "articles": [
+    "fpt_long_chau"
+   ],
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "tiktok",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 5 tháng 7 fpt play chính thức ký kết biên bản ghi nhớ đối tác chiến lược cùng tiktok đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại việt nam",
+   "raw_predicates": [
+    "ký kết biên bản ghi nhớ đối tác chiến lược với"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play iq",
+  "type": "produces",
+  "end": "fpt play",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tương tác chính là tính năng tạo nên sự khác biệt của fpt play trong mảng dịch vụ truyền hình với một số chương trình nổi bật như fpt play iq chơi hay chia vote 45 music home",
+   "raw_predicates": [
+    "do sản xuất"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "owns",
+  "end": "viễn thông fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt play là dịch vụ truyền hình và nội dung số của việt nam do viễn thông fpt thuộc fpt sở hữu và phát triển",
+   "raw_predicates": [
+    "được sở hữu bởi"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 10 tháng 7 fpt play ký biên bản hợp tác chiến lược với đài tiếng nói nhân dân thành phố hồ chí minh nhằm đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục",
+   "raw_predicates": [
+    "ký biên bản hợp tác chiến lược với"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "owns",
+  "end": "giải bóng đá ngoại hạng anh",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt play còn được biết đến là đơn vị sở hữu bản quyền nhiều giải thể thao quan trọng như các giải đấu cấp câu lạc bộ của uefa từ 2021 2024 các giải bóng đá chuyên nghiệp việt nam từ năm 2023 2027 và giải bóng đá ngoại hạng anh từ nửa cuối mùa giải 2025 26 đến năm 2031",
+   "raw_predicates": [
+    "sở hữu bản quyền"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "develops",
+  "end": "viễn thông fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt play là dịch vụ truyền hình và nội dung số của việt nam do viễn thông fpt thuộc fpt sở hữu và phát triển",
+   "raw_predicates": [
+    "được phát triển bởi"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "từ ngày 20 tháng 12 năm 2019 vietnam airlines và fpt telecom ký kết hợp tác triển khai ứng dụng fpt play trên các chuyến bay nội địa do vietnam airlines khai thác",
+   "raw_predicates": [
+    "thuộc"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "owns",
+  "end": "các giải đấu cấp câu lạc bộ của uefa",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt play còn được biết đến là đơn vị sở hữu bản quyền nhiều giải thể thao quan trọng như các giải đấu cấp câu lạc bộ của uefa từ 2021 2024 các giải bóng đá chuyên nghiệp việt nam từ năm 2023 2027 và giải bóng đá ngoại hạng anh từ nửa cuối mùa giải 2025 26 đến năm 2031",
+   "raw_predicates": [
+    "sở hữu bản quyền"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "fpt play",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "từ ngày 20 tháng 12 năm 2019 vietnam airlines và fpt telecom ký kết hợp tác triển khai ứng dụng fpt play trên các chuyến bay nội địa do vietnam airlines khai thác",
+   "raw_predicates": [
+    "ký kết hợp tác triển khai"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "owns",
+  "end": "các giải bóng đá chuyên nghiệp việt nam",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt play còn được biết đến là đơn vị sở hữu bản quyền nhiều giải thể thao quan trọng như các giải đấu cấp câu lạc bộ của uefa từ 2021 2024 các giải bóng đá chuyên nghiệp việt nam từ năm 2023 2027 và giải bóng đá ngoại hạng anh từ nửa cuối mùa giải 2025 26 đến năm 2031",
+   "raw_predicates": [
+    "sở hữu bản quyền"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "vietnam airlines",
+  "type": "partner_of",
+  "end": "fpt play",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "từ ngày 20 tháng 12 năm 2019 vietnam airlines và fpt telecom ký kết hợp tác triển khai ứng dụng fpt play trên các chuyến bay nội địa do vietnam airlines khai thác",
+   "raw_predicates": [
+    "ký kết hợp tác triển khai"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "bán lẻ kỹ thuật số fpt",
+  "type": "organizes",
+  "end": "đại hội đồng cổ đông năm 2020",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2020 ngày 28 5 2020 bán lẻ kỹ thuật số fpt tổ chức họp đại hội đồng cổ đông năm 2020",
+   "raw_predicates": [
+    "tổ chức"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "subsidiary_of",
+  "end": "fpt pharma",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hiện nay fpt retail đang sở hữu 2 chuỗi bán lẻ là fpt shop và f studio by fpt với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 con là fpt pharma",
+   "raw_predicates": [
+    "là công ty con của"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "f studio by fpt",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hệ thống f studio by fpt là chuỗi cửa hàng được ủy quyền chính thức của apple tại việt nam chuyên kinh doanh các sản phẩm chính hãng của apple",
+   "raw_predicates": [
+    "hoạt động tại"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "produces",
+  "end": "điện thoại di động",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.75,
+   "evidence": "hệ thống bán lẻ fpt shop là chuỗi chuyên bán lẻ các sản phẩm kỹ thuật số di động bao gồm điện thoại di động máy tính bảng laptop phụ kiện và dịch vụ công nghệ",
+   "raw_predicates": [
+    "kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail",
+    "fpt_shop"
+   ]
+  }
+ },
+ {
+  "start": "fpt pharma",
+  "type": "produces",
+  "end": "dụng cụ y khoa",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt pharma sở hữu chuỗi nhà thuốc long châu chuyên kinh doanh dược phẩm dụng cụ y khoa thực phẩm chức năng chính hãng",
+   "raw_predicates": [
+    "chuyên kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "produces",
+  "end": "máy tính bảng",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.75,
+   "evidence": "hệ thống bán lẻ fpt shop là chuỗi chuyên bán lẻ các sản phẩm kỹ thuật số di động bao gồm điện thoại di động máy tính bảng laptop phụ kiện và dịch vụ công nghệ",
+   "raw_predicates": [
+    "kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail",
+    "fpt_shop"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "produces",
+  "end": "laptop",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hệ thống bán lẻ fpt shop là chuỗi chuyên bán lẻ các sản phẩm kỹ thuật số di động bao gồm điện thoại di động máy tính bảng laptop phụ kiện và dịch vụ công nghệ",
+   "raw_predicates": [
+    "kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "owns",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hiện nay fpt retail đang sở hữu 2 chuỗi bán lẻ là fpt shop và f studio by fpt với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 con là fpt pharma",
+   "raw_predicates": [
+    "sở hữu chuỗi bán lẻ"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "owns",
+  "end": "f studio by fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hiện nay fpt retail đang sở hữu 2 chuỗi bán lẻ là fpt shop và f studio by fpt với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 con là fpt pharma",
+   "raw_predicates": [
+    "sở hữu",
+    "sở hữu chuỗi bán lẻ"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt pharma",
+  "type": "produces",
+  "end": "dược phẩm",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt pharma sở hữu chuỗi nhà thuốc long châu chuyên kinh doanh dược phẩm dụng cụ y khoa thực phẩm chức năng chính hãng",
+   "raw_predicates": [
+    "chuyên kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt pharma",
+  "type": "produces",
+  "end": "thực phẩm chức năng",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt pharma sở hữu chuỗi nhà thuốc long châu chuyên kinh doanh dược phẩm dụng cụ y khoa thực phẩm chức năng chính hãng",
+   "raw_predicates": [
+    "chuyên kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "produces",
+  "end": "phụ kiện",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hệ thống bán lẻ fpt shop là chuỗi chuyên bán lẻ các sản phẩm kỹ thuật số di động bao gồm điện thoại di động máy tính bảng laptop phụ kiện và dịch vụ công nghệ",
+   "raw_predicates": [
+    "kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "produces",
+  "end": "dịch vụ công nghệ",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hệ thống bán lẻ fpt shop là chuỗi chuyên bán lẻ các sản phẩm kỹ thuật số di động bao gồm điện thoại di động máy tính bảng laptop phụ kiện và dịch vụ công nghệ",
+   "raw_predicates": [
+    "cung cấp"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "produces",
+  "end": "dược phẩm",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2018 trong quý 3 fpt retail đã thành lập con là dược phẩm fpt long châu với số vốn điều lệ 100 tỷ đồng trong đó fpt retail đóng góp 75 vốn điều lệ",
+   "raw_predicates": [
+    "kinh doanh"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "thực thể fpt retail",
+   "raw_predicates": [
+    "là thành viên của"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "f studio by fpt",
+  "type": "produces",
+  "end": "apple",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "hệ thống f studio by fpt là chuỗi cửa hàng được ủy quyền chính thức của apple tại việt nam chuyên kinh doanh các sản phẩm chính hãng của apple",
+   "raw_predicates": [
+    "chuyên kinh doanh sản phẩm chính hãng của"
+   ],
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "produces",
+  "end": "phụ kiện điện tử",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "được thành lập vào tháng 8 2007 fpt shop là chuỗi cửa hàng bán lẻ chuyên về các sản phẩm kỹ thuật số như điện thoại di động máy tính bảng máy tính xách tay và phụ kiện điện tử",
+   "raw_predicates": [
+    "kinh doanh"
+   ],
+   "articles": [
+    "fpt_shop"
+   ]
+  }
+ },
+ {
+  "start": "dịch vụ bảo hành",
+  "type": "produces",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2019 một khách hàng ở phường hoàng liệt quận hoàng mai hà nội phản ánh về dịch vụ bảo hành chăm sóc khách hàng tại fpt shop bất nhất mất nhiều thời gian của khách hàng",
+   "raw_predicates": [
+    "được cung cấp tại"
+   ],
+   "articles": [
+    "fpt_shop"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "produces",
+  "end": "máy tính xách tay",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "được thành lập vào tháng 8 2007 fpt shop là chuỗi cửa hàng bán lẻ chuyên về các sản phẩm kỹ thuật số như điện thoại di động máy tính bảng máy tính xách tay và phụ kiện điện tử",
+   "raw_predicates": [
+    "kinh doanh"
+   ],
+   "articles": [
+    "fpt_shop"
+   ]
+  }
+ },
+ {
+  "start": "chăm sóc khách hàng",
+  "type": "produces",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2019 một khách hàng ở phường hoàng liệt quận hoàng mai hà nội phản ánh về dịch vụ bảo hành chăm sóc khách hàng tại fpt shop bất nhất mất nhiều thời gian của khách hàng",
+   "raw_predicates": [
+    "được cung cấp tại"
+   ],
+   "articles": [
+    "fpt_shop"
+   ]
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "located_in",
+  "end": "hanoi",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt software company limited is a subsidiary of fpt corporation headquartered in hanoi vietnam",
+   "raw_predicates": [
+    "có trụ sở chính tại"
+   ],
+   "articles": [
+    "fpt_software"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "jasmine international",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 12 2025 ngày 8 12 2025 fpt telecom công bố bản quyền phát sóng giải ngoại hạng anh tại việt nam với thời hạn từ 1 1 2026 đến hết mùa giải 2030 31 hợp tác với jasmine international và monomax",
+   "raw_predicates": [
+    "hợp tác với"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "produces",
+  "end": "dịch vụ viễn thông",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "2007 fpt telecom được cấp phép thiết lập mạng và cung cấp dịch vụ viễn thông liên tỉnh xây dựng hạ tầng trục bắc nam",
+   "raw_predicates": [
+    "cung cấp tại Myanmar"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "develops",
+  "end": "data center",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "các data center của fpt telecom đều đạt tiêu chuẩn tier iii của uptime institute",
+   "raw_predicates": [
+    "phát triển"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt telecom hoạt động trong lĩnh vực viễn thông và dịch vụ internet tại việt nam",
+   "raw_predicates": [
+    "hoạt động tại"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "produces",
+  "end": "internet dial up",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "1998 2000 fpt telecom là một trong bốn nhà cung cấp dịch vụ internet đầu tiên tại việt nam cung cấp dịch vụ kết nối internet dial up",
+   "raw_predicates": [
+    "cung cấp dịch vụ"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "opennet",
+  "type": "subsidiary_of",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "campuchia fpt telecom hoạt động thông qua con opennet từ năm 2012 trở thành một trong những nhà cung cấp dịch vụ internet tại campuchia",
+   "raw_predicates": [
+    "hoạt động thông qua công ty con"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "monomax",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tháng 12 2025 ngày 8 12 2025 fpt telecom công bố bản quyền phát sóng giải ngoại hạng anh tại việt nam với thời hạn từ 1 1 2026 đến hết mùa giải 2030 31 hợp tác với jasmine international và monomax",
+   "raw_predicates": [
+    "hợp tác với"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "produces",
+  "end": "campuchia",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "campuchia fpt telecom hoạt động thông qua con opennet từ năm 2012 trở thành một trong những nhà cung cấp dịch vụ internet tại campuchia",
+   "raw_predicates": [
+    "trở thành một trong những nhà cung cấp dịch vụ Internet lớn nhất tại"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "viễn thông fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "viễn thông fpt là thành viên của fpt được thành lập năm 1997",
+   "raw_predicates": [
+    "là công ty thành viên của"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "invests_in",
+  "end": "hệ thống cáp quang biển quốc tế",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "fpt telecom đã đầu tư mạnh mẽ vào các hệ thống cáp quang biển quốc tế",
+   "raw_predicates": [
+    "đầu tư vào các"
+   ],
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "partner_of",
+  "end": "giáo dục sengsavanh",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2018 trường đại học fpt hợp tác với giáo dục sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử theo nội dung hợp tác được công bố chương trình sử dụng giáo trình và giảng viên của trường đại học f",
+   "raw_predicates": [
+    "năm 2018 hợp tác với"
+   ],
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "thực thể trường đại học fpt",
+   "raw_predicates": [
+    "được đầu tư 100% vốn bởi"
+   ],
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "giáo dục sengsavanh",
+  "type": "partner_of",
+  "end": "lào",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2018 trường đại học fpt hợp tác với giáo dục sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử theo nội dung hợp tác được công bố chương trình sử dụng giáo trình và giảng viên của trường đại học f",
+   "raw_predicates": [
+    "hợp tác với Trường Đại học FPT triển khai chương trình đào tạo tại"
+   ],
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "partner_of",
+  "end": "thương mại điện tử",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2018 trường đại học fpt hợp tác với giáo dục sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử theo nội dung hợp tác được công bố chương trình sử dụng giáo trình và giảng viên của trường đại học f",
+   "raw_predicates": [
+    "hợp tác triển khai chương trình trong lĩnh vực"
+   ],
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "fpt edu",
+  "type": "develops",
+  "end": "chương trình đào tạo",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "tham gia mạng lưới này là cơ hội để fpt edu tăng cường giao lưu hợp tác học hỏi và trao đổi về phát triển các chương trình đào tạo",
+   "raw_predicates": [
+    "có cơ hội tăng cường giao lưu, hợp tác, học hỏi và trao đổi về phát triển"
+   ],
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt edu",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "ngày 25 03 2018 trường đại học fpt thuộc fpt edu đã chính thức được công nhận là thành viên liên kết của mạng lưới các trường đại học đông nam á",
+   "raw_predicates": [
+    "thuộc"
+   ],
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "partner_of",
+  "end": "kỹ thuật phần mềm",
+  "properties": {
+   "source": "kg-gen",
+   "status": "candidate",
+   "confidence": 0.6,
+   "evidence": "năm 2018 trường đại học fpt hợp tác với giáo dục sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử theo nội dung hợp tác được công bố chương trình sử dụng giáo trình và giảng viên của trường đại học f",
+   "raw_predicates": [
+    "hợp tác triển khai chương trình trong lĩnh vực"
+   ],
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ }
+]

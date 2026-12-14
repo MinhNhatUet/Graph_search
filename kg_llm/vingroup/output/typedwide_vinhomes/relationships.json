@@ -1,0 +1,60 @@
+[
+ {
+  "start": "vinhomes",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Được thành lập như một công ty con của Vingroup, công ty đã được tách ra vào năm 2018 và 10% cổ phần được bán trong một đợt IPO."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vinhomes",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vingroup (66,6%)",
+   "share_pct": "66,6%"
+  }
+ },
+ {
+  "start": "vinhomes",
+  "type": "owns",
+  "end": "landmark 81",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Công ty cũng là một trong những chủ sở hữu của tòa nhà cao nhất Việt Nam, Landmark 81."
+  }
+ },
+ {
+  "start": "hà nhật tân",
+  "type": "works_for",
+  "end": "đại học hoa sen",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hà Nhật Tân – một Kiến trúc sư và là giảng viên Đại học Hoa Sen, bảo rằng anh đã quá ngán ngẩm khi phải nghe những câu hỏi tương tự nên chỉ muốn trả lời một lần về… chuyện sinh tử.",
+   "role": "giảng viên"
+  }
+ },
+ {
+  "start": "phạm thiếu hoa",
+  "type": "holds_position",
+  "end": "vinhomes",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trong ĐHCĐ thường niên của Vinhomes năm 2022, ông Phạm Thiếu Hoa - Chủ tịch HĐQT Vinhomes cho biết, trong 5 năm tới doanh nghiệp này sẽ tập trung xây dựng khoảng 500.000 căn nhà ở xã hội tại khu vực vùng ven những đô thị lớn như: TP.HCM, Hà Nội, Hải Phòng, Quảng Ninh...",
+   "title": "Chủ tịch HĐQT"
+  }
+ }
+]

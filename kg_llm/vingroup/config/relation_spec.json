@@ -1,0 +1,680 @@
+{
+ "version": "2.0",
+ "_doc": "Single source of truth for relations. The LLM prompt, the direction fixer and the validator are all generated from this file. Edit here, not in code. from/to/inverse/group are copied from ontology/ontology.json (source of truth). extract=false: built by rules/taxonomy, kg-gen must not emit it.",
+ "node_types": {
+  "Person": "Một người cụ thể (có họ tên).",
+  "Organization": "Công ty, tập đoàn, trường, tổ chức, cơ quan, quỹ đầu tư, đơn vị trực thuộc.",
+  "Brand": "Thương hiệu hoặc chuỗi (FPT Shop, Long Châu).",
+  "Project": "Dự án, khu đô thị, tòa nhà, chương trình đầu tư.",
+  "Facility": "Cơ sở vật chất: nhà máy, trung tâm dữ liệu, campus, cảng.",
+  "Product": "Sản phẩm hoặc dịch vụ cụ thể.",
+  "Event": "Sự kiện, giải thưởng, hội nghị, cuộc thi.",
+  "Location": "Địa danh hành chính hoặc địa lý (không nối bằng quan hệ nào ngoài held_in).",
+  "Category": "Nhóm ngành (chỉ do taxonomy sinh, kg-gen không đụng tới)."
+ },
+ "groups": {
+  "Social": "Quan hệ giữa người với tổ chức hoặc người với người.",
+  "Organizational": "Cấu trúc tổ chức: công ty con, chi nhánh, thương hiệu, thành viên.",
+  "Ownership": "Sở hữu, sáng lập, đầu tư, mua lại.",
+  "Business": "Quan hệ kinh doanh giữa các tổ chức.",
+  "Production": "Phát triển, vận hành, sản xuất.",
+  "Event": "Tổ chức, tài trợ và tham gia sự kiện.",
+  "Spatial": "Vị trí/phân cấp hành chính.",
+  "Taxonomy": "Phân loại ngành."
+ },
+ "common_props": {
+  "source": "taxonomy | rule | seed | llm | wikidata",
+  "confidence": "0..1; llm tối đa 0.7 cho tới khi được kiểm tra",
+  "status": "accepted | candidate",
+  "evidence": "trích dẫn nguyên văn từ nguồn",
+  "since": "ngày/năm bắt đầu hiệu lực (ISO hoặc năm)",
+  "until": "ngày/năm kết thúc; trống nếu còn hiệu lực"
+ },
+ "relations": [
+  {
+   "name": "holds_position",
+   "group": "Social",
+   "from": [
+    "Person"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "definition": "A giữ chức vụ (title) tại tổ chức B.",
+   "inverse": "position_held_by",
+   "inverse_definition": "B có A giữ chức vụ.",
+   "render": "{s} giữ chức vụ {title} tại {o}",
+   "attrs": {
+    "title": {
+     "required": true,
+     "desc": "Chức danh: Chủ tịch, Tổng Giám đốc, Giám đốc, Trưởng phòng…"
+    },
+    "since": {},
+    "until": {}
+   },
+   "constraints": [
+    "no_self_loop"
+   ],
+   "example": "Trương Gia Bình → FPT {title: Chủ tịch HĐQT}",
+   "extract": true,
+   "ontology_constraint": "Bắt buộc title",
+   "direction_hint": "Subject là NGƯỜI, object là tổ chức. Bắt buộc có thuộc tính title (chức danh nguyên văn: Chủ tịch HĐQT, Tổng Giám đốc…). Thêm since/until nếu văn bản nêu."
+  },
+  {
+   "name": "works_for",
+   "group": "Social",
+   "from": [
+    "Person"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "definition": "A là nhân sự (nhân viên, thành viên) của tổ chức B, không ở cấp lãnh đạo có chức danh riêng.",
+   "inverse": "employs",
+   "inverse_definition": "B có A làm việc.",
+   "render": "{s} làm việc tại {o} với vai trò {role}",
+   "attrs": {
+    "role": {
+     "desc": "Vai trò: kỹ sư, trưởng phòng, chuyên viên…"
+    },
+    "department": {},
+    "since": {},
+    "until": {}
+   },
+   "constraints": [
+    "no_self_loop"
+   ],
+   "example": "Nguyễn Văn A → FPT Software {role: kỹ sư}",
+   "extract": true,
+   "ontology_constraint": "title/since/until",
+   "direction_hint": "Subject là NGƯỜI, object là tổ chức; dùng khi không có chức danh lãnh đạo cụ thể; ghi role nếu có."
+  },
+  {
+   "name": "endorses",
+   "group": "Social",
+   "from": [
+    "Person"
+   ],
+   "to": [
+    "Brand"
+   ],
+   "definition": "A là đại sứ hoặc gương mặt đại diện cho thương hiệu B.",
+   "inverse": "endorsed_by",
+   "inverse_definition": "B có A làm đại sứ.",
+   "render": "{s} là đại sứ của {o}",
+   "attrs": {
+    "since": {},
+    "until": {}
+   },
+   "example": "Đông Nhi → Heineken",
+   "extract": true,
+   "ontology_constraint": "Từ mẫu Tên (Brand)"
+  },
+  {
+   "name": "related_to",
+   "group": "Social",
+   "from": [
+    "Person"
+   ],
+   "to": [
+    "Person"
+   ],
+   "symmetric": true,
+   "definition": "A và B có quan hệ cá nhân (gia đình, họ hàng, vợ chồng).",
+   "inverse": "related_to",
+   "inverse_definition": "Đối xứng.",
+   "render": "{s} có quan hệ {kind} với {o}",
+   "attrs": {
+    "kind": {
+     "required": true,
+     "desc": "vợ chồng, anh em, cha con…"
+    }
+   },
+   "example": "Người A ↔ Người B {kind: anh em}",
+   "extract": true,
+   "ontology_constraint": "Đối xứng, có kind"
+  },
+  {
+   "name": "subsidiary_of",
+   "group": "Organizational",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "definition": "A là công ty con / đơn vị thành viên trực thuộc của B (B kiểm soát A).",
+   "inverse": "has_subsidiary",
+   "inverse_definition": "B có công ty con là A.",
+   "render": "{s} là công ty con của {o}",
+   "attrs": {
+    "share_pct": {
+     "desc": "Tỷ lệ sở hữu 0..100"
+    },
+    "since": {},
+    "until": {}
+   },
+   "constraints": [
+    "no_self_loop",
+    "acyclic"
+   ],
+   "needs_direction_check": true,
+   "example": "FPT Telecom → Tập đoàn FPT",
+   "extract": true,
+   "ontology_constraint": "Không tự tham chiếu, không chu trình",
+   "direction_hint": "Chủ thể (subject) là công ty CON/đơn vị trực thuộc; đối tượng (object) là công ty MẸ. 'X là công ty con của Y', 'X thuộc Y' => (X, subsidiary_of, Y). 'Y có công ty con X', 'Y sở hữu X' => (X, subsidiary_of, Y)."
+  },
+  {
+   "name": "branch_of",
+   "group": "Organizational",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Brand",
+    "Organization"
+   ],
+   "definition": "A là chi nhánh, cửa hàng hoặc cơ sở của thương hiệu/tổ chức B.",
+   "inverse": "has_branch",
+   "inverse_definition": "B có chi nhánh A.",
+   "render": "{s} là chi nhánh của {o}",
+   "attrs": {
+    "since": {},
+    "until": {}
+   },
+   "constraints": [
+    "no_self_loop"
+   ],
+   "example": "Long Châu - 69B Đình Phong Phú → FPT Long Châu",
+   "extract": true,
+   "ontology_constraint": "Outlet có đúng 1 branch_of"
+  },
+  {
+   "name": "brand_of",
+   "group": "Organizational",
+   "from": [
+    "Brand"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "definition": "A là thương hiệu do tổ chức B sở hữu.",
+   "inverse": "owns_brand",
+   "inverse_definition": "B sở hữu thương hiệu A.",
+   "render": "{s} là thương hiệu của {o}",
+   "attrs": {},
+   "example": "FPT Shop → FPT Retail",
+   "extract": true,
+   "ontology_constraint": "Brand thuộc ≥1 Organization"
+  },
+  {
+   "name": "member_of",
+   "group": "Organizational",
+   "from": [
+    "Person",
+    "Organization"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "definition": "A là thành viên của tổ chức/hiệp hội/HĐQT B.",
+   "inverse": "has_member",
+   "inverse_definition": "B có thành viên A.",
+   "render": "{s} là thành viên của {o} với vai trò {role}",
+   "attrs": {
+    "role": {},
+    "since": {},
+    "until": {}
+   },
+   "needs_direction_check": true,
+   "example": "Người A → Hội đồng quản trị FPT {role: thành viên HĐQT}",
+   "extract": true,
+   "ontology_constraint": "Hiệp hội/HTX",
+   "direction_hint": "Subject là thành viên, object là tổ chức/hội đồng."
+  },
+  {
+   "name": "owns",
+   "group": "Ownership",
+   "from": [
+    "Person",
+    "Organization"
+   ],
+   "to": [
+    "Organization",
+    "Project",
+    "Facility"
+   ],
+   "definition": "A sở hữu (toàn bộ hoặc một phần) B.",
+   "inverse": "owned_by",
+   "inverse_definition": "B thuộc sở hữu của A.",
+   "render": "{s} sở hữu {o}",
+   "attrs": {
+    "share_pct": {},
+    "since": {},
+    "until": {}
+   },
+   "constraints": [
+    "no_self_loop",
+    "acyclic"
+   ],
+   "needs_direction_check": true,
+   "example": "FPT → FPT Retail {share_pct: 46}",
+   "extract": true,
+   "ontology_constraint": "share_pct trong [0,100]",
+   "direction_hint": "Subject là bên SỞ HỮU, object là bên bị sở hữu. 'Y nắm X% cổ phần của X' => (Y, owns, X)."
+  },
+  {
+   "name": "founded_by",
+   "group": "Ownership",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Person",
+    "Organization"
+   ],
+   "definition": "Tổ chức A do B sáng lập.",
+   "inverse": "founder_of",
+   "inverse_definition": "B là người/đơn vị sáng lập A.",
+   "render": "{s} do {o} sáng lập",
+   "attrs": {
+    "date": {}
+   },
+   "needs_direction_check": true,
+   "example": "FPT → Trương Gia Bình {date: 1988}",
+   "extract": true,
+   "direction_hint": "Subject là tổ chức ĐƯỢC thành lập, object là người/đơn vị SÁNG LẬP. 'FPT do Trương Gia Bình sáng lập' => (FPT, founded_by, Trương Gia Bình). 'FPT thành lập X' => (X, founded_by, FPT)."
+  },
+  {
+   "name": "invests_in",
+   "group": "Ownership",
+   "from": [
+    "Person",
+    "Organization"
+   ],
+   "to": [
+    "Organization",
+    "Project"
+   ],
+   "definition": "A đầu tư vốn vào B.",
+   "inverse": "invested_by",
+   "inverse_definition": "B nhận đầu tư từ A.",
+   "render": "{s} đầu tư vào {o}",
+   "attrs": {
+    "amount": {},
+    "date": {},
+    "round": {}
+   },
+   "constraints": [
+    "no_self_loop"
+   ],
+   "needs_direction_check": true,
+   "example": "Intel Capital → FPT {date: 2005}",
+   "extract": true,
+   "direction_hint": "Subject là bên ĐẦU TƯ (bỏ vốn), object là bên NHẬN đầu tư. Mua lại toàn bộ công ty dùng 'acquired', không dùng invests_in."
+  },
+  {
+   "name": "acquired",
+   "group": "Ownership",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "definition": "A mua lại hoặc thâu tóm B.",
+   "inverse": "acquired_by",
+   "inverse_definition": "B bị A mua lại.",
+   "render": "{s} mua lại {o}",
+   "attrs": {
+    "date": {},
+    "value": {}
+   },
+   "constraints": [
+    "no_self_loop",
+    "acyclic"
+   ],
+   "needs_direction_check": true,
+   "example": "FPT → Intellinet Consulting {date: 2020}",
+   "extract": true,
+   "ontology_constraint": "Có date",
+   "direction_hint": "Subject là bên MUA, object là bên BỊ mua. 'FPT mua lại X' => (FPT, acquired, X). 'X bị FPT thâu tóm' => (FPT, acquired, X)."
+  },
+  {
+   "name": "partner_of",
+   "group": "Business",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "symmetric": true,
+   "definition": "A và B hợp tác kinh doanh (đối xứng).",
+   "inverse": "partner_of",
+   "inverse_definition": "Đối xứng.",
+   "render": "{s} hợp tác với {o}",
+   "attrs": {
+    "scope": {},
+    "since": {},
+    "until": {}
+   },
+   "constraints": [
+    "no_self_loop"
+   ],
+   "example": "FPT Telecom ↔ Monomax",
+   "extract": true,
+   "ontology_constraint": "Đối xứng",
+   "direction_hint": "Đối xứng; đặt bên nêu trước trong câu làm subject."
+  },
+  {
+   "name": "supplies",
+   "group": "Business",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Organization"
+   ],
+   "definition": "A cung cấp hàng hóa/dịch vụ cho B.",
+   "inverse": "supplied_by",
+   "inverse_definition": "B được A cung cấp.",
+   "render": "{s} cung cấp cho {o}",
+   "attrs": {
+    "product": {},
+    "since": {}
+   },
+   "needs_direction_check": true,
+   "example": "Synnex → FPT Trading",
+   "extract": true,
+   "ontology_constraint": "Không sinh tự động",
+   "direction_hint": "Subject là bên CUNG CẤP, object là bên nhận."
+  },
+  {
+   "name": "develops",
+   "group": "Production",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Project"
+   ],
+   "definition": "Tổ chức A là chủ đầu tư/phát triển dự án B.",
+   "inverse": "developed_by",
+   "inverse_definition": "Dự án B do A phát triển.",
+   "render": "{s} phát triển {o}",
+   "attrs": {
+    "since": {},
+    "until": {}
+   },
+   "example": "Vinhomes → Times City",
+   "extract": true
+  },
+  {
+   "name": "operates",
+   "group": "Production",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Facility"
+   ],
+   "definition": "A vận hành cơ sở/dự án B.",
+   "inverse": "operated_by",
+   "inverse_definition": "B do A vận hành.",
+   "render": "{s} vận hành {o}",
+   "attrs": {
+    "since": {},
+    "until": {}
+   },
+   "example": "FPT Telecom → Trung tâm dữ liệu",
+   "extract": true
+  },
+  {
+   "name": "produces",
+   "group": "Production",
+   "from": [
+    "Organization",
+    "Facility"
+   ],
+   "to": [
+    "Product"
+   ],
+   "definition": "A sản xuất hoặc cung cấp sản phẩm/dịch vụ cụ thể B.",
+   "inverse": "produced_by",
+   "inverse_definition": "B do A sản xuất/cung cấp.",
+   "render": "{s} cung cấp {o}",
+   "attrs": {
+    "since": {}
+   },
+   "example": "FPT Telecom → Internet cáp quang",
+   "extract": true
+  },
+  {
+   "name": "part_of",
+   "group": "Production",
+   "from": [
+    "Facility",
+    "Project"
+   ],
+   "to": [
+    "Project",
+    "Facility"
+   ],
+   "definition": "A là một bộ phận (cơ sở, hạng mục, đơn vị nội bộ) của B.",
+   "inverse": "has_part",
+   "inverse_definition": "B gồm bộ phận A.",
+   "render": "{s} là một phần của {o}",
+   "attrs": {},
+   "constraints": [
+    "no_self_loop",
+    "acyclic"
+   ],
+   "needs_direction_check": true,
+   "example": "Lô E2a-7 → Khu Công nghệ cao",
+   "extract": true,
+   "ontology_constraint": "Không chu trình",
+   "direction_hint": "Subject là bộ phận/hạng mục, object là cái lớn hơn chứa nó."
+  },
+  {
+   "name": "organizes",
+   "group": "Event",
+   "from": [
+    "Organization",
+    "Person"
+   ],
+   "to": [
+    "Event"
+   ],
+   "definition": "A tổ chức sự kiện B.",
+   "inverse": "organized_by",
+   "inverse_definition": "B do A tổ chức.",
+   "render": "{s} tổ chức {o}",
+   "attrs": {
+    "date": {}
+   },
+   "example": "FPT → FPT Techday",
+   "extract": true
+  },
+  {
+   "name": "sponsors",
+   "group": "Event",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Event"
+   ],
+   "definition": "A tài trợ cho sự kiện B.",
+   "inverse": "sponsored_by",
+   "inverse_definition": "B được A tài trợ.",
+   "render": "{s} tài trợ {o}",
+   "attrs": {
+    "amount": {},
+    "date": {}
+   },
+   "example": "Heineken → Lễ hội",
+   "extract": true
+  },
+  {
+   "name": "participates_in",
+   "group": "Event",
+   "from": [
+    "Person",
+    "Organization"
+   ],
+   "to": [
+    "Event"
+   ],
+   "definition": "A tham gia sự kiện B.",
+   "inverse": "has_participant",
+   "inverse_definition": "B có A tham gia.",
+   "render": "{s} tham gia {o} với vai trò {role}",
+   "attrs": {
+    "role": {},
+    "date": {}
+   },
+   "example": "FPT → Global CSR Summit {role: diễn giả}",
+   "extract": true,
+   "direction_hint": "Subject là người/tổ chức, object là SỰ KIỆN."
+  },
+  {
+   "name": "hosts",
+   "group": "Event",
+   "from": [
+    "Project",
+    "Facility",
+    "Location"
+   ],
+   "to": [
+    "Event"
+   ],
+   "definition": "Địa điểm/dự án A là nơi diễn ra sự kiện B.",
+   "inverse": "hosted_at",
+   "inverse_definition": "B diễn ra tại A.",
+   "render": "{s} là nơi diễn ra {o}",
+   "attrs": {
+    "date": {}
+   },
+   "example": "Times City → Hội chợ",
+   "extract": true,
+   "ontology_constraint": "Event có date hoặc nguồn"
+  },
+  {
+   "name": "held_in",
+   "group": "Event",
+   "from": [
+    "Event"
+   ],
+   "to": [
+    "Location"
+   ],
+   "definition": "Sự kiện A diễn ra tại địa danh B.",
+   "inverse": "hosts_event",
+   "inverse_definition": "B có sự kiện A.",
+   "render": "{s} diễn ra tại {o}",
+   "attrs": {
+    "date": {}
+   },
+   "example": "Lễ hội Muối → Bạc Liêu",
+   "extract": true
+  },
+  {
+   "name": "located_in",
+   "group": "Spatial",
+   "from": [
+    "Organization",
+    "Project",
+    "Facility",
+    "Event",
+    "Product"
+   ],
+   "to": [
+    "Location"
+   ],
+   "definition": "A đặt trụ sở/hoạt động tại địa danh B (B luôn là địa danh).",
+   "inverse": "contains",
+   "inverse_definition": "B là nơi đặt A.",
+   "render": "{s} đặt tại {o}",
+   "attrs": {},
+   "constraints": [
+    "no_self_loop"
+   ],
+   "example": "Trường Hy Vọng → Đà Nẵng",
+   "extract": false,
+   "ontology_constraint": "Gắn đơn vị hành chính nhỏ nhất biết được",
+   "direction_hint": "Subject là tổ chức/dự án/cơ sở, object là ĐỊA DANH. Không bao giờ đặt địa danh làm subject."
+  },
+  {
+   "name": "in_category",
+   "group": "Taxonomy",
+   "from": [
+    "Person",
+    "Organization",
+    "Brand",
+    "Project",
+    "Facility",
+    "Product",
+    "Event"
+   ],
+   "to": [
+    "Category"
+   ],
+   "inverse": "has_member",
+   "inverse_definition": "has_member",
+   "definition": "Highlands Coffee Q1 → Cà phê & quán đồ uống",
+   "example": "Highlands Coffee Q1 → Cà phê & quán đồ uống",
+   "attrs": {},
+   "extract": false
+  },
+  {
+   "name": "subcategory_of",
+   "group": "Taxonomy",
+   "from": [
+    "Category"
+   ],
+   "to": [
+    "Category"
+   ],
+   "inverse": "has_subcategory",
+   "inverse_definition": "has_subcategory",
+   "definition": "Cà phê & quán đồ uống → Dịch vụ lưu trú & ăn uống",
+   "example": "Cà phê & quán đồ uống → Dịch vụ lưu trú & ăn uống",
+   "attrs": {},
+   "extract": false
+  },
+  {
+   "name": "part_of_region",
+   "group": "Spatial",
+   "from": [
+    "Location"
+   ],
+   "to": [
+    "Location"
+   ],
+   "inverse": "has_part",
+   "inverse_definition": "has_part",
+   "definition": "Quận Hải Châu → Đà Nẵng",
+   "example": "Quận Hải Châu → Đà Nẵng",
+   "attrs": {},
+   "extract": false
+  },
+  {
+   "name": "operates_in",
+   "group": "Business",
+   "from": [
+    "Organization"
+   ],
+   "to": [
+    "Project",
+    "Facility"
+   ],
+   "inverse": "hosts_tenant",
+   "inverse_definition": "hosts_tenant",
+   "definition": "Le Monde Steak → Vincom Times City",
+   "example": "Le Monde Steak → Vincom Times City",
+   "attrs": {},
+   "extract": false
+  }
+ ]
+}

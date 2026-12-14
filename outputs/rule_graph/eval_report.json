@@ -1,0 +1,1149 @@
+{
+  "all_consistency_checks_passed": true,
+  "integrity_checks": {
+    "invalid_nodes": 0,
+    "dangling_edges": 0,
+    "duplicate_triples": 0,
+    "ontology_schema_violations": 0,
+    "cardinality_violations": {
+      "branch_of": 0,
+      "held_in": 0,
+      "located_in": 0,
+      "part_of_region": 0,
+      "has_address": 0,
+      "on_street": 0,
+      "subcategory_of": 0
+    },
+    "cycles_detected_in_dags": {
+      "subsidiary_of": false,
+      "branch_of": false,
+      "brand_of": false,
+      "acquired": false,
+      "part_of": false,
+      "part_of_region": false,
+      "merged_into": false,
+      "subcategory_of": false
+    }
+  },
+  "spatial_coverage_by_label": {
+    "Organization": {
+      "count": 230522,
+      "spatial_attached_pct": 77.28
+    },
+    "Project": {
+      "count": 1305,
+      "spatial_attached_pct": 39.31
+    },
+    "Facility": {
+      "count": 4590,
+      "spatial_attached_pct": 50.65
+    },
+    "Event": {
+      "count": 129,
+      "spatial_attached_pct": 20.16
+    },
+    "Product": {
+      "count": 230,
+      "spatial_attached_pct": 26.96
+    },
+    "ProductionArea": {
+      "count": 500,
+      "spatial_attached_pct": 100.0
+    }
+  },
+  "organization_enrichment": {
+    "organizations_total": 230522,
+    "with_branch_of": 28609,
+    "with_street_address": 21019,
+    "with_tax_code_mst": 1354,
+    "with_gps_coordinates": 22212,
+    "with_phone": 20363,
+    "with_website": 8299
+  },
+  "stratified_edge_samples": {
+    "acquired": [
+      {
+        "start_name": "Nvidia",
+        "type": "acquired",
+        "end_name": "VinBrain (startup AI y tế của Vingroup, Nvidia mua lại 12/2024)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Nvidia mua lại 12/2024"
+      },
+      {
+        "start_name": "Nvidia",
+        "type": "acquired",
+        "end_name": "Vbrain / VinBrain DrAid",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Nvidia mua lại "
+      },
+      {
+        "start_name": "Nvidia",
+        "type": "acquired",
+        "end_name": "VinBrain",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "NVIDIA đã mua lại "
+      },
+      {
+        "start_name": "Masan Group",
+        "type": "acquired",
+        "end_name": "Công ty CP Dịch vụ Thương mại Tổng hợp WinCommerce (WinMart+)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Tập đoàn Masan mua lại "
+      }
+    ],
+    "branch_of": [
+      {
+        "start_name": "Cộng Cà Phê (concept bao cấp)",
+        "type": "branch_of",
+        "end_name": "Cộng Cà Phê",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:Cộng Cà Phê"
+      },
+      {
+        "start_name": "Long Châu - 223B Cống Quỳnh, P. Cầu Ông Lãnh, TP. Hồ Chí Minh",
+        "type": "branch_of",
+        "end_name": "FPT Long Châu",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:FPT Long Châu"
+      },
+      {
+        "start_name": "LaBoong - Trà Ô Long Làng La Boong - 146 Vũ Phạm Hàm (Quận Cầu Giấy, Hà Nội)",
+        "type": "branch_of",
+        "end_name": "LaBoong",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "chain_cluster n=21"
+      },
+      {
+        "start_name": "Điểm BĐVHX Long Thới (Huyện Tiểu Cần, Trà Vinh)",
+        "type": "branch_of",
+        "end_name": "VNPost",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:VNPost"
+      },
+      {
+        "start_name": "WinMart Thăng Long A",
+        "type": "branch_of",
+        "end_name": "WinMart",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:WinMart"
+      }
+    ],
+    "brand_of": [
+      {
+        "start_name": "Điện Máy Xanh",
+        "type": "brand_of",
+        "end_name": "Công ty CP Đầu tư Thế Giới Di Động",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "GoGi House",
+        "type": "brand_of",
+        "end_name": "Golden Gate Group",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "Vietcombank",
+        "type": "brand_of",
+        "end_name": "Ngân hàng TMCP Ngoại thương Việt Nam",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "TH true mart",
+        "type": "brand_of",
+        "end_name": "Tập đoàn TH",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "VNVC",
+        "type": "brand_of",
+        "end_name": "Công ty CP Vacxin Việt Nam",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      }
+    ],
+    "develops": [
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Times City",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Khu đô thị Vinhomes Times City do Vinhomes phát triển và vận hành"
+      },
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Vinhomes Central Park",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Khu đô thị Vinhomes Central Park do Vinhomes phát triển tại TP.HCM"
+      },
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Vinhomes Smart City",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Đại đô thị Vinhomes Smart City do Vinhomes phát triển"
+      },
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Vinhomes Ocean Park",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Đại đô thị Vinhomes Ocean Park do Vinhomes phát triển"
+      }
+    ],
+    "endorses": [
+      {
+        "start_name": "Trấn Thành",
+        "type": "endorses",
+        "end_name": "Pepsi",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Lê Hoàng Phương",
+        "type": "endorses",
+        "end_name": "Hảo Hảo",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Sơn Tùng M-TP",
+        "type": "endorses",
+        "end_name": "Oppo",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Trấn Thành",
+        "type": "endorses",
+        "end_name": "Tiki",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Erik",
+        "type": "endorses",
+        "end_name": "Tiki",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      }
+    ],
+    "founded_by": [
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "founded_by",
+        "end_name": "Phạm Nhật Vượng",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Lịch sử hình thành Tập đoàn Vingroup"
+      },
+      {
+        "start_name": "Xanh SM (GSM, taxi điện)",
+        "type": "founded_by",
+        "end_name": "Vingroup Phạm Nhật Vượng",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Chủ tịch Vingroup Phạm Nhật Vượng sáng lập"
+      },
+      {
+        "start_name": "Vina Giày",
+        "type": "founded_by",
+        "end_name": "Vũ Chầm",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do ông Vũ Chầm sáng lập"
+      },
+      {
+        "start_name": "PhinDeli",
+        "type": "founded_by",
+        "end_name": "Phạm Đình Nguyên",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do doanh nhân Phạm Đình Nguyên sáng lập"
+      },
+      {
+        "start_name": "Xanh SM / Green SM (ứng dụng gọi xe điện của GSM — công ty của nhà sáng lập Vingroup, không phải công ty con Vingroup)",
+        "type": "founded_by",
+        "end_name": "Phạm Nhật Vượng",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Trích nguyên văn branch_E.jsonl: thành lập ngày 6/3/2023 bởi Chủ tịch Tập đoàn Vingroup Phạm Nhật Vượng"
+      }
+    ],
+    "has_address": [
+      {
+        "start_name": "The Square - Novotel (Tp. Nha Trang)",
+        "type": "has_address",
+        "end_name": "50 Tran Phu Street",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "MrP Bingsu & Tea - Trần Ngọc Quế (Quận Ninh Kiều, Cần Thơ)",
+        "type": "has_address",
+        "end_name": "9B Đ. Trần Ngọc Quế",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "Pharmacity DNPMC1724 - Số 72 Đường Âu Cơ, Quận Liên Chiểu, Thành phố Đà Nẵng",
+        "type": "has_address",
+        "end_name": "72 Âu Cơ",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "Blue garden homestay (Ninh Bình)",
+        "type": "has_address",
+        "end_name": "6 Nguyễn Văn Cừ",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "Long Châu - 12B/3 Nguyễn Văn Côn, P. Long Thuận, Tỉnh Đồng Tháp",
+        "type": "has_address",
+        "end_name": "12B/3 Nguyễn Văn Côn",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      }
+    ],
+    "held_in": [
+      {
+        "start_name": "Ngày hội Muối Sa Huỳnh (Quảng Ngãi)",
+        "type": "held_in",
+        "end_name": "Quảng Ngãi",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:province"
+      },
+      {
+        "start_name": "Giải Nhiệt 66 - Mía Đá, Nước Ép & Cafe (Quận Ba Đình, Hà Nội)",
+        "type": "held_in",
+        "end_name": "Quận Ba Đình",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Diễn đàn Công nghệ FPT Techday",
+        "type": "held_in",
+        "end_name": "Hà Nội",
+        "source": "seed_verified",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "verified_seed"
+      },
+      {
+        "start_name": "Giải Thưởng Foody - Huế (Tp. Huế, Huế)",
+        "type": "held_in",
+        "end_name": "Thành phố Huế",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Lễ Hội Bia Đức - Danang Beer Fest 2019 (Quận Sơn Trà)",
+        "type": "held_in",
+        "end_name": "Quận Sơn Trà",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      }
+    ],
+    "holds_position": [
+      {
+        "start_name": "Lê Văn Anh",
+        "type": "holds_position",
+        "end_name": "Văn phòng Luật sư Lê Văn Anh (Đà Nẵng)",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng luật sư <Họ Tên>'"
+      },
+      {
+        "start_name": "Nguyễn Hoàng Dũng",
+        "type": "holds_position",
+        "end_name": "Văn phòng luật sư Nguyễn Hoàng Dũng",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng luật sư <Họ Tên>'"
+      },
+      {
+        "start_name": "Nguyễn Đức Huấn",
+        "type": "holds_position",
+        "end_name": "Văn Phòng Công Chứng Nguyễn Đức Huấn",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng công chứng <Họ Tên>'"
+      },
+      {
+        "start_name": "Phan Đình Việt",
+        "type": "holds_position",
+        "end_name": "Văn Phòng Công Chứng Phan Đình Việt",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng công chứng <Họ Tên>'"
+      },
+      {
+        "start_name": "Nguyễn Thanh Tâm",
+        "type": "holds_position",
+        "end_name": "Văn phòng Luật sư Nguyễn Thanh Tâm (Cần Thơ)",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng luật sư <Họ Tên>'"
+      }
+    ],
+    "hosts": [
+      {
+        "start_name": "Times City",
+        "type": "hosts",
+        "end_name": "Hội chợ Xuân Times City",
+        "source": "seed_verified",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "Hoạt động hội chợ lễ hội thương mại tổ chức tại quảng trường & TTTM Times City"
+      },
+      {
+        "start_name": "Vinhomes Ocean Park",
+        "type": "hosts",
+        "end_name": "Lễ hội Ánh sáng Vinhomes Ocean Park",
+        "source": "seed_verified",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Sự kiện lễ hội cộng đồng tổ chức tại Vinhomes Ocean Park"
+      },
+      {
+        "start_name": "Times City",
+        "type": "hosts",
+        "end_name": "Nhạc nước Times City",
+        "source": "seed_verified",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Quảng trường nhạc nước trung tâm thuộc Khu đô thị Times City"
+      }
+    ],
+    "in_category": [
+      {
+        "start_name": "Công ty TNHH Du lịch Kim",
+        "type": "in_category",
+        "end_name": "Đại lý du lịch & văn phòng đại diện (bán lẻ tour, không trực tiếp tổ chức)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Đặc Sản Trần - Phạm Văn Đồng",
+        "type": "in_category",
+        "end_name": "Nhà hàng & quán ăn (cơ sở ăn uống có địa điểm — mọi loại hình ẩm thực)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Vườn Nhãn - Phát Đạt (Tp. Sóc Trăng, Sóc Trăng)",
+        "type": "in_category",
+        "end_name": "Nhà hàng & quán ăn (cơ sở ăn uống có địa điểm — mọi loại hình ẩm thực)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Hoàng Long - Nước Mía, Bánh Mì - Bà Triệu (Quận Hai Bà Trưng, Hà Nội)",
+        "type": "in_category",
+        "end_name": "Cà phê & quán đồ uống (coffee shop, trà sữa, quán nước có địa điểm)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Về Nguồn - Quán Ăn Gia Đình (Quận Cái Răng, Cần Thơ)",
+        "type": "in_category",
+        "end_name": "Nhà hàng & quán ăn (cơ sở ăn uống có địa điểm — mọi loại hình ẩm thực)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      }
+    ],
+    "invests_in": [
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Sheraton Can Tho",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Tập đoàn Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Melia Vinpearl Hai Phong Rivera",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Vinpearl Luxury Landmark 81",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Melia Vinpearl Phủ Lý",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Khách sạn Meliá Vinpearl Thanh Hóa",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư"
+      }
+    ],
+    "located_in": [
+      {
+        "start_name": "nhà nghỉ Thái An (Tây Ninh)",
+        "type": "located_in",
+        "end_name": "Tây Ninh",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:province"
+      },
+      {
+        "start_name": "2 Khu 1",
+        "type": "located_in",
+        "end_name": "Phường Bãi Cháy",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "address_admin_attachment"
+      },
+      {
+        "start_name": "Đức Dũng - Bia Hơi Hà Nội (Huyện Gia Lâm, Hà Nội)",
+        "type": "located_in",
+        "end_name": "Huyện Gia Lâm",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "MOMO Cafe Kids & Restaurant (Quận 7, TP.HCM)",
+        "type": "located_in",
+        "end_name": "Quận 7",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Tiến Loan - Vịt Nướng (Tp. Nam Định, Nam Định)",
+        "type": "located_in",
+        "end_name": "Thành phố Nam Định",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      }
+    ],
+    "merged_into": [
+      {
+        "start_name": "Xã Cường Lợi",
+        "type": "merged_into",
+        "end_name": "Xã Châu Sơn",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Nhị Khê",
+        "type": "merged_into",
+        "end_name": "Xã Thường Tín",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Thanh Lương",
+        "type": "merged_into",
+        "end_name": "Xã Xuân Lâm",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Thượng Lan",
+        "type": "merged_into",
+        "end_name": "Phường Tự Lạn",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Diên Thạnh",
+        "type": "merged_into",
+        "end_name": "Xã Diên Lạc",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      }
+    ],
+    "on_street": [
+      {
+        "start_name": "12 1 Tháng 5",
+        "type": "on_street",
+        "end_name": "1 Tháng 5",
+        "source": "poi_enrichment",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "street:house"
+      },
+      {
+        "start_name": "HALAL AL-SHAM SAIGON - Võ Văn Kiệt (Quận 1, TP.HCM)",
+        "type": "on_street",
+        "end_name": "Võ Văn Kiệt",
+        "source": "rule",
+        "confidence": 0.82,
+        "status": "accepted",
+        "evidence": "street_only:lexicon"
+      },
+      {
+        "start_name": "Tiny Post Cafe - Phùng Khoang (Quận Nam Từ Liêm, Hà Nội)",
+        "type": "on_street",
+        "end_name": "Phùng Khoang",
+        "source": "rule",
+        "confidence": 0.82,
+        "status": "accepted",
+        "evidence": "street_only:lexicon"
+      },
+      {
+        "start_name": "Phố Hàng Rong - Trương Công Định (Tp. Sóc Trăng, Sóc Trăng)",
+        "type": "on_street",
+        "end_name": "Trương Công Định",
+        "source": "rule",
+        "confidence": 0.82,
+        "status": "accepted",
+        "evidence": "street_only:lexicon"
+      },
+      {
+        "start_name": "Cosy Coffee - Phạm Ngũ Lão (Tp. Trà Vinh, Trà Vinh)",
+        "type": "on_street",
+        "end_name": "Phạm Ngũ Lão",
+        "source": "rule",
+        "confidence": 0.82,
+        "status": "accepted",
+        "evidence": "street_only:lexicon"
+      }
+    ],
+    "operates": [
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Bến Tre",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc dòng Vincom Plaza của Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Cộng Hòa",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Điện Biên Phủ",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Cao Lãnh",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Mỹ Tho",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      }
+    ],
+    "operates_in": [
+      {
+        "start_name": "Bánh Mì Bích - Chợ Thủ Dầu Một",
+        "type": "operates_in",
+        "end_name": "Chợ Thủ Dầu Một",
+        "source": "rule",
+        "confidence": 0.84,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Facility'"
+      },
+      {
+        "start_name": "48 Bistro - Beefsteak & Món Âu - Crescent Mall (Quận 7, TP.HCM)",
+        "type": "operates_in",
+        "end_name": "Crescent Mall",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      },
+      {
+        "start_name": "TOUS les JOURS - IPH (Quận Cầu Giấy, Hà Nội)",
+        "type": "operates_in",
+        "end_name": "Keangnam Landmark",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      },
+      {
+        "start_name": "Gà Rán KFC - Big C Buôn Ma Thuột (Thành Phố Buôn Ma Thuột, Đắk Lắk)",
+        "type": "operates_in",
+        "end_name": "Big C Buôn Ma Thuột",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      },
+      {
+        "start_name": "On-Yasai Shabu Shabu - Buffet Lẩu - Aeon Mall Bình Dương (Thị Xã Thuận An, Bình Dương)",
+        "type": "operates_in",
+        "end_name": "AEON Mall Bình Dương",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      }
+    ],
+    "organizes": [
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "organizes",
+        "end_name": "Diễn đàn Công nghệ FPT Techday",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Diễn đàn công nghệ thường niên do Tập đoàn FPT tổ chức"
+      }
+    ],
+    "owns": [
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "owns",
+        "end_name": "Công ty CP VinBigData (Long Biên, Hà Nội)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Vingroup góp 99%"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "owns",
+        "end_name": "Công ty CP VinBigData",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Vingroup góp 99%"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "owns",
+        "end_name": "Công ty CP VinAI (Long Biên, Hà Nội)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Vingroup góp 99,8%"
+      }
+    ],
+    "part_of": [
+      {
+        "start_name": "Tuyến đường mỏ apatit Lào Cai về nhà máy tuyển",
+        "type": "part_of",
+        "end_name": "nhà máy tuyển",
+        "source": "rule",
+        "confidence": 0.84,
+        "status": "accepted",
+        "evidence": "pattern 'Sub-unit of parent facility'"
+      },
+      {
+        "start_name": "Vincom Mega Mall Times City",
+        "type": "part_of",
+        "end_name": "Times City",
+        "source": "seed_verified",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "TTTM Vincom Mega Mall Times City nằm trong quần thể Khu đô thị Times City (458 Minh Khai)"
+      },
+      {
+        "start_name": "Trạm biến áp 110kV nhà máy điện gió",
+        "type": "part_of",
+        "end_name": "nhà máy điện gió",
+        "source": "rule",
+        "confidence": 0.84,
+        "status": "accepted",
+        "evidence": "pattern 'Sub-unit of parent facility'"
+      }
+    ],
+    "part_of_region": [
+      {
+        "start_name": "Phường Đồng Hới",
+        "type": "part_of_region",
+        "end_name": "Thành phố Đồng Hới",
+        "source": "rule",
+        "confidence": 0.85,
+        "status": "candidate",
+        "evidence": "parsed_from_address"
+      },
+      {
+        "start_name": "Xã Đông Thạnh",
+        "type": "part_of_region",
+        "end_name": "Huyện Châu Thành",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      },
+      {
+        "start_name": "Xã Thi Sơn",
+        "type": "part_of_region",
+        "end_name": "Huyện Kim Bảng",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      },
+      {
+        "start_name": "Phường 2",
+        "type": "part_of_region",
+        "end_name": "Quận 5",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      },
+      {
+        "start_name": "Xã Đồng Xuân",
+        "type": "part_of_region",
+        "end_name": "Huyện Thanh Ba",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      }
+    ],
+    "participates_in": [
+      {
+        "start_name": "Phạm Nhật Vượng",
+        "type": "participates_in",
+        "end_name": "Lễ trao giải Khoa học Công nghệ Toàn cầu VinFuture",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Ông Phạm Nhật Vượng đồng sáng lập và tham dự Lễ trao giải VinFuture"
+      }
+    ],
+    "partner_of": [
+      {
+        "start_name": "Melia Hotels International",
+        "type": "partner_of",
+        "end_name": "Tập đoàn Vingroup",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư, Melia Hotels International quản lý"
+      }
+    ],
+    "produces": [
+      {
+        "start_name": "Vùng sầu riêng Krông Pắc",
+        "type": "produces",
+        "end_name": "Chỉ dẫn địa lý sầu riêng Krông Pắc",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'sầu riêng' and place"
+      },
+      {
+        "start_name": "Vùng vải thiều Thanh Hà",
+        "type": "produces",
+        "end_name": "Chỉ dẫn địa lý vải thiều Thanh Hà",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'vải thiều' and place"
+      },
+      {
+        "start_name": "Vùng sầu riêng Khánh Sơn",
+        "type": "produces",
+        "end_name": "Nhãn hiệu sầu riêng Khánh Sơn",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'sầu riêng' and place"
+      },
+      {
+        "start_name": "Vùng mít Thái Cai Lậy Tiền Giang",
+        "type": "produces",
+        "end_name": "Nhãn hiệu mít Thái Cai Lậy",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'mít Thái' and place"
+      },
+      {
+        "start_name": "Vùng thanh long Hàm Tân Bình Thuận",
+        "type": "produces",
+        "end_name": "Nhãn hiệu thanh long Bình Thuận",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'thanh long' and place"
+      }
+    ],
+    "sponsors": [
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "sponsors",
+        "end_name": "Lễ trao giải Khoa học Công nghệ Toàn cầu VinFuture",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Quỹ VinFuture do ông Phạm Nhật Vượng và Tập đoàn Vingroup sáng lập tài trợ"
+      },
+      {
+        "start_name": "Tập đoàn Trung Nguyên Legend",
+        "type": "sponsors",
+        "end_name": "Lễ hội Cà phê Buôn Ma Thuột",
+        "source": "seed_verified",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "Trung Nguyên Legend đồng hành và tài trợ Lễ hội Cà phê Buôn Ma Thuột"
+      }
+    ],
+    "subcategory_of": [
+      {
+        "start_name": "Chất tẩy rửa & hóa chất tiêu dùng",
+        "type": "subcategory_of",
+        "end_name": "Công nghiệp hóa chất & phân bón",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Khai thác than",
+        "type": "subcategory_of",
+        "end_name": "Năng lượng & khai khoáng",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Nền tảng TMDT & marketplace",
+        "type": "subcategory_of",
+        "end_name": "Khởi nghiệp & kinh tế số",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Phá dỡ công trình & giải phóng mặt bằng",
+        "type": "subcategory_of",
+        "end_name": "Xây dựng & Thi công",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Nhựa tổng hợp & polymer công nghiệp",
+        "type": "subcategory_of",
+        "end_name": "Công nghiệp hóa chất & phân bón",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      }
+    ],
+    "subsidiary_of": [
+      {
+        "start_name": "Công ty CP Thủy sản I.D.I (IDI Corp)",
+        "type": "subsidiary_of",
+        "end_name": "IDI Corp",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(IDI Corp)'"
+      },
+      {
+        "start_name": "Megan Holdings (OOH)",
+        "type": "subsidiary_of",
+        "end_name": "Công ty CP Truyền thông Chicilon Media",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(OOH)'"
+      },
+      {
+        "start_name": "Nông trường cao su Xa Mát (Cao su Tân Biên)",
+        "type": "subsidiary_of",
+        "end_name": "Nông trường cao su Tân Hiệp (Cao su Tân Biên)",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(Cao su Tân Biên)'"
+      },
+      {
+        "start_name": "Anpha (BĐS)",
+        "type": "subsidiary_of",
+        "end_name": "Tiên Phong (BĐS)",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(BĐS)'"
+      },
+      {
+        "start_name": "Bộ tem Con giáp - Năm Tý (VNCH)",
+        "type": "subsidiary_of",
+        "end_name": "Bộ tem Khí tượng Quốc tế (VNCH)",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(VNCH)'"
+      }
+    ],
+    "supplies": [
+      {
+        "start_name": "VinFast",
+        "type": "supplies",
+        "end_name": "Xanh SM / Green SM (ứng dụng gọi xe điện của GSM — công ty của nhà sáng lập Vingroup, không phải công ty con Vingroup)",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Mô tả bản ghi Xanh SM trong branch_E.jsonl: sử dụng 100% xe điện VinFast"
+      }
+    ],
+    "works_for": [
+      {
+        "start_name": "Hoàng Văn Ngọc",
+        "type": "works_for",
+        "end_name": "Công ty TNHH Phần mềm Tinh Vân (Tinhvan)",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Org)', non-advertising taxonomy"
+      }
+    ]
+  }
+}

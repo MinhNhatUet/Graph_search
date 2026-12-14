@@ -1,0 +1,112 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "FPT Shop là thương hiệu thuộc Công ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT (gọi tắt là FPT Retail, mã chứng Khoán: FRT).",
+  "object": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+  "object_kind": "Organization",
+  "predicate": "brand_of",
+  "subject": "FPT Shop",
+  "subject_kind": "Brand",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Quốc gia: Việt Nam",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Shop",
+  "subject_kind": "Brand",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "16/5/2016 Cửa hàng FPT số 20 Đông Các (quận Đống Đa, Hà Nội) bị phản ánh bán hàng sai nội dung quảng cáo.",
+  "object": "FPT Shop",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Cửa hàng FPT số 20 Đông Các",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "16/5/2016 Cửa hàng FPT số 20 Đông Các (quận Đống Đa, Hà Nội) bị phản ánh bán hàng sai nội dung quảng cáo.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Cửa hàng FPT số 20 Đông Các",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "21/9/2022 xảy ra sự việc nhân viên FPT Shop chi nhánh số 8 Láng Hạ (Hà Nội) đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính.",
+  "object": "FPT Shop",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "FPT Shop chi nhánh số 8 Láng Hạ",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "21/9/2022 xảy ra sự việc nhân viên FPT Shop chi nhánh số 8 Láng Hạ (Hà Nội) đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Shop chi nhánh số 8 Láng Hạ",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "31/10/2022 FPT Shop - Số 1 Kim Đồng bị UBND Thành phố Cao Bằng xử phạt vì vi phạm quảng cáo làm ảnh hưởng đễn mỹ quan đô thị.",
+  "object": "FPT Shop",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "FPT Shop - Số 1 Kim Đồng",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "31/10/2022 FPT Shop - Số 1 Kim Đồng bị UBND Thành phố Cao Bằng xử phạt vì vi phạm quảng cáo làm ảnh hưởng đễn mỹ quan đô thị.",
+  "object": "Cao Bằng",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Shop - Số 1 Kim Đồng",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Năm 2019, một khách hàng ở phường Hoàng Liệt, quận Hoàng Mai, Hà Nội phản ánh về dịch vụ bảo hành, chăm sóc khách hàng tại FPT Shop (Chi nhánh FPT Shop tại Linh Đàm, phường Hoàng Liệt, quận Hoàng Mai) bất nhất, mất nhiều thời gian của khách hàng.",
+  "object": "FPT Shop",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Chi nhánh FPT Shop tại Linh Đàm",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Năm 2019, một khách hàng ở phường Hoàng Liệt, quận Hoàng Mai, Hà Nội phản ánh về dịch vụ bảo hành, chăm sóc khách hàng tại FPT Shop (Chi nhánh FPT Shop tại Linh Đàm, phường Hoàng Liệt, quận Hoàng Mai) bất nhất, mất nhiều thời gian của khách hàng.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Chi nhánh FPT Shop tại Linh Đàm",
+  "subject_kind": "Organization",
+  "chunk": 1
+ }
+]

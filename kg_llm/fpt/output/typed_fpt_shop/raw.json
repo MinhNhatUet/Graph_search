@@ -1,0 +1,10 @@
+[
+ {
+  "attributes": [],
+  "evidence": "21/9/2022 xảy ra sự việc nhân viên FPT Shop chi nhánh số 8 Láng Hạ (Hà Nội) đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính.",
+  "object": "Hà Nội",
+  "predicate": "located_in",
+  "subject": "FPT Shop",
+  "chunk": 1
+ }
+]

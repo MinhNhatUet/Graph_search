@@ -1,0 +1,204 @@
+[
+ {
+  "start": "trường đại học vinuni",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trường Đại học VinUni (tên đầy đủ là VinUniversity) là một trường đại học tư thục tại Hà Nội, Việt Nam, trực thuộc Tập đoàn Vingroup."
+  }
+ },
+ {
+  "start": "trường đại học vinuni",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trường Đại học VinUni (tên đầy đủ là VinUniversity) là một trường đại học tư thục tại Hà Nội, Việt Nam, trực thuộc Tập đoàn Vingroup."
+  }
+ },
+ {
+  "start": "trường đại học vinuni",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trường Đại học VinUni (tên đầy đủ là VinUniversity) là một trường đại học tư thục tại Hà Nội, Việt Nam, trực thuộc Tập đoàn Vingroup."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "trường kinh doanh cornell sc johnson",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 11 năm 2017, Vingroup bắt đầu hợp tác với Trường Kinh doanh Cornell SC Johnson thuộc Đại học Cornell để khảo sát khả năng thành lập một trường đại học tư thục tại Việt Nam.",
+   "scope": "khảo sát khả năng thành lập một trường đại học tư thục tại Việt Nam",
+   "since": "Tháng 11 năm 2017"
+  }
+ },
+ {
+  "start": "trường kinh doanh cornell sc johnson",
+  "type": "subsidiary_of",
+  "end": "đại học cornell",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 11 năm 2017, Vingroup bắt đầu hợp tác với Trường Kinh doanh Cornell SC Johnson thuộc Đại học Cornell để khảo sát khả năng thành lập một trường đại học tư thục tại Việt Nam."
+  }
+ },
+ {
+  "start": "trường đại học vinuni",
+  "type": "partner_of",
+  "end": "đại học cornell",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khi thành lập, Trường Đại học VinUni hợp tác với hai trường là Đại học Cornell và Đại học Pennsylvania trong các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng.",
+   "scope": "các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng"
+  }
+ },
+ {
+  "start": "trường đại học vinuni",
+  "type": "partner_of",
+  "end": "đại học pennsylvania",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khi thành lập, Trường Đại học VinUni hợp tác với hai trường là Đại học Cornell và Đại học Pennsylvania trong các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng.",
+   "scope": "các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "đại học cornell",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 4 năm 2018, Vingroup ký kết thỏa thuận hợp tác với Đại học Cornell và Đại học Pennsylvania, trong đó Đại học Pennsylvania tham gia phát triển các chương trình đào tạo y khoa.",
+   "scope": "thỏa thuận hợp tác",
+   "since": "Tháng 4 năm 2018"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "đại học pennsylvania",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 4 năm 2018, Vingroup ký kết thỏa thuận hợp tác với Đại học Cornell và Đại học Pennsylvania, trong đó Đại học Pennsylvania tham gia phát triển các chương trình đào tạo y khoa.",
+   "scope": "thỏa thuận hợp tác; Đại học Pennsylvania tham gia phát triển các chương trình đào tạo y khoa",
+   "since": "Tháng 4 năm 2018"
+  }
+ },
+ {
+  "start": "david bangsberg",
+  "type": "holds_position",
+  "end": "trung tâm sức khỏe toàn cầu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Từ năm học 2023–2024, GS-BS David Bangsberg, nguyên Giám đốc Trung tâm Sức khỏe Toàn cầu tại Bệnh viện Massachusetts General bắt đầu đảm nhiệm vai trò Hiệu trưởng kiêm Viện trưởng Viện Khoa học Sức khỏe.",
+   "title": "Giám đốc",
+   "former": "true"
+  }
+ },
+ {
+  "start": "david bangsberg",
+  "type": "holds_position",
+  "end": "viện khoa học sức khỏe",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Từ năm học 2023–2024, GS-BS David Bangsberg, nguyên Giám đốc Trung tâm Sức khỏe Toàn cầu tại Bệnh viện Massachusetts General bắt đầu đảm nhiệm vai trò Hiệu trưởng kiêm Viện trưởng Viện Khoa học Sức khỏe.",
+   "title": "Viện trưởng",
+   "since": "Từ năm học 2023–2024"
+  }
+ },
+ {
+  "start": "vinuni",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Theo bảng xếp hạng SARAP Ranking, trường đứng đầu về chỉ số hiệu suất công bố khoa học trong số các cơ sở giáo dục đại học tại Việt Nam được khảo sát với chỉ số hiệu suất E=3,16 ở nửa đầu năm và E=4,15 cho cả năm 2024."
+  }
+ },
+ {
+  "start": "yap peng tan",
+  "type": "holds_position",
+  "end": "đại học công nghệ nanyang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Yap-Peng Tan, nguyên Quyền Hiệu trưởng Trường Kỹ thuật, Đại học Công nghệ Nanyang (NTU), Singapore.",
+   "title": "Quyền Hiệu trưởng Trường Kỹ thuật",
+   "former": "true"
+  }
+ },
+ {
+  "start": "đại học công nghệ nanyang",
+  "type": "located_in",
+  "end": "singapore",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Yap-Peng Tan, nguyên Quyền Hiệu trưởng Trường Kỹ thuật, Đại học Công nghệ Nanyang (NTU), Singapore."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "invests_in",
+  "end": "vinuni",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Cùng thời gian, VinUni triển khai chương trình tuyển dụng học thuật với quy mô lớn và tăng mức đầu tư của Vingroup lên 9.300 tỷ đồng.",
+   "amount": "9.300 tỷ đồng"
+  }
+ },
+ {
+  "start": "vinuni",
+  "type": "located_in",
+  "end": "gia lâm",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khuôn viên VinUni tọa lạc trong khu đô thị Vinhomes Ocean Park, Gia Lâm, Hà Nội."
+  }
+ },
+ {
+  "start": "vinuni",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khuôn viên VinUni tọa lạc trong khu đô thị Vinhomes Ocean Park, Gia Lâm, Hà Nội."
+  }
+ }
+]

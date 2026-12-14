@@ -1,0 +1,79 @@
+[
+ {
+  "attributes": [],
+  "evidence": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (tiếng Anh: FPT Digital Retail Joint Stock Company), gọi tắt là FPT Retail được thành lập từ năm 2012 tại Việt Nam, là một thành viên của Tập đoàn FPT.",
+  "object": "Tập đoàn FPT",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Retail",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Shop",
+  "predicate": "owns",
+  "subject": "FPT Retail",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Retail",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Pharma",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "FPT Shop là hệ thống bán lẻ đầu tiên ở Việt Nam được cấp chứng chỉ ISO 9001:2000 về quản lý chất lượng theo tiêu chuẩn quốc tế.",
+  "object": "Việt Nam",
+  "predicate": "located_in",
+  "subject": "FPT Shop",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "FPT Pharma (thành lập ngày 13/9/2018): sở hữu chuỗi Nhà thuốc Long Châu chuyên kinh doanh dược phẩm, dụng cụ y khoa, thực phẩm chức năng chính hãng.",
+  "object": "Nhà thuốc Long Châu",
+  "predicate": "owns",
+  "subject": "FPT Pharma",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+  "object": "FPT Retail",
+  "predicate": "subsidiary_of",
+  "subject": "Dược phẩm FPT Long Châu",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "75%"
+   }
+  ],
+  "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+  "object": "Dược phẩm FPT Long Châu",
+  "predicate": "owns",
+  "subject": "FPT Retail",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Shop",
+  "predicate": "owns",
+  "subject": "FPT Retail",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Retail",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Pharma",
+  "chunk": 3
+ }
+]

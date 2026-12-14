@@ -1,0 +1,101 @@
+[
+ {
+  "start": "fpt shop",
+  "type": "brand_of",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT Shop là thương hiệu thuộc Công ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT (gọi tắt là FPT Retail, mã chứng Khoán: FRT)."
+  }
+ },
+ {
+  "start": "cửa hàng fpt số 20 đông các",
+  "type": "branch_of",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "16/5/2016 Cửa hàng FPT số 20 Đông Các (quận Đống Đa, Hà Nội) bị phản ánh bán hàng sai nội dung quảng cáo."
+  }
+ },
+ {
+  "start": "cửa hàng fpt số 20 đông các",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "16/5/2016 Cửa hàng FPT số 20 Đông Các (quận Đống Đa, Hà Nội) bị phản ánh bán hàng sai nội dung quảng cáo."
+  }
+ },
+ {
+  "start": "fpt shop chi nhánh số 8 láng hạ",
+  "type": "branch_of",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "21/9/2022 xảy ra sự việc nhân viên FPT Shop chi nhánh số 8 Láng Hạ (Hà Nội) đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính."
+  }
+ },
+ {
+  "start": "fpt shop chi nhánh số 8 láng hạ",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "21/9/2022 xảy ra sự việc nhân viên FPT Shop chi nhánh số 8 Láng Hạ (Hà Nội) đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính."
+  }
+ },
+ {
+  "start": "fpt shop số 1 kim đồng",
+  "type": "branch_of",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "31/10/2022 FPT Shop - Số 1 Kim Đồng bị UBND Thành phố Cao Bằng xử phạt vì vi phạm quảng cáo làm ảnh hưởng đễn mỹ quan đô thị."
+  }
+ },
+ {
+  "start": "fpt shop số 1 kim đồng",
+  "type": "located_in",
+  "end": "cao bằng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "31/10/2022 FPT Shop - Số 1 Kim Đồng bị UBND Thành phố Cao Bằng xử phạt vì vi phạm quảng cáo làm ảnh hưởng đễn mỹ quan đô thị."
+  }
+ },
+ {
+  "start": "chi nhánh fpt shop tại linh đàm",
+  "type": "branch_of",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2019, một khách hàng ở phường Hoàng Liệt, quận Hoàng Mai, Hà Nội phản ánh về dịch vụ bảo hành, chăm sóc khách hàng tại FPT Shop (Chi nhánh FPT Shop tại Linh Đàm, phường Hoàng Liệt, quận Hoàng Mai) bất nhất, mất nhiều thời gian của khách hàng."
+  }
+ },
+ {
+  "start": "chi nhánh fpt shop tại linh đàm",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2019, một khách hàng ở phường Hoàng Liệt, quận Hoàng Mai, Hà Nội phản ánh về dịch vụ bảo hành, chăm sóc khách hàng tại FPT Shop (Chi nhánh FPT Shop tại Linh Đàm, phường Hoàng Liệt, quận Hoàng Mai) bất nhất, mất nhiều thời gian của khách hàng."
+  }
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trụ sở chính: Thành phố Hồ Chí Minh",
+  "object": "Thành phố Hồ Chí Minh",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Sendo.vn",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Quốc gia: Việt Nam",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Sendo.vn",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "It is a subsidiary of Vietnamese software conglomerate FPT Corporation.",
+  "object": "Tập đoàn FPT",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Sendo.vn",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "7 July 2014"
+   },
+   {
+    "name": "value",
+    "value": "VND10 billion ($US 469,500)"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "On 7 July 2014, Sendo acquired its rival, a  Vietnamese e-commerce pioneer 123 Mua from consumer technology company VNG Corporation for VND10 billion ($US 469,500).",
+  "object": "123 Mua",
+  "object_kind": "Organization",
+  "predicate": "acquired",
+  "subject": "Sendo.vn",
+  "subject_kind": "Organization",
+  "chunk": 0
+ }
+]

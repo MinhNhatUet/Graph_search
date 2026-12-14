@@ -1,0 +1,102 @@
+# Root Docker Compose for Vietnam Multi-Domain Knowledge Graph (Neo4j + Text2Cypher UI + Pipeline)
+name: kg_poc
+
+services:
+  neo4j:
+    image: neo4j:5.26.0-community
+    container_name: kg_poc_neo4j
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: ${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-kgpassword}
+      NEO4J_server_memory_heap_max__size: 2G
+      NEO4J_server_memory_pagecache_size: 1G
+    ports:
+      - "127.0.0.1:${NEO4J_HTTP_PORT:-7476}:7474"
+      - "127.0.0.1:${NEO4J_BOLT_PORT:-7689}:7687"
+    volumes:
+      - kg_poc_neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u ${NEO4J_USER:-neo4j} -p ${NEO4J_PASSWORD:-kgpassword} 'RETURN 1' || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  ui:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: kg_poc_t2c_ui
+    restart: unless-stopped
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: ${NEO4J_USER:-neo4j}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD:-kgpassword}
+      T2C_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:${T2C_UI_PORT:-8765}:8765"
+    command: python text2cypher/src/t2c_ui.py --host 0.0.0.0 --port 8765
+    volumes:
+      - ./outputs/final_graph:/app/outputs/final_graph:ro
+
+  build:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    profiles: ["pipeline"]
+    command: >
+      sh -c "python kg_builder/src/kg_pipeline.py
+      --input-jsonl /workspace_data/data/branch_E.jsonl
+      --poi-company-csv /workspace_data/data/branch_E_with_poi_company_fuzzy_strict.csv
+      --poi-sqlite /workspace_data/data/poi_data/vn_places_offline.db
+      --old-prov-csv /workspace_data/data/cong_du_lieu_63_tinh_cu-v3.csv
+      --new-prov-csv /workspace_data/data/cong_du_lieu_34_tinh_moi-v3.csv
+      --out-dir /app/outputs/rule_graph
+      && python kg_builder/src/merge_llm_overlay.py
+      --base /app/outputs/rule_graph
+      --out /app/outputs/final_graph
+      --fpt /workspace_data/kg_llm/fpt/output/fpt_wide3_dedup
+      --decisions /workspace_data/kg_llm/fpt/output/merge_decisions.csv"
+    volumes:
+      - .:/workspace_data:ro
+      - ./outputs/rule_graph:/app/outputs/rule_graph
+      - ./outputs/final_graph:/app/outputs/final_graph
+
+  ingest:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    profiles: ["pipeline"]
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: ${NEO4J_USER:-neo4j}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD:-kgpassword}
+      EXPORT_DIR: /app/outputs/final_graph
+    command: python graph_db/src/neo4j_loader.py --uri bolt://neo4j:7687 --export-dir /app/outputs/final_graph --wipe
+    volumes:
+      - ./outputs/final_graph:/app/outputs/final_graph:ro
+
+  evaluate:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    profiles: ["pipeline"]
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: ${NEO4J_USER:-neo4j}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD:-kgpassword}
+    command: >
+      python graph_db/src/query_runner.py --neo4j --uri bolt://neo4j:7687 --out /app/outputs/final_graph/neo4j_benchmark.json
+    volumes:
+      - ./outputs/final_graph:/app/outputs/final_graph
+
+volumes:
+  kg_poc_neo4j_data:

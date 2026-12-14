@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Duyệt graph Vingroup</title>
+<style>
+:root{--bg:#0b1020;--card:#141b34;--card2:#1a2344;--line:#2a3560;--ink:#e9edff;--mute:#8e99c8;--acc:#5b9dff;--ok:#2ee6b0;--bad:#ff5c7a;--sw:#ffc247;--warn:#ff8a5b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI","Noto Sans",system-ui,sans-serif;display:flex;height:100vh;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+#side{width:300px;background:var(--card);border-right:1px solid var(--line);padding:16px;overflow:auto;flex:none}
+#side h1{font-size:17px;margin:0 0 4px}.sub{color:var(--mute);font-size:12.5px;margin-bottom:14px}
+.step{display:block;width:100%;text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.step.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}.step.blocked{opacity:.45;cursor:not-allowed}
+.step b{display:block}.step small{color:var(--mute)}.bar{height:5px;background:#0b1020;border-radius:3px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+.chip{display:inline-block;padding:1px 8px;border-radius:9px;font-size:11.5px;background:#0b1020;border:1px solid var(--line);color:var(--mute);margin-left:6px}
+.chip.applied{color:var(--ok);border-color:var(--ok)}.chip.changed{color:var(--sw);border-color:var(--sw)}.chip.new{color:var(--acc);border-color:var(--acc)}
+#main{flex:1;display:flex;flex-direction:column;min-width:0}
+#top{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#top h2{margin:0;font-size:16px;margin-right:auto}
+.tab,.flt{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:5px 11px}.tab.on,.flt.on{background:var(--acc);border-color:var(--acc);color:#fff}
+input[type=search]{background:var(--card2);border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:6px 10px;width:220px}
+#list{flex:1;overflow:auto;padding:16px 20px}
+.it{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.it.foc{outline:2px solid var(--acc)}.it.d-y{border-left-color:var(--ok)}.it.d-n{border-left-color:var(--bad)}.it.d-s{border-left-color:var(--sw)}
+.rel{font-size:15px}.rel .r{color:var(--acc);font-weight:600;padding:0 6px}.lab{font-size:11.5px;color:var(--mute);margin:0 2px}
+.new{background:#2ee6b022;color:var(--ok);border-radius:6px;padding:0 6px;font-size:11px}
+.attrs span{display:inline-block;background:#0b1020;border:1px solid var(--line);border-radius:7px;padding:1px 8px;margin:6px 6px 0 0;font-size:12.5px}.attrs span b{color:var(--sw)}
+.ev{margin:10px 0;padding:8px 12px;background:#0b1020;border-radius:8px;color:#c9d1f5;font-style:italic;white-space:pre-wrap}.ev mark{background:#5b9dff33;color:#fff;border-radius:3px;font-style:normal}
+.meta{color:var(--mute);font-size:12px}.warn{color:var(--warn)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.b{border:1px solid var(--line);background:var(--card2);border-radius:8px;padding:6px 14px}.b.y{border-color:var(--ok)}.b.n{border-color:var(--bad)}.b.s{border-color:var(--sw)}
+.b.y.on{background:var(--ok);color:#06241b}.b.n.on{background:var(--bad);color:#2a0710}.b.s.on{background:var(--sw);color:#2a1d00}
+.why{margin-top:8px;padding:8px 12px;background:#0b1020;border-radius:8px}.why label{margin-right:14px;cursor:pointer}.why input[type=text],.why select{background:var(--card2);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:3px 8px}
+.pair{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}.side{background:#0b1020;border-radius:10px;padding:10px 12px}.side .t{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.arrow{color:var(--mute);font-size:22px}
+#foot{padding:12px 20px;border-top:1px solid var(--line);display:flex;gap:12px;align-items:center}
+#foot .go{background:var(--acc);border:0;color:#fff;font-weight:600;padding:9px 18px;border-radius:9px}#foot .go:disabled{opacity:.5}
+#log{max-height:180px;overflow:auto;background:#050813;border-top:1px solid var(--line);padding:10px 20px;font:12px/1.4 ui-monospace,monospace;white-space:pre-wrap;color:#b8c2f0;display:none}
+.empty{color:var(--mute);padding:40px;text-align:center}.panel{padding:24px;max-width:720px}.panel code{background:#0b1020;padding:2px 7px;border-radius:6px}
+kbd{background:#0b1020;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:11.5px}
+</style></head><body>
+<aside id="side"><h1>Duyệt graph Vingroup</h1><div class="sub">Mỗi bước cần người duyệt có một trang. Bước sau mở khi đã áp dụng bước trước.</div><div id="steps"></div>
+<div class="sub" style="margin-top:16px">Phím tắt: <kbd>j</kbd>/<kbd>k</kbd> chuyển dòng · <kbd>y</kbd> đúng/gộp · <kbd>n</kbd> sai/không gộp · <kbd>s</kbd> đổi chiều gộp · <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> lý do khi chọn n (cạnh) · <kbd>u</kbd> bỏ chọn</div></aside>
+<section id="main"><div id="top"></div><div id="list"></div><div id="log"></div><div id="foot"></div></section>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const STEP_HELP={
+ expand:["Chạy <code>merge_expand.py</code> để khớp các thực thể kg-gen với graph nền và tạo node mới, rồi <code>dedup_review.py propose</code> để sinh danh sách gộp node. Bước này không cần duyệt.","Chạy bước 1"],
+ viz:["Dựng file HTML xem graph cuối (<code>make_viz.py</code>), có nút 1/2/3 hop. Bước này không cần duyệt.","Dựng giao diện xem graph"]};
+const APPLY_TXT={wiki:"Lấy các bài đã duyệt (y)",merge:"Áp dụng gộp node",edges:"Áp dụng duyệt cạnh",dup:"Áp dụng và tạo graph cuối"};
+const REASON=[["duplicate","Trùng"],["wrong_attribute","Sai thuộc tính"],["wrong_content","Sai nội dung"]];
+let ST={},cur="wiki",list="nodes",filt="open",q="",data=[],foc=0;
+
+async function api(path,body){const r=await fetch(path,body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{});const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j}
+async function refresh(){ST=await api("/api/status");steps();await loadItems();}
+function steps(){const ids=["wiki","expand","merge","edges","dup","viz"];$("#steps").innerHTML=ids.map(id=>{const s=ST[id],pct=s.total?Math.round(100*s.decided/s.total):0;
+ const lab={blocked:"chưa mở",new:"chưa áp dụng",changed:"đã sửa sau khi áp dụng",applied:"đã áp dụng"}[s.state];
+ return `<button class="step ${id==cur?"on":""} ${s.state=="blocked"?"blocked":""}" data-id="${id}"><b>${esc(s.title)}<span class="chip ${s.state}">${lab}</span></b>${s.human?`<small>${s.decided}/${s.total} đã quyết</small><div class="bar"><i style="width:${pct}%"></i></div>`:"<small>tự động</small>"}</button>`}).join("")+
+ `<div class="sub" style="margin-top:10px">Trích xuất bằng LLM (dòng lệnh): ${ST._extract.articles_done} bài đã trích.${ST._extract.waiting.length?`<br><span class="warn">${ST._extract.waiting.length} bài đã lấy nhưng chưa trích: ${esc(ST._extract.waiting.join(", "))}</span>`:""}<br><code style="font-size:11.5px">${esc(ST._extract.command)}</code></div>`;
+ document.querySelectorAll(".step").forEach(b=>b.onclick=()=>{if(ST[b.dataset.id].state!="blocked"){cur=b.dataset.id;list="nodes";filt="open";q="";refresh()}})}
+
+async function loadItems(){const s=ST[cur];data=[];if(!s.human||s.state=="blocked"){render();return}
+ data=await api(`/api/items/${cur}`+(cur=="dup"?`?list=${list}`:""));foc=0;render()}
+
+function pend(x){return !x.decision||(cur=="edges"&&x.decision=="n"&&(!x.reason||(x.reason=="wrong_attribute"&&!x.bad_attr)))}   // "n" without a (complete) reason is not saved yet: keep the row visible
+function shown(){const t=q.trim().toLowerCase();return data.filter(x=>(filt=="all"||(filt=="open"?pend(x):x.decision==filt))&&(!t||JSON.stringify(x).toLowerCase().includes(t)))}
+function hl(text,names){const ns=names.filter(Boolean).sort((a,b)=>b.length-a.length).map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));if(!ns.length)return esc(text);
+ return text.split(new RegExp("("+ns.join("|")+")","gi")).map((p,i)=>i%2?`<mark>${esc(p)}</mark>`:esc(p)).join("")}
+
+function render(){const s=ST[cur];$("#top").innerHTML=`<h2>${esc(s.title)}</h2>`;$("#foot").innerHTML="";
+ if(!s.human||s.state=="blocked"){const h=STEP_HELP[cur];let body;
+  if(s.state=="blocked")body=`<p class="empty">Bước này chưa mở: ${cur=="wiki"?"chạy <code>python find_articles.py</code> để tạo danh sách bài Wikipedia":"hãy áp dụng bước trước"}${cur=="expand"?` (hoặc chạy bước 0 và <code>combine_typed.py typedwide</code> để có <code>output/typedwide_all</code>)`:""}.</p>`;
+  else body=`<div class="panel"><p>${h[0]}</p><p class="meta">Trạng thái: ${s.state=="applied"?"đã chạy":"chưa chạy"}.</p><button class="b y" id="go">${s.state=="applied"?h[1].replace("Chạy","Chạy lại"):h[1]}</button> ${cur=="viz"&&s.state=="applied"?`<a href="/viz" target="_blank" style="color:var(--acc);margin-left:12px">Mở graph ↗</a>`:""}</div>`;
+  $("#list").innerHTML=body;const g=$("#go");if(g)g.onclick=()=>runStep(cur);return}
+ const tabs=cur=="dup"?["nodes","relations","edges"].map(l=>`<button class="tab ${l==list?"on":""}" data-l="${l}">${{nodes:"Node",relations:"Tên quan hệ",edges:"Cạnh"}[l]} (${ST._dup_counts[l].decided}/${ST._dup_counts[l].total})</button>`).join(""):"";
+ const f=[["open","Chưa quyết"],["all","Tất cả"],["y","y"],["n","n"],["s","s"]].filter(x=>x[0]!="s"||(cur!="edges"&&cur!="wiki")).map(x=>`<button class="flt ${x[0]==filt?"on":""}" data-f="${x[0]}">${x[1]}</button>`).join("");
+ $("#top").innerHTML+=tabs+f+`<input type="search" id="q" placeholder="Tìm…" value="${esc(q)}">`;
+ const v=shown();$("#list").innerHTML=v.length?v.map((x,i)=>card(x,i)).join(""):`<div class="empty">${data.length?"Không có dòng nào khớp bộ lọc.":"Không có gì cần duyệt ở bước này."}</div>`;
+ if(foc>=v.length)foc=Math.max(0,v.length-1);const fe=$(`.it[data-i="${foc}"]`);if(fe)fe.classList.add("foc");
+ const undec=data.filter(pend).length;
+ $("#foot").innerHTML=`<button class="go" id="apply" ${undec==data.length&&!data.length?"disabled":""}>${APPLY_TXT[cur]}</button><span class="meta">${data.length-undec}/${data.length} đã quyết. ${undec?`<span class="warn">${undec} dòng chưa quyết sẽ được giữ nguyên (${cur=="wiki"?"không lấy bài":"không gộp / không bỏ"}).</span>`:"Đã quyết hết."}</span>`;
+ $("#apply").onclick=()=>runStep(cur);
+ document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{list=b.dataset.l;filt="open";loadItems()});document.querySelectorAll(".flt").forEach(b=>b.onclick=()=>{filt=b.dataset.f;render()});
+ $("#q").oninput=e=>{q=e.target.value;const p=e.target.selectionStart;render();$("#q").focus();$("#q").setSelectionRange(p,p)};
+ document.querySelectorAll(".it").forEach(el=>el.onclick=e=>{if(e.target.closest("button,input,select,label"))return;foc=+el.dataset.i;render()});
+ document.querySelectorAll("[data-d]").forEach(b=>b.onclick=e=>{e.stopPropagation();const el=b.closest(".it");setDec(el.dataset.id,b.dataset.d)});
+ document.querySelectorAll(".why [data-r]").forEach(b=>b.onchange=()=>whyChange(b.closest(".it").dataset.id))}
+
+function btn(d,t,on){return `<button class="b ${d}${on==d?" on":""}" data-d="${d}">${t}</button>`}
+function card(x,i){const base=`class="it d-${x.decision||"none"}" data-i="${i}" data-id="${esc(x.id)}"`;
+ if(cur=="wiki")return `<div ${base}><div class="rel"><a href="${esc(x.url)}" target="_blank" style="color:var(--acc)"><b>${esc(x.title)}</b></a><span class="lab">[${esc(x.lang)}.wikipedia]</span><span class="chip">${esc(x.rule)}</span>${x.mentions_vin?'<span class="new">nhắc đến Vin</span>':'<span class="chip warn">không nhắc đến Vin: dễ trùng tên</span>'}</div>
+   <div class="meta">khớp với node: ${esc(x.nodes.join(" · "))}${x.degree?` · ${x.degree} cạnh trong graph`:""} · key: ${esc(x.key)}</div><div class="ev">${esc(x.extract)}</div>
+   <div class="acts">${btn("y","✓ Lấy bài này (y)",x.decision)}${btn("n","✗ Bỏ (n)",x.decision)}</div></div>`;
+ if(cur=="edges"){const at=Object.entries(x.attrs).map(([k,v])=>`<span><b>${esc(k)}</b> = ${esc(v)}</span>`).join("");
+  const why=x.decision=="n"?`<div class="why">Lý do: ${REASON.map(([k,t],j)=>`<label><input type="radio" name="r${i}" data-r value="${k}" ${x.reason==k?"checked":""} ${k=="wrong_attribute"&&!Object.keys(x.attrs).length?"disabled":""}> ${j+1}. ${t}</label>`).join("")}
+   ${x.reason=="wrong_attribute"?`<select data-r id="b${i}"><option value="">thuộc tính sai…</option>${Object.keys(x.attrs).map(k=>`<option ${x.bad_attr==k?"selected":""}>${esc(k)}</option>`).join("")}</select>`:""}
+   <input type="text" data-r placeholder="ghi chú (tuỳ chọn)" value="${esc(x.note)}" style="width:240px"></div>`:"";
+  return `<div ${base}><div class="rel"><b>${esc(x.s)}</b><span class="lab">[${x.s_label}]</span>${x.s_new?'<span class="new">node mới</span>':""}<span class="r">— ${esc(x.r)} →</span><b>${esc(x.o)}</b><span class="lab">[${x.o_label}]</span>${x.o_new?'<span class="new">node mới</span>':""}
+   <span class="chip">${esc(x.status)}</span></div>${at?`<div class="attrs">${at}</div>`:""}${x.unverified?`<div class="meta warn">chưa xác minh: ${esc(JSON.stringify(x.unverified))}</div>`:""}
+   <div class="ev">“${hl(x.evidence,[x.s,x.o])}”</div><div class="meta">${esc([].concat(x.articles||[]).join(", "))}</div>
+   <div class="acts">${btn("y","✓ Đúng (y)",x.decision)}${btn("n","✗ Sai (n)",x.decision)}</div>${why}</div>`}
+ if(cur=="dup"&&list=="relations")return `<div ${base}><div class="pair"><div class="side"><div class="t">giữ</div><b>${esc(x.keep_type)}</b><div class="meta">${x.keep_edges} cạnh · ${esc(x.keep_signature)}</div><div class="meta">${esc(x.keep_description)}</div></div><div class="arrow">←</div>
+   <div class="side"><div class="t">đổi tên (drop)</div><b>${esc(x.drop_type)}</b><div class="meta">${x.drop_edges} cạnh · ${esc(x.drop_signature)}</div><div class="meta">${esc(x.drop_description)}</div></div></div>
+   <div class="meta" style="margin-top:8px">rule: <b>${esc(x.rule)}</b> · đảo chiều cạnh: <b>${esc(x.reverse)}</b>${x.shared_pairs?` · ${esc(x.shared_pairs)}`:""} · hợp ontology: <b class="${x.fits_ontology=="no"?"warn":""}">${esc(x.fits_ontology||"—")}</b></div>
+   <div class="acts">${btn("y",`✓ Đổi ${esc(x.drop_type)} → ${esc(x.keep_type)} (y)`,x.decision)}${btn("s",`⇄ Đổi ${esc(x.keep_type)} → ${esc(x.drop_type)} (s)`,x.decision)}${btn("n","Giữ nguyên (n)",x.decision)}</div></div>`;
+ if(cur=="dup"&&list=="edges")return `<div ${base}><div class="rel"><b>giữ:</b> ${esc(x.keep)}</div><div class="rel"><b>bỏ:</b> ${esc(x.drop)}</div><div class="meta">rule: ${esc(x.rule)}</div><div class="ev">${esc(x.keep_evidence)}</div>
+   <div class="acts">${btn("y","✓ Bỏ cạnh “bỏ” (y)",x.decision)}${btn("s","⇄ Bỏ cạnh “giữ” (s)",x.decision)}${btn("n","Giữ cả hai (n)",x.decision)}</div></div>`;
+ return `<div ${base}><div class="pair"><div class="side"><div class="t">giữ</div><b>${esc(x.keep_name)}</b><div class="meta">${esc(x.keep_label)} · ${x.keep_edges} cạnh</div></div><div class="arrow">←</div>
+   <div class="side"><div class="t">gộp vào (drop)</div><b>${esc(x.drop_name)}</b><div class="meta">${esc(x.drop_label)} · ${x.drop_edges} cạnh</div></div></div>
+   <div class="meta" style="margin-top:8px">rule: <b>${esc(x.rule)}</b>${x.abbreviation?` · ngoặc/viết tắt: ${esc(x.abbreviation)}`:""}</div>
+   <div class="acts">${btn("y","✓ Gộp “gộp vào” vào “giữ” (y)",x.decision)}${btn("s","⇄ Đổi chiều: giữ “gộp vào” (s)",x.decision)}${btn("n","Không gộp (n)",x.decision)}</div></div>`}
+
+async function save(x,extra={}){const body={step:cur,list:cur=="dup"?list:"",id:x.id,decision:x.decision,reason:x.reason||"",bad_attr:x.bad_attr||"",note:x.note||"",...extra};
+ try{await api("/api/decide",body)}catch(e){alert(e.message);return false}return true}
+async function setDec(id,d){const x=data.find(r=>r.id==id);if(!x)return;const old=x.decision;x.decision=(old==d?"":d);
+ if(cur=="edges"){if(x.decision=="n"&&!x.reason){x.reason="";render();return}if(x.decision!="n"){x.reason="";x.bad_attr=""}}
+ if(cur=="edges"&&x.decision=="n"){render();return}      // wait for the reason
+ if(!(await save(x))){x.decision=old;}
+ ST=await api("/api/status");steps();const keep=foc;render();foc=keep}
+async function whyChange(id){const x=data.find(r=>r.id==id),el=document.querySelector(`.it[data-id="${CSS.escape(id)}"]`);
+ x.reason=(el.querySelector("input[type=radio]:checked")||{}).value||"";const sel=el.querySelector("select");x.bad_attr=sel?sel.value:"";x.note=el.querySelector("input[type=text]").value;
+ if(!x.reason){return}if(x.reason=="wrong_attribute"&&!x.bad_attr){render();return}
+ if(await save(x)){ST=await api("/api/status");steps()}render()}
+
+async function runStep(id){const b=$("#apply")||$("#go");if(b)b.disabled=true;const lg=$("#log");lg.style.display="block";lg.textContent="Đang chạy…";
+ try{const r=await api("/api/run/"+id,{});lg.textContent=r.log+(r.ok?"\n✔ xong":"\n✘ lỗi");if(r.ok){await refresh();const order=["wiki","expand","merge","edges","dup","viz"],n=order[order.indexOf(id)+1];if(n&&ST[n]&&ST[n].state!="blocked"&&id!="viz"&&id!="wiki"){cur=n;list="nodes";filt="open";await refresh()}}}
+ catch(e){lg.textContent="✘ "+e.message}if(b)b.disabled=false}
+
+document.addEventListener("keydown",e=>{if(e.target.matches("input[type=search],input[type=text],select"))return;const v=shown();if(!v.length||!ST[cur].human)return;const x=v[foc];
+ if(e.key=="j"||e.key=="ArrowDown"){foc=Math.min(v.length-1,foc+1);render();document.querySelector(".foc")?.scrollIntoView({block:"center"});e.preventDefault()}
+ else if(e.key=="k"||e.key=="ArrowUp"){foc=Math.max(0,foc-1);render();document.querySelector(".foc")?.scrollIntoView({block:"center"});e.preventDefault()}
+ else if(["y","n","s"].includes(e.key)&&!(e.key=="s"&&(cur=="edges"||cur=="wiki"))){setDec(x.id,e.key)}
+ else if(e.key=="u"){if(x.decision)setDec(x.id,x.decision)}
+ else if(cur=="edges"&&x.decision=="n"&&["1","2","3"].includes(e.key)&&!(REASON[+e.key-1][0]=="wrong_attribute"&&!Object.keys(x.attrs).length)){x.reason=REASON[+e.key-1][0];if(x.reason=="wrong_attribute"){render()}else{save(x).then(async()=>{ST=await api("/api/status");steps();render()})}}});
+refresh();
+</script></body></html>

@@ -1,0 +1,15 @@
+{
+ "raw_relations": 4,
+ "edges": 0,
+ "nodes": 0,
+ "dropped": {
+  "entities_not_near_evidence": 4
+ },
+ "by_type": {},
+ "status": {},
+ "tokens": {
+  "in": 7175,
+  "out": 794,
+  "calls": 1
+ }
+}

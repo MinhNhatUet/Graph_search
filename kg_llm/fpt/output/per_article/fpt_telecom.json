@@ -1,0 +1,842 @@
+{
+  "entities": [
+    "31/01/1997",
+    "Tháng 9/2024",
+    "2012",
+    "FPT Cloud",
+    "2015",
+    "Trung tâm Dịch vụ Trực tuyến FPT",
+    "2013",
+    "Tháng 7/2005",
+    "Dịch vụ tổng đài ảo",
+    "2007",
+    "2002",
+    "Internet SpeedX",
+    "Colocation",
+    "FPT Online Exchange",
+    "Công ty Cổ phần FPT",
+    "Nhà thông minh",
+    "Điện toán đám mây",
+    "2014",
+    "Asia-America Gateway (AAG)",
+    "VMA",
+    "Top 10 Doanh nghiệp Công nghệ số xuất sắc Việt Nam 2024",
+    "OTT",
+    "802.11ax",
+    "FPT iVoice",
+    "FOX",
+    "Internet",
+    "Tháng 10/2025",
+    "Intra Asia (IA)",
+    "Data Center",
+    "2013-nay",
+    "FA Cup",
+    "Hệ thống cáp quang biển quốc tế",
+    "2016-2019",
+    "Tier III",
+    "Giải thưởng Thành phố thông minh Việt Nam 2020",
+    "Sendo.vn",
+    "FPT Smart Home",
+    "ADSL",
+    "2005-2012",
+    "TP.HCM",
+    "Tháng 5/2025",
+    "Jasmine International",
+    "SaaS",
+    "Top 10 Doanh nghiệp Công nghệ thông tin Việt Nam 2021",
+    "UPCoM",
+    "FPT Camera AI Retail",
+    "Sản phẩm, dịch vụ, giải pháp công nghệ số xuất sắc",
+    "Internet FPT",
+    "Kênh thuê riêng (Leased Line)",
+    "Giải pháp Giám sát thông minh ứng dụng AIoT cho bán lẻ",
+    "Giải pháp Internet toàn diện",
+    "IaaS",
+    "PaaS",
+    "Đầu tư hạ tầng kết nối quốc tế",
+    "Asia-Africa-Europe 1 (AAE-1)",
+    "XGS-PON",
+    "iTV",
+    "Asian Technology Excellence Awards 2024",
+    "HR Asia Awards",
+    "2023",
+    "Internet Leased Line",
+    "VINASA",
+    "V.League",
+    "Trí tuệ Việt Nam",
+    "Lead the Speed - Dẫn đầu tốc độ",
+    "1997",
+    "FOX (mã cổ phiếu)",
+    "Fiber To The Home",
+    "1/1/2026",
+    "Cần Thơ",
+    "Asia Pacific Gateway (APG)",
+    "Giải Vàng hạng mục Sản phẩm mới",
+    "Giải pháp camera an ninh",
+    "Truyền hình FPT",
+    "FTTH",
+    "Domain",
+    "FPT Corporation",
+    "Nhà cung cấp dịch vụ Internet (ISP)",
+    "Monomax",
+    "Giải thưởng Sao Khuê 2024",
+    "FPT Play",
+    "2001",
+    "AI - Safety &amp; Security",
+    "FPT Telecom",
+    "Tháng 12/2025",
+    "Campuchia",
+    "Vietnam Digital Awards 2025",
+    "Forbes Việt Nam",
+    "Nhà cung cấp dịch vụ Internet cố định được khách hàng hài lòng nhất về Chất lượng dịch vụ và Chăm sóc khách hàng năm 2021",
+    "Tháng 7/2024",
+    "Internet dial-up",
+    "10Gbps",
+    "Dedicated Server",
+    "Trường Đại học FPT",
+    "WiFi 6",
+    "IPTV",
+    "Mở rộng thị trường khu vực",
+    "cáp quang",
+    "Hà Nội",
+    "Uptime Institute",
+    "IDG Việt Nam",
+    "IEEE 802.11be",
+    "FPT Camera",
+    "Môi trường làm việc tốt nhất châu Á",
+    "2020-nay",
+    "2017",
+    "Hoạt động quốc tế",
+    "mạng Intranet-WAN",
+    "Hosting</item>",
+    "Công ty Cổ phần Viễn thông FPT",
+    "Giải thưởng Tiếp thị Kinh doanh Xuất sắc - Bền Vững 2025",
+    "Top 50 Công ty niêm yết tốt nhất Việt Nam",
+    "1988-01-01",
+    "OpenNet",
+    "8/12/2025",
+    "Nền tảng giải trí Việt xuất sắc",
+    "Dịch vụ viễn thông",
+    "Vietnam Game Awards 2025",
+    "1998-2000",
+    "Việt Nam",
+    "Tháng 8/2025",
+    "Mùa giải 2030/31",
+    "Giải Ngoại hạng Anh",
+    "Giải thưởng Tech Awards 2023",
+    "Đà Nẵng",
+    "WiFi 7",
+    "Giải thưởng IBA Stevie Awards 2021",
+    "2009-2012",
+    "Dịch vụ Giá trị gia tăng",
+    "Myanmar",
+    "VnExpress",
+    "Tháng 4/2025",
+    "Nhà mạng được yêu thích nhất",
+    "22/8/2025"
+  ],
+  "edges": [
+    "tiên phong cung cấp",
+    "được triển khai tại",
+    "ra mắt giải pháp",
+    "sau này trở thành",
+    "có tên viết tắt là",
+    "tiên phong cung cấp dịch vụ vào năm",
+    "ra mắt",
+    "có lưu trữ trên",
+    "được giới thiệu tại sự kiện",
+    "là giải thưởng trao cho",
+    "hoạt động từ năm",
+    "là một trong bốn nhà cung cấp Internet đầu tiên tại Việt Nam trong giai đoạn",
+    "niêm yết trên",
+    "công bố bản quyền phát sóng tại Việt Nam ngày",
+    "là công ty thành viên của",
+    "ra mắt vào năm 2015",
+    "cung cấp dịch vụ",
+    "ra mắt Internet SpeedX tại sự kiện vào",
+    "trao giải",
+    "là tiêu chuẩn của",
+    "có ngày thành lập được ghi nhận là",
+    "là hạng mục giải thưởng tại",
+    "có thời hạn bản quyền bắt đầu từ",
+    "cung cấp các thiết bị và giải pháp",
+    "còn gọi là",
+    "do đơn vị sau trao tặng",
+    "chính thức có mặt tại Myanmar vào năm",
+    "khởi động chuyển đổi hạ tầng sang FTTH vào năm",
+    "công bố bản quyền phát sóng",
+    "là dịch vụ truyền hình trên nền tảng",
+    "cung cấp tại Myanmar",
+    "đạt tiêu chuẩn",
+    "cung cấp",
+    "được cấp phép thiết lập mạng và cung cấp dịch vụ viễn thông liên tỉnh vào năm",
+    "hoạt động thông qua công ty con",
+    "được trao vào",
+    "xây dựng",
+    "có đơn vị trực thuộc",
+    "được thành lập trong giai đoạn",
+    "triển khai trên toàn quốc vào",
+    "ra mắt vào năm",
+    "được thành lập ngày",
+    "có trụ sở chính tại",
+    "có thời hạn bản quyền đến hết",
+    "hoạt động tại",
+    "cung cấp trên nền tảng",
+    "cung cấp dịch vụ Internet cáp quang cho hộ gia đình từ năm",
+    "triển khai",
+    "niêm yết trên UPCoM vào năm",
+    "là tên gọi của",
+    "trao giải ở hạng mục",
+    "là dịch vụ dành cho",
+    "mở rộng thị trường tại",
+    "là",
+    "trở thành một trong những nhà cung cấp dịch vụ Internet lớn nhất tại",
+    "có mã cổ phiếu",
+    "mang tên",
+    "là dịch vụ điện toán đám mây của",
+    "hợp tác với",
+    "đầu tư vào",
+    "vinh danh",
+    "có tốc độ đối xứng",
+    "phát triển",
+    "hoàn thành tuyến trục Bắc-Nam trong giai đoạn",
+    "là viết tắt của",
+    "cung cấp nội dung thể thao gồm",
+    "là đơn vị tiền thân của",
+    "sở hữu cổ phần và quyền sử dụng dung lượng trên",
+    "sở hữu và vận hành Data Center tại",
+    "nghiên cứu và phát triển",
+    "đầu tư vào Data Center và điện toán đám mây từ giai đoạn",
+    "cung cấp truyền hình trên nền tảng",
+    "ra mắt dịch vụ truyền hình tương tác mang thương hiệu",
+    "có chuẩn",
+    "tích hợp chuẩn",
+    "được thành lập năm",
+    "ra mắt trong giai đoạn",
+    "cung cấp các dịch vụ thuộc loại",
+    "đầu tư vào các",
+    "được trao giải tại",
+    "tích hợp công nghệ",
+    "được chuyển đổi từ Trung tâm Dịch vụ Trực tuyến vào"
+  ],
+  "relations": [
+    [
+      "FPT Telecom",
+      "ra mắt",
+      "VnExpress"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt giải pháp",
+      "Internet SpeedX"
+    ],
+    [
+      "FPT Telecom",
+      "sở hữu cổ phần và quyền sử dụng dung lượng trên",
+      "Asia Pacific Gateway (APG)"
+    ],
+    [
+      "FPT Cloud",
+      "cung cấp các dịch vụ thuộc loại",
+      "IaaS"
+    ],
+    [
+      "Giải pháp Internet toàn diện",
+      "được trao giải tại",
+      "Vietnam Digital Awards 2025"
+    ],
+    [
+      "FPT Telecom",
+      "có đơn vị trực thuộc",
+      "Sendo.vn"
+    ],
+    [
+      "FPT Smart Home",
+      "cung cấp các thiết bị và giải pháp",
+      "Nhà thông minh"
+    ],
+    [
+      "Internet FPT",
+      "là",
+      "Giải pháp Internet toàn diện"
+    ],
+    [
+      "Nhà cung cấp dịch vụ Internet cố định được khách hàng hài lòng nhất về Chất lượng dịch vụ và Chăm sóc khách hàng năm 2021",
+      "do đơn vị sau trao tặng",
+      "IDG Việt Nam"
+    ],
+    [
+      "FPT Cloud",
+      "cung cấp dịch vụ",
+      "Điện toán đám mây"
+    ],
+    [
+      "Giải thưởng Sao Khuê 2024",
+      "do đơn vị sau trao tặng",
+      "VINASA"
+    ],
+    [
+      "FPT Telecom",
+      "sở hữu cổ phần và quyền sử dụng dung lượng trên",
+      "Asia-America Gateway (AAG)"
+    ],
+    [
+      "FPT Camera",
+      "có lưu trữ trên",
+      "Điện toán đám mây"
+    ],
+    [
+      "Truyền hình FPT",
+      "cung cấp nội dung thể thao gồm",
+      "Giải Ngoại hạng Anh"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt",
+      "FPT Smart Home"
+    ],
+    [
+      "Top 10 Doanh nghiệp Công nghệ thông tin Việt Nam 2021",
+      "do đơn vị sau trao tặng",
+      "VINASA"
+    ],
+    [
+      "FPT Telecom",
+      "hợp tác với",
+      "Jasmine International"
+    ],
+    [
+      "Công ty Cổ phần FPT",
+      "còn gọi là",
+      "FPT Corporation"
+    ],
+    [
+      "FPT Telecom",
+      "sở hữu và vận hành Data Center tại",
+      "Hà Nội"
+    ],
+    [
+      "FPT Telecom",
+      "có trụ sở chính tại",
+      "Hà Nội"
+    ],
+    [
+      "Công ty Cổ phần Viễn thông FPT",
+      "được chuyển đổi từ Trung tâm Dịch vụ Trực tuyến vào",
+      "Tháng 7/2005"
+    ],
+    [
+      "FPT Telecom",
+      "chính thức có mặt tại Myanmar vào năm",
+      "2015"
+    ],
+    [
+      "Truyền hình FPT",
+      "cung cấp trên nền tảng",
+      "OTT"
+    ],
+    [
+      "FPT Telecom",
+      "mở rộng thị trường tại",
+      "Myanmar"
+    ],
+    [
+      "FOX",
+      "là đơn vị tiền thân của",
+      "FPT Telecom"
+    ],
+    [
+      "Giải Ngoại hạng Anh",
+      "có thời hạn bản quyền đến hết",
+      "Mùa giải 2030/31"
+    ],
+    [
+      "FPT Telecom",
+      "sở hữu và vận hành Data Center tại",
+      "TP.HCM"
+    ],
+    [
+      "FPT Telecom",
+      "cung cấp tại Myanmar",
+      "Dịch vụ viễn thông"
+    ],
+    [
+      "Môi trường làm việc tốt nhất châu Á",
+      "do đơn vị sau trao tặng",
+      "HR Asia Awards"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt vào năm 2015",
+      "FPT Play"
+    ],
+    [
+      "Giải thưởng IBA Stevie Awards 2021",
+      "trao giải",
+      "Giải Vàng hạng mục Sản phẩm mới"
+    ],
+    [
+      "mạng Intranet-WAN",
+      "được triển khai tại",
+      "Hà Nội"
+    ],
+    [
+      "Giải thưởng Sao Khuê 2024",
+      "được trao vào",
+      "Tháng 4/2025"
+    ],
+    [
+      "FPT Telecom",
+      "có đơn vị trực thuộc",
+      "Trường Đại học FPT"
+    ],
+    [
+      "FPT Telecom",
+      "triển khai trên toàn quốc vào",
+      "Tháng 7/2024"
+    ],
+    [
+      "mạng Intranet-WAN",
+      "được triển khai tại",
+      "Cần Thơ"
+    ],
+    [
+      "Giải thưởng Tiếp thị Kinh doanh Xuất sắc - Bền Vững 2025",
+      "do đơn vị sau trao tặng",
+      "VMA"
+    ],
+    [
+      "WiFi 7",
+      "có chuẩn",
+      "IEEE 802.11be"
+    ],
+    [
+      "FPT Telecom",
+      "phát triển",
+      "Data Center"
+    ],
+    [
+      "mạng Intranet-WAN",
+      "được triển khai tại",
+      "TP.HCM"
+    ],
+    [
+      "XGS-PON",
+      "có tốc độ đối xứng",
+      "10Gbps"
+    ],
+    [
+      "FPT Telecom",
+      "có ngày thành lập được ghi nhận là",
+      "1988-01-01"
+    ],
+    [
+      "Internet SpeedX",
+      "tích hợp chuẩn",
+      "WiFi 7"
+    ],
+    [
+      "FPT Telecom",
+      "cung cấp",
+      "FTTH"
+    ],
+    [
+      "FPT Telecom",
+      "cung cấp dịch vụ",
+      "Dedicated Server"
+    ],
+    [
+      "iTV",
+      "sau này trở thành",
+      "Truyền hình FPT"
+    ],
+    [
+      "Truyền hình FPT",
+      "cung cấp nội dung thể thao gồm",
+      "V.League"
+    ],
+    [
+      "FPT Telecom",
+      "hoạt động tại",
+      "Việt Nam"
+    ],
+    [
+      "FPT Telecom",
+      "là tên gọi của",
+      "Công ty Cổ phần Viễn thông FPT"
+    ],
+    [
+      "FPT Telecom",
+      "được cấp phép thiết lập mạng và cung cấp dịch vụ viễn thông liên tỉnh vào năm",
+      "2007"
+    ],
+    [
+      "FPT Telecom",
+      "có mã cổ phiếu",
+      "FOX (mã cổ phiếu)"
+    ],
+    [
+      "Internet SpeedX",
+      "tích hợp công nghệ",
+      "XGS-PON"
+    ],
+    [
+      "Truyền hình FPT",
+      "cung cấp trên nền tảng",
+      "IPTV"
+    ],
+    [
+      "FPT iVoice",
+      "là",
+      "Dịch vụ tổng đài ảo"
+    ],
+    [
+      "FPT Telecom",
+      "niêm yết trên",
+      "UPCoM"
+    ],
+    [
+      "FPT Cloud",
+      "là dịch vụ điện toán đám mây của",
+      "FPT Telecom"
+    ],
+    [
+      "FPT Telecom",
+      "sở hữu cổ phần và quyền sử dụng dung lượng trên",
+      "Intra Asia (IA)"
+    ],
+    [
+      "Internet SpeedX",
+      "được giới thiệu tại sự kiện",
+      "Lead the Speed - Dẫn đầu tốc độ"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt",
+      "FPT Camera"
+    ],
+    [
+      "Asian Technology Excellence Awards 2024",
+      "được trao vào",
+      "Tháng 9/2024"
+    ],
+    [
+      "FPT Telecom",
+      "triển khai",
+      "WiFi 6"
+    ],
+    [
+      "Giải thưởng Tiếp thị Kinh doanh Xuất sắc - Bền Vững 2025",
+      "được trao vào",
+      "Tháng 12/2025"
+    ],
+    [
+      "FPT Telecom",
+      "tiên phong cung cấp dịch vụ vào năm",
+      "2002"
+    ],
+    [
+      "FPT Telecom",
+      "cung cấp dịch vụ",
+      "Domain"
+    ],
+    [
+      "Asian Technology Excellence Awards 2024",
+      "trao giải ở hạng mục",
+      "AI - Safety &amp; Security"
+    ],
+    [
+      "FPT Telecom",
+      "đầu tư vào Data Center và điện toán đám mây từ giai đoạn",
+      "2020-nay"
+    ],
+    [
+      "Truyền hình FPT",
+      "cung cấp nội dung thể thao gồm",
+      "FA Cup"
+    ],
+    [
+      "FPT Play",
+      "là dịch vụ truyền hình trên nền tảng",
+      "OTT"
+    ],
+    [
+      "WiFi 6",
+      "có chuẩn",
+      "802.11ax"
+    ],
+    [
+      "Top 50 Công ty niêm yết tốt nhất Việt Nam",
+      "do đơn vị sau trao tặng",
+      "Forbes Việt Nam"
+    ],
+    [
+      "Internet Leased Line",
+      "là dịch vụ dành cho",
+      "Dịch vụ Giá trị gia tăng"
+    ],
+    [
+      "FPT Telecom",
+      "được thành lập năm",
+      "1997"
+    ],
+    [
+      "FPT Telecom",
+      "cung cấp dịch vụ",
+      "Internet dial-up"
+    ],
+    [
+      "FOX",
+      "nghiên cứu và phát triển",
+      "mạng Intranet-WAN"
+    ],
+    [
+      "mạng Intranet-WAN",
+      "mang tên",
+      "Trí tuệ Việt Nam"
+    ],
+    [
+      "FPT Telecom",
+      "cung cấp dịch vụ",
+      "Colocation"
+    ],
+    [
+      "FPT Telecom",
+      "hoạt động thông qua công ty con",
+      "OpenNet"
+    ],
+    [
+      "Giải pháp Giám sát thông minh ứng dụng AIoT cho bán lẻ",
+      "được trao giải tại",
+      "Vietnam Digital Awards 2025"
+    ],
+    [
+      "FPT Telecom",
+      "tiên phong cung cấp",
+      "ADSL"
+    ],
+    [
+      "FPT Telecom",
+      "hợp tác với",
+      "Monomax"
+    ],
+    [
+      "FPT Cloud",
+      "cung cấp các dịch vụ thuộc loại",
+      "SaaS"
+    ],
+    [
+      "Top 10 Doanh nghiệp Công nghệ số xuất sắc Việt Nam 2024",
+      "do đơn vị sau trao tặng",
+      "VINASA"
+    ],
+    [
+      "FPT Telecom",
+      "sở hữu cổ phần và quyền sử dụng dung lượng trên",
+      "Asia-Africa-Europe 1 (AAE-1)"
+    ],
+    [
+      "OpenNet",
+      "hoạt động từ năm",
+      "2012"
+    ],
+    [
+      "FPT Telecom",
+      "niêm yết trên UPCoM vào năm",
+      "2017"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt dịch vụ truyền hình tương tác mang thương hiệu",
+      "iTV"
+    ],
+    [
+      "FPT Play",
+      "cung cấp truyền hình trên nền tảng",
+      "IPTV"
+    ],
+    [
+      "Vietnam Digital Awards 2025",
+      "được trao vào",
+      "Tháng 10/2025"
+    ],
+    [
+      "FPT Telecom",
+      "là một trong bốn nhà cung cấp Internet đầu tiên tại Việt Nam trong giai đoạn",
+      "1998-2000"
+    ],
+    [
+      "FPT Telecom",
+      "trở thành một trong những nhà cung cấp dịch vụ Internet lớn nhất tại",
+      "Campuchia"
+    ],
+    [
+      "FPT Cloud",
+      "cung cấp các dịch vụ thuộc loại",
+      "PaaS"
+    ],
+    [
+      "FPT Telecom",
+      "đầu tư vào",
+      "Đầu tư hạ tầng kết nối quốc tế"
+    ],
+    [
+      "FPT Telecom",
+      "mở rộng thị trường tại",
+      "Campuchia"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt vào năm",
+      "2001"
+    ],
+    [
+      "Vietnam Game Awards 2025",
+      "được trao vào",
+      "Tháng 5/2025"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt Internet SpeedX tại sự kiện vào",
+      "22/8/2025"
+    ],
+    [
+      "FPT Telecom",
+      "khởi động chuyển đổi hạ tầng sang FTTH vào năm",
+      "2013"
+    ],
+    [
+      "FPT Telecom",
+      "hoàn thành tuyến trục Bắc-Nam trong giai đoạn",
+      "2009-2012"
+    ],
+    [
+      "Giải thưởng Tech Awards 2023",
+      "vinh danh",
+      "Nền tảng giải trí Việt xuất sắc"
+    ],
+    [
+      "Giải thưởng Thành phố thông minh Việt Nam 2020",
+      "là giải thưởng trao cho",
+      "FPT Telecom"
+    ],
+    [
+      "Giải thưởng Tech Awards 2023",
+      "được trao vào",
+      "2023"
+    ],
+    [
+      "Trung tâm Dịch vụ Trực tuyến FPT",
+      "còn gọi là",
+      "FPT Online Exchange"
+    ],
+    [
+      "FOX",
+      "được thành lập ngày",
+      "31/01/1997"
+    ],
+    [
+      "Nhà mạng được yêu thích nhất",
+      "là hạng mục giải thưởng tại",
+      "Vietnam Game Awards 2025"
+    ],
+    [
+      "FPT Camera AI Retail",
+      "là",
+      "Giải pháp Giám sát thông minh ứng dụng AIoT cho bán lẻ"
+    ],
+    [
+      "FPT Telecom",
+      "ra mắt trong giai đoạn",
+      "2016-2019"
+    ],
+    [
+      "Công ty Cổ phần Viễn thông FPT",
+      "là công ty thành viên của",
+      "Công ty Cổ phần FPT"
+    ],
+    [
+      "FTTH",
+      "là viết tắt của",
+      "Fiber To The Home"
+    ],
+    [
+      "Trung tâm Dịch vụ Trực tuyến FPT",
+      "có tên viết tắt là",
+      "FOX"
+    ],
+    [
+      "FPT Telecom",
+      "cung cấp dịch vụ Internet cáp quang cho hộ gia đình từ năm",
+      "2014"
+    ],
+    [
+      "FPT Telecom",
+      "phát triển",
+      "Điện toán đám mây"
+    ],
+    [
+      "FPT Camera",
+      "là",
+      "Giải pháp camera an ninh"
+    ],
+    [
+      "Tier III",
+      "là tiêu chuẩn của",
+      "Uptime Institute"
+    ],
+    [
+      "FPT Telecom",
+      "công bố bản quyền phát sóng tại Việt Nam ngày",
+      "8/12/2025"
+    ],
+    [
+      "Giải Ngoại hạng Anh",
+      "có thời hạn bản quyền bắt đầu từ",
+      "1/1/2026"
+    ],
+    [
+      "Data Center",
+      "đạt tiêu chuẩn",
+      "Tier III"
+    ],
+    [
+      "FPT Telecom",
+      "xây dựng",
+      "cáp quang"
+    ],
+    [
+      "Kênh thuê riêng (Leased Line)",
+      "là dịch vụ dành cho",
+      "Dịch vụ Giá trị gia tăng"
+    ],
+    [
+      "Vietnam Digital Awards 2025",
+      "trao giải ở hạng mục",
+      "Sản phẩm, dịch vụ, giải pháp công nghệ số xuất sắc"
+    ],
+    [
+      "Công ty Cổ phần Viễn thông FPT",
+      "được thành lập trong giai đoạn",
+      "2005-2012"
+    ],
+    [
+      "mạng Intranet-WAN",
+      "được triển khai tại",
+      "Đà Nẵng"
+    ],
+    [
+      "FPT Telecom",
+      "công bố bản quyền phát sóng",
+      "Giải Ngoại hạng Anh"
+    ],
+    [
+      "FPT Telecom",
+      "đầu tư vào các",
+      "Hệ thống cáp quang biển quốc tế"
+    ]
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

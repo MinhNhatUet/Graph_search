@@ -1,0 +1,497 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển.",
+  "object": "FPT Play",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Công ty Cổ phần Viễn thông FPT (FPT Telecom)",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển.",
+  "object": "Tập đoàn FPT",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Công ty Cổ phần Viễn thông FPT (FPT Telecom)",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "nửa cuối mùa giải 2025–26"
+   },
+   {
+    "name": "until",
+    "value": "năm 2031"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "FPT Play còn được biết đến là đơn vị sở hữu bản quyền nhiều giải thể thao quan trọng, như các giải đấu cấp câu lạc bộ của UEFA từ 2021–2024, các giải bóng đá chuyên nghiệp Việt Nam từ năm 2023–2027 và giải bóng đá Ngoại hạng Anh từ nửa cuối mùa giải 2025–26 đến năm 2031.",
+  "object": "Giải bóng đá Ngoại hạng Anh",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "Ngày 5 tháng 7 năm 2022"
+   },
+   {
+    "name": "scope",
+    "value": "đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Ngày 5 tháng 7, FPT Play chính thức ký kết biên bản ghi nhớ đối tác chiến lược cùng TikTok, đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam.",
+  "object": "TikTok",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "Cuối năm 2023"
+   },
+   {
+    "name": "scope",
+    "value": "phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Cuối năm, FPT Play và VPF phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League.",
+  "object": "VPF",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "Ngày 10 tháng 7 năm 2023"
+   },
+   {
+    "name": "scope",
+    "value": "đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Ngày 10 tháng 7, FPT Play ký biên bản hợp tác chiến lược với Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH) nhằm đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục.",
+  "object": "Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH)",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "Từ ngày 20 tháng 12 năm 2019"
+   },
+   {
+    "name": "scope",
+    "value": "triển khai ứng dụng FPT Play trên các chuyến bay nội địa do Vietnam Airlines khai thác"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Từ ngày 20 tháng 12 năm 2019, Vietnam Airlines và FPT Telecom ký kết hợp tác triển khai ứng dụng FPT Play trên các chuyến bay nội địa do Vietnam Airlines khai thác.",
+  "object": "FPT Telecom",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Vietnam Airlines",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải bóng đá Ngoại hạng Anh – từ đầu 2026 đến 2031",
+  "object": "Giải bóng đá Ngoại hạng Anh",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2023"
+   },
+   {
+    "name": "until",
+    "value": "2027"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải bóng đá Vô địch Quốc gia Việt Nam – từ 2023 đến 2027",
+  "object": "Giải bóng đá Vô địch Quốc gia Việt Nam",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2023"
+   },
+   {
+    "name": "until",
+    "value": "2027"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải bóng đá Hạng Nhất Quốc gia Việt Nam – từ 2023 đến 2027",
+  "object": "Giải bóng đá Hạng Nhất Quốc gia Việt Nam",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2023"
+   },
+   {
+    "name": "until",
+    "value": "2027"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải bóng đá Cúp Quốc gia – từ 2023 đến 2027",
+  "object": "Giải bóng đá Cúp Quốc gia",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2023"
+   },
+   {
+    "name": "until",
+    "value": "2027"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nSiêu cúp Bóng đá Việt Nam – từ 2023 đến 2027",
+  "object": "Siêu cúp Bóng đá Việt Nam",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải bóng đá Thanh Niên sinh viên Việt Nam",
+  "object": "Giải bóng đá Thanh Niên sinh viên Việt Nam",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải bóng đá Vô địch U-21 Quốc gia",
+  "object": "Giải bóng đá Vô địch U-21 Quốc gia",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải vô địch bóng đá ASEAN",
+  "object": "Giải vô địch bóng đá ASEAN",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải vô địch bóng đá các câu lạc bộ ASEAN",
+  "object": "Giải vô địch bóng đá các câu lạc bộ ASEAN",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nGiải Vô địch bóng đá U-23 Đông Nam Á",
+  "object": "Giải Vô địch bóng đá U-23 Đông Nam Á",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nFIFA U-17 World Cup 2026",
+  "object": "FIFA U-17 World Cup",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nCác giải bóng đá mini (Giải bóng đá 7 người sinh viên Hà Nội, Giải bóng đá 7 người sinh viên Thành phố Hồ Chí Minh, Giải bóng đá 7 người sinh viên Toàn quốc và Giải vô địch bóng đá Thành phố Hà Nội)",
+  "object": "Giải bóng đá 7 người sinh viên Hà Nội",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nCác giải bóng đá mini (Giải bóng đá 7 người sinh viên Hà Nội, Giải bóng đá 7 người sinh viên Thành phố Hồ Chí Minh, Giải bóng đá 7 người sinh viên Toàn quốc và Giải vô địch bóng đá Thành phố Hà Nội)",
+  "object": "Giải bóng đá 7 người sinh viên Thành phố Hồ Chí Minh",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nCác giải bóng đá mini (Giải bóng đá 7 người sinh viên Hà Nội, Giải bóng đá 7 người sinh viên Thành phố Hồ Chí Minh, Giải bóng đá 7 người sinh viên Toàn quốc và Giải vô địch bóng đá Thành phố Hà Nội)",
+  "object": "Giải bóng đá 7 người sinh viên Toàn quốc",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng đá\nCác giải bóng đá mini (Giải bóng đá 7 người sinh viên Hà Nội, Giải bóng đá 7 người sinh viên Thành phố Hồ Chí Minh, Giải bóng đá 7 người sinh viên Toàn quốc và Giải vô địch bóng đá Thành phố Hà Nội)",
+  "object": "Giải vô địch bóng đá Thành phố Hà Nội",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải bóng rổ nhà nghề Mỹ (NBA)",
+  "object": "NBA",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải bóng rổ chuyên nghiệp Việt Nam (VBA)",
+  "object": "VBA",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải Vô địch bóng rổ trẻ U16 Quốc gia",
+  "object": "Giải Vô địch bóng rổ trẻ U16 Quốc gia",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải Vô địch bóng rổ trẻ U18 Quốc gia",
+  "object": "Giải Vô địch bóng rổ trẻ U18 Quốc gia",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải bóng rổ U23 Vô địch Quốc gia",
+  "object": "Giải bóng rổ U23 Vô địch Quốc gia",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải Vô địch bóng rổ Quốc gia",
+  "object": "Giải Vô địch bóng rổ Quốc gia",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải Vô địch bóng rổ 3x3 U23 Quốc gia",
+  "object": "Giải Vô địch bóng rổ 3x3 U23 Quốc gia",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải bóng rổ Vô địch Thành phố Hồ Chí Minh",
+  "object": "Giải bóng rổ Vô địch Thành phố Hồ Chí Minh",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải bóng rổ sinh viên Thành phố Hồ Chí Minh",
+  "object": "Giải bóng rổ sinh viên Thành phố Hồ Chí Minh",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải bóng rổ Hội khỏe Phù Đổng Thành phố Hồ Chí Minh",
+  "object": "Giải bóng rổ Hội khỏe Phù Đổng Thành phố Hồ Chí Minh",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nBóng rổ\nGiải bóng rổ Hội khỏe Phù Đổng Thủ đô Hà Nội",
+  "object": "Giải bóng rổ Hội khỏe Phù Đổng Thủ đô Hà Nội",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2027"
+   },
+   {
+    "name": "until",
+    "value": "2031"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Các giải đấu thể thao do FPT Play sở hữu bản quyền:\nQuần vợt\nWimbledon - từ 2027 đến 2031",
+  "object": "Wimbledon",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "\"FPT Play IQ\" là gameshow tương tác trực tuyến trên TV và điện thoại thông minh do FPT Play sản xuất.",
+  "object": "FPT Play IQ",
+  "object_kind": "Product",
+  "predicate": "produces",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 3
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "chương trình \"Rạp phim trường em\""
+   },
+   {
+    "name": "since",
+    "value": "2019"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Từ năm 2019, FPT Play phối hợp cùng TCL đồng thực hiện chương trình \"Rạp phim trường em\" hướng đến đối tượng học sinh vùng sâu, vùng xa khu vực miền Trung Việt Nam.",
+  "object": "TCL",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "FPT Play",
+  "subject_kind": "Organization",
+  "chunk": 4
+ }
+]

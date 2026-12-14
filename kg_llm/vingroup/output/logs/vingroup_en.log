@@ -1,0 +1,39 @@
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+{
+ "raw_relations": 73,
+ "edges": 46,
+ "nodes": 50,
+ "dropped": {
+  "evidence_not_verbatim": 19,
+  "type_signature_violation:Organization-operates-Organization": 3,
+  "entities_not_near_evidence": 1,
+  "type_signature_violation:Facility-branch_of-Organization": 1
+ },
+ "by_type": {
+  "founded_by": 3,
+  "located_in": 20,
+  "brand_of": 1,
+  "acquired": 4,
+  "subsidiary_of": 3,
+  "hosts": 1,
+  "organizes": 2,
+  "produces": 2,
+  "owns": 4,
+  "part_of": 1,
+  "operates": 2,
+  "branch_of": 1,
+  "partner_of": 2
+ },
+ "status": {
+  "accepted": 34,
+  "candidate": 12
+ },
+ "tokens": {
+  "in": 51642,
+  "out": 13050,
+  "calls": 7
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "raw_relations": 52,
+ "edges": 18,
+ "nodes": 21,
+ "dropped": {
+  "name_not_in_text": 9,
+  "type_signature_violation:Organization-partner_of-Person": 1,
+  "entities_not_near_evidence": 23
+ },
+ "by_type": {
+  "produces": 13,
+  "partner_of": 5
+ },
+ "status": {
+  "accepted": 15,
+  "candidate": 3
+ },
+ "tokens": {
+  "in": 37396,
+  "out": 9729,
+  "calls": 5
+ }
+}

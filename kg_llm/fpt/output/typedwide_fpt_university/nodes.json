@@ -1,0 +1,98 @@
+[
+ {
+  "id": "fpt",
+  "name": "Tập đoàn FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục sengsavanh",
+  "name": "Tập đoàn Giáo dục Sengsavanh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại thành phố đà nẵng",
+  "name": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại tỉnh gia lai",
+  "name": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại thành phố hồ chí minh",
+  "name": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại thành phố cần thơ",
+  "name": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cơ sở viện quản trị và công nghệ fsb đà nẵng",
+  "name": "cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "viện quản trị và công nghệ fsb",
+  "name": "Viện Quản trị và Công nghệ FSB",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đà nẵng",
+  "name": "Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cơ sở viện quản trị và công nghệ fsb tp hcm",
+  "name": "cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt edu",
+  "name": "FPT Edu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mạng lưới các trường đại học đông nam á",
+  "name": "Mạng lưới các trường Đại học Đông Nam Á",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "viện đào tạo quốc tế fpt tp hcm",
+  "name": "Viện Đào tạo Quốc tế FPT TP.HCM",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trung tâm đào tạo và nghiên cứu công nghệ đại học fpt",
+  "name": "Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ }
+]

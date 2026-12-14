@@ -1,0 +1,25 @@
+{
+ "raw_relations": 9,
+ "edges": 2,
+ "nodes": 4,
+ "dropped": {
+  "type_signature_violation:Project-located_in-Organization": 1,
+  "entities_not_near_evidence": 2,
+  "type_signature_violation:Organization-part_of-Project": 1,
+  "type_signature_violation:Organization-part_of-Organization": 1,
+  "type_signature_violation:Person-located_in-Organization": 1,
+  "evidence_not_verbatim": 1
+ },
+ "by_type": {
+  "part_of": 1,
+  "subsidiary_of": 1
+ },
+ "status": {
+  "candidate": 2
+ },
+ "tokens": {
+  "in": 22379,
+  "out": 1772,
+  "calls": 3
+ }
+}

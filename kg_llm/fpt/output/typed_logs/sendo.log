@@ -1,0 +1,15 @@
+{
+ "raw_relations": 1,
+ "edges": 0,
+ "nodes": 0,
+ "dropped": {
+  "evidence_not_verbatim": 1
+ },
+ "by_type": {},
+ "status": {},
+ "tokens": {
+  "in": 16115,
+  "out": 521,
+  "calls": 1
+ }
+}

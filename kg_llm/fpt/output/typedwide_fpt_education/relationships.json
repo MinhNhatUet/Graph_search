@@ -1,0 +1,148 @@
+[
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam."
+  }
+ },
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam."
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hai năm sau, tập đoàn FPT bắt đầu đào tạo Kỹ sư, Cử nhân bậc đại học thông qua việc thành lập Trường Đại học FPT vào năm 2006, đây được xem là bước tiến quan trọng trong lĩnh vực giáo dục của Tập đoàn FPT.",
+   "date": "2006"
+  }
+ },
+ {
+  "start": "đại học công nghệ swinburne",
+  "type": "located_in",
+  "end": "australia",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Cũng trong năm 2019, lần lượt chương trình đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Công nghệ Swinburne (Australia) cấp (thông qua việc liên kết và thành lập Đại học Công nghệ Swinburne tại Việt Nam) và sự gia nhập của Trường Cao đẳng Công nghệ Hà Nội (HITECH) (hòa nhập vào mạng lưới trường Cao đẳ"
+  }
+ },
+ {
+  "start": "fpt education",
+  "type": "partner_of",
+  "end": "đại học công nghệ swinburne",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Cũng trong năm 2019, lần lượt chương trình đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Công nghệ Swinburne (Australia) cấp (thông qua việc liên kết và thành lập Đại học Công nghệ Swinburne tại Việt Nam) và sự gia nhập của Trường Cao đẳng Công nghệ Hà Nội (HITECH) (hòa nhập vào mạng lưới trường Cao đẳ",
+   "scope": "liên kết đào tạo và thành lập Đại học Công nghệ Swinburne tại Việt Nam"
+  }
+ },
+ {
+  "start": "trường cao đẳng công nghệ hà nội",
+  "type": "member_of",
+  "end": "cao đẳng fpt polytechnic",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Cũng trong năm 2019, lần lượt chương trình đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Công nghệ Swinburne (Australia) cấp (thông qua việc liên kết và thành lập Đại học Công nghệ Swinburne tại Việt Nam) và sự gia nhập của Trường Cao đẳng Công nghệ Hà Nội (HITECH) (hòa nhập vào mạng lưới trường Cao đẳ",
+   "since": "2020"
+  }
+ },
+ {
+  "start": "trường thpt fpt cần thơ",
+  "type": "member_of",
+  "end": "fpt education",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+  }
+ },
+ {
+  "start": "trường thpt fpt cần thơ",
+  "type": "located_in",
+  "end": "cần thơ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+  }
+ },
+ {
+  "start": "trường tiểu học thcs thpt fpt đà nẵng",
+  "type": "member_of",
+  "end": "fpt education",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+  }
+ },
+ {
+  "start": "trường tiểu học thcs thpt fpt đà nẵng",
+  "type": "located_in",
+  "end": "đà nẵng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+  }
+ },
+ {
+  "start": "trường thpt fpt quy nhơn",
+  "type": "member_of",
+  "end": "fpt education",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+  }
+ },
+ {
+  "start": "trường thpt fpt quy nhơn",
+  "type": "located_in",
+  "end": "quy nhơn",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+  }
+ },
+ {
+  "start": "trường phổ thông liên cấp fpt vinh",
+  "type": "located_in",
+  "end": "nghệ an",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2026, FPT khánh thành trường phổ thông liên cấp FPT Vinh tại Nghệ An, với quy mô khoảng 2.800 học sinh."
+  }
+ }
+]

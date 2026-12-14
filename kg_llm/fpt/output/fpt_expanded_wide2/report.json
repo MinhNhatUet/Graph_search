@@ -1,0 +1,42 @@
+{
+ "base": [
+  7348,
+  14637
+ ],
+ "added_nodes": 94,
+ "added_edges": 142,
+ "kg_nodes": {
+  "matched_base": 31,
+  "new_node": 110
+ },
+ "dropped": {
+  "rejected_before_by_human": 9,
+  "type_signature_violation:Organization-develops-Organization": 1,
+  "located_in_is_presence_not_headquarters": 7,
+  "type_signature_violation:Organization-brand_of-Organization": 1,
+  "type_signature_violation:Organization-produces-Person": 1,
+  "type_signature_violation:Event-owns-Organization": 1,
+  "type_signature_violation:Organization-produces-Organization": 2,
+  "type_signature_violation:Organization-owns-Brand": 1,
+  "type_signature_violation:Person-located_in-Location": 1
+ },
+ "added_by_type": {
+  "subsidiary_of": 23,
+  "holds_position": 26,
+  "invests_in": 9,
+  "partner_of": 13,
+  "founded_by": 8,
+  "acquired": 4,
+  "owns": 6,
+  "located_in": 27,
+  "brand_of": 3,
+  "member_of": 6,
+  "branch_of": 15,
+  "organizes": 1,
+  "participates_in": 1
+ },
+ "added_by_status": {
+  "candidate": 57,
+  "accepted": 85
+ }
+}

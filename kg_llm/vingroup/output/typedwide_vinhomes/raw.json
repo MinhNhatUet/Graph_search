@@ -1,0 +1,104 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Được thành lập như một công ty con của Vingroup, công ty đã được tách ra vào năm 2018 và 10% cổ phần được bán trong một đợt IPO.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Vinhomes",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "66,6%"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Vingroup (66,6%)",
+  "object": "Vinhomes",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "5,74%"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "GIC (5,74%)",
+  "object": "Vinhomes",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "GIC",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "4,6%"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Quỹ KKR Viking Asia Holdings II (4,6%)",
+  "object": "Vinhomes",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "KKR Viking Asia Holdings II",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Công ty cũng là một trong những chủ sở hữu của tòa nhà cao nhất Việt Nam, Landmark 81.",
+  "object": "Landmark 81",
+  "object_kind": "Facility",
+  "predicate": "owns",
+  "subject": "Vinhomes",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "role",
+    "value": "giảng viên"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Hà Nhật Tân – một Kiến trúc sư và là giảng viên Đại học Hoa Sen, bảo rằng anh đã quá ngán ngẩm khi phải nghe những câu hỏi tương tự nên chỉ muốn trả lời một lần về… chuyện sinh tử.",
+  "object": "Đại học Hoa Sen",
+  "object_kind": "Organization",
+  "predicate": "works_for",
+  "subject": "Hà Nhật Tân",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Chủ tịch HĐQT"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Trong ĐHCĐ thường niên của Vinhomes năm 2022, ông Phạm Thiếu Hoa - Chủ tịch HĐQT Vinhomes cho biết, trong 5 năm tới doanh nghiệp này sẽ tập trung xây dựng khoảng 500.000 căn nhà ở xã hội tại khu vực vùng ven những đô thị lớn như: TP.HCM, Hà Nội, Hải Phòng, Quảng Ninh...",
+  "object": "Vinhomes",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Phạm Thiếu Hoa",
+  "subject_kind": "Person",
+  "chunk": 1
+ }
+]

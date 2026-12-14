@@ -1,0 +1,320 @@
+[
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "100%"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Trường do Tập đoàn FPT đầu tư 100% vốn, trở thành trường đại học đầu tiên do doanh nghiệp thành lập tại Việt Nam.",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Tập đoàn FPT",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Hiệu trưởng đầu tiên"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "TS. Lê Trường Tùng - Hiệu trưởng đầu tiên Trường Đại học FPT nhận xét: \"10 năm tới thách thức cho cho các trường đại học sẽ không nằm ở trong nước mà còn vươn ra bản đồ giáo dục của khu vực và toàn cầu.",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Lê Trường Tùng",
+  "subject_kind": "Person",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2018"
+   },
+   {
+    "name": "scope",
+    "value": "triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Năm 2018, Trường Đại học FPT hợp tác với Tập đoàn Giáo dục Sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử.",
+  "object": "Tập đoàn Giáo dục Sengsavanh",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Trường Đại học FPT",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Mô tả ngắn: Đại học tư tại Việt Nam",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Trường Đại học FPT",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Từ ngày 15 tháng 9 năm 2015, đây là trụ sở chính của trường Đại học FPT.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Trường Đại học FPT",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "15 tháng 9 năm 2015"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Từ ngày 15 tháng 9 năm 2015, đây là trụ sở chính của trường Đại học FPT.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Trường Đại học FPT",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Nhà C ,Tòa nhà Việt-Úc, Mỹ Đình 1, Phường Từ Liêm, Hà Nội: Đây là trụ sở làm việc và đào tạo của Viện Quản trị và Công nghệ FSB - là Viện đào tạo Sau đại học của Đại học FPT (https://fsb.edu.vn) .",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Viện Quản trị và Công nghệ FSB",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng\nCơ sở 137, Nguyễn Thị Thập, phường Hòa Minh, quận Liên Chiểu, TP Đà Nẵng.",
+  "object": "Đà Nẵng",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai\n• Khu đô thị mới An Phú Thịnh, phường Quy Nhơn Đông, tỉnh Gia Lai.",
+  "object": "Gia Lai",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh\nLô E2a-7, Đường D1, Khu Công nghệ cao, phường Tăng Nhơn Phú, TP.\nHồ Chí Minh.",
+  "object": "Thành phố Hồ Chí Minh",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ\nSố 600, Nguyễn Văn Cừ nối dài, phường An Bình, TP.\nCần Thơ.",
+  "object": "Cần Thơ",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Đường D1 Khu công nghiệp An Đồn, Quận Sơn trà, TP Đà Nẵng (cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng).",
+  "object": "Viện Quản trị và Công nghệ FSB",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Đường D1 Khu công nghiệp An Đồn, Quận Sơn trà, TP Đà Nẵng (cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng).",
+  "object": "Đà Nẵng",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Số 5 Nguyễn Gia Thiều, phường Võ Thị Sáu, Quận 3, TP Hồ Chí Mình (cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM).",
+  "object": "Viện Quản trị và Công nghệ FSB",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Số 5 Nguyễn Gia Thiều, phường Võ Thị Sáu, Quận 3, TP Hồ Chí Mình (cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM).",
+  "object": "Thành phố Hồ Chí Minh",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Viện quản trị và Công nghệ FSB, đơn vị Đào tạo Sau Đại học của Trường Đại học FPT được tổ chức Eduniversal xếp hạng TOP#2 trường đào tạo Quản trị kinh doanh hàng đầu Việt Nam liên tiếp nhiều năm liền từ năm 2012 đến nay.",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Viện Quản trị và Công nghệ FSB",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA).",
+  "object": "FPT Edu",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Trường Đại học FPT",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "role",
+    "value": "thành viên liên kết (Associate Member)"
+   },
+   {
+    "name": "since",
+    "value": "25/03/2018"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA).",
+  "object": "Mạng lưới các trường Đại học Đông Nam Á",
+  "object_kind": "Organization",
+  "predicate": "member_of",
+  "subject": "Trường Đại học FPT",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Tháng 6 năm 2024, Ban Quản lý Khu Công nghệ cao TP.HCM (SHTP) đã yêu cầu phân hiệu Trường Đại học FPT ngưng các hoạt động đào tạo bậc đại học và các hoạt động liên quan tại dự án nằm trong khu công nghệ cao do hàng loạt sai phạm về quy hoạch và thủ tục đầu tư.",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2015"
+   }
+  ],
+  "certainty": "low",
+  "evidence": "Theo hồ sơ quản lý, SHTP chỉ cấp chứng nhận đăng ký đầu tư cho dự án \"Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT\", với tư cách pháp nhân nhà đầu tư được điều chỉnh sang Viện Đào tạo Quốc tế FPT TP.HCM vào năm 2015.",
+  "object": "Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT",
+  "object_kind": "Project",
+  "predicate": "invests_in",
+  "subject": "Viện Đào tạo Quốc tế FPT TP.HCM",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Chủ tịch Hội đồng trường"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Phản hồi trên Tuổi Trẻ Online ngày 21 tháng 6 năm 2024, Chủ tịch Hội đồng trường Lê Trường Tùng cho biết Viện Đào tạo quốc tế FPT chưa giải thể, việc sáp nhập còn trong quá trình thực hiện và trường đang giải trình, bổ sung hồ sơ về nhà đầu tư và hoạt động đào tạo.",
+  "object": "Trường Đại học FPT",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Lê Trường Tùng",
+  "subject_kind": "Person",
+  "chunk": 3
+ }
+]

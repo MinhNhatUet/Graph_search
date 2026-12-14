@@ -1,0 +1,245 @@
+{
+  "entities": [
+    "2003",
+    "miền Nam Việt Nam",
+    "2020",
+    "Pháp",
+    "United States",
+    "công nghệ thông tin",
+    "2017",
+    "India",
+    "Ho Chi Minh City",
+    "FPT Corporation",
+    "Costa Rica",
+    "Đức",
+    "2002",
+    "Công ty Trách nhiệm Hữu hạn Phần mềm FPT",
+    "FPT University",
+    "Hitachi",
+    "FPT Software Company Limited",
+    "Thành phố Hồ Chí Minh",
+    "Da Nang",
+    "IT migrations",
+    "Nhật Bản",
+    "Ấn Độ",
+    "2005",
+    "2006",
+    "outsourced software development",
+    "2021",
+    "designing circuits",
+    "2009",
+    "2023",
+    "Germany",
+    "Richardson, Texas",
+    "Việt Nam",
+    "2008 to 2012",
+    "Southern Vietnam",
+    "Texas",
+    "Đà Nẵng",
+    "Europe",
+    "France",
+    "Japan",
+    "Solomon Enterprise Management System",
+    "1998",
+    "châu Âu",
+    "phát triển phần mềm thuê ngoài",
+    "2011",
+    "Hanoi",
+    "Vietnam",
+    "enterprise resource planning software",
+    "FPT Software",
+    "1999-01-01",
+    "Hà Nội",
+    "Hoa Kỳ"
+  ],
+  "edges": [
+    "hoạt động trong ngành",
+    "có thị trường lớn nhất tại",
+    "được thành lập vào",
+    "thành lập",
+    "có ngày thành lập",
+    "là nhà tuyển dụng lớn nhất về lập trình viên phần mềm tại",
+    "thuộc",
+    "có công ty con tại",
+    "có các bộ phận tại",
+    "mở địa điểm hoạt động tại",
+    "mở rộng hoạt động tại",
+    "cung cấp",
+    "làm việc về",
+    "mở văn phòng đầu tiên tại",
+    "mở văn phòng tại",
+    "nằm ở",
+    "thành lập FPT University vào",
+    "có phần lớn công việc tại Nhật Bản phục vụ",
+    "có tên tiếng Việt là",
+    "thực hiện dự án triển khai",
+    "tập trung vào",
+    "là công ty con của",
+    "có trụ sở chính tại"
+  ],
+  "relations": [
+    [
+      "FPT Software",
+      "có phần lớn công việc tại Nhật Bản phục vụ",
+      "Hitachi"
+    ],
+    [
+      "FPT Software Company Limited",
+      "là công ty con của",
+      "FPT Corporation"
+    ],
+    [
+      "FPT Software",
+      "có các bộ phận tại",
+      "Ho Chi Minh City"
+    ],
+    [
+      "Ho Chi Minh City",
+      "nằm ở",
+      "Southern Vietnam"
+    ],
+    [
+      "FPT Software",
+      "cung cấp",
+      "outsourced software development"
+    ],
+    [
+      "FPT Software",
+      "làm việc về",
+      "enterprise resource planning software"
+    ],
+    [
+      "FPT Software",
+      "mở văn phòng tại",
+      "Ho Chi Minh City"
+    ],
+    [
+      "FPT Software",
+      "có các bộ phận tại",
+      "Hanoi"
+    ],
+    [
+      "FPT Software",
+      "hoạt động trong ngành",
+      "công nghệ thông tin"
+    ],
+    [
+      "FPT Software",
+      "tập trung vào",
+      "outsourced software development"
+    ],
+    [
+      "FPT Software",
+      "thành lập",
+      "FPT University"
+    ],
+    [
+      "FPT Software",
+      "mở rộng hoạt động tại",
+      "Europe"
+    ],
+    [
+      "FPT Software",
+      "có các bộ phận tại",
+      "Da Nang"
+    ],
+    [
+      "FPT Software",
+      "mở văn phòng tại",
+      "Richardson, Texas"
+    ],
+    [
+      "FPT Software",
+      "có trụ sở chính tại",
+      "Hanoi"
+    ],
+    [
+      "FPT Software",
+      "làm việc về",
+      "IT migrations"
+    ],
+    [
+      "FPT Software",
+      "mở rộng hoạt động tại",
+      "United States"
+    ],
+    [
+      "FPT Software",
+      "mở văn phòng đầu tiên tại",
+      "Germany"
+    ],
+    [
+      "FPT Software Company Limited",
+      "có tên tiếng Việt là",
+      "Công ty Trách nhiệm Hữu hạn Phần mềm FPT"
+    ],
+    [
+      "FPT Software",
+      "có trụ sở chính tại",
+      "Việt Nam"
+    ],
+    [
+      "FPT Software",
+      "được thành lập vào",
+      "1998"
+    ],
+    [
+      "FPT Software",
+      "có thị trường lớn nhất tại",
+      "Japan"
+    ],
+    [
+      "FPT Software",
+      "thành lập FPT University vào",
+      "2006"
+    ],
+    [
+      "FPT Software",
+      "mở văn phòng đầu tiên tại",
+      "France"
+    ],
+    [
+      "FPT Software",
+      "có công ty con tại",
+      "Japan"
+    ],
+    [
+      "Richardson, Texas",
+      "thuộc",
+      "Texas"
+    ],
+    [
+      "FPT Software",
+      "thực hiện dự án triển khai",
+      "Solomon Enterprise Management System"
+    ],
+    [
+      "FPT Software",
+      "có ngày thành lập",
+      "1999-01-01"
+    ],
+    [
+      "FPT Software",
+      "làm việc về",
+      "designing circuits"
+    ],
+    [
+      "FPT Software",
+      "mở địa điểm hoạt động tại",
+      "India"
+    ],
+    [
+      "FPT Software",
+      "mở địa điểm hoạt động tại",
+      "Costa Rica"
+    ],
+    [
+      "FPT Software",
+      "là nhà tuyển dụng lớn nhất về lập trình viên phần mềm tại",
+      "Việt Nam"
+    ]
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

@@ -1,0 +1,888 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vingroup JSC (Vietnamese: Tập đoàn Vingroup – Công ty CP, lit. 'Vingroup Group – JSC') is a private Vietnamese conglomerate owned by entrepreneur Phạm Nhật Vượng as the largest shareholder, and headquartered in Long Bien district, Hanoi.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Phạm Nhật Vượng",
+  "subject_kind": "Person",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vingroup JSC (Vietnamese: Tập đoàn Vingroup – Công ty CP, lit. 'Vingroup Group – JSC') is a private Vietnamese conglomerate owned by entrepreneur Phạm Nhật Vượng as the largest shareholder, and headquartered in Long Bien district, Hanoi.",
+  "object": "Long Bien district",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vingroup JSC (Vietnamese: Tập đoàn Vingroup – Công ty CP, lit. 'Vingroup Group – JSC') is a private Vietnamese conglomerate owned by entrepreneur Phạm Nhật Vượng as the largest shareholder, and headquartered in Long Bien district, Hanoi.",
+  "object": "Hanoi",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "1993"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "The company was founded in Ukraine in 1993 by property developer and entrepreneur Phạm Nhật Vượng as Technocom and originally produced food products.",
+  "object": "Phạm Nhật Vượng",
+  "object_kind": "Person",
+  "predicate": "founded_by",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "August 8, 1993"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Vingroup was founded in Ukraine on August 8, 1993 as Technocom.",
+  "object": "Phạm Nhật Vượng",
+  "object_kind": "Person",
+  "predicate": "founded_by",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2006"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In 2006, Vinpearl Land, the conglomerate's first amusement park, was opened in Nha Trang.",
+  "object": "Nha Trang",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vinpearl Land",
+  "subject_kind": "Facility",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In February 2010, Vingroup sold its Technocom facility in Ukraine and the Mivina brand to Nestlé for a deal worth approximately US$150 million.",
+  "object": "Nestlé",
+  "object_kind": "Organization",
+  "predicate": "brand_of",
+  "subject": "Mivina",
+  "subject_kind": "Brand",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "October 2014"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In October 2014, Vingroup bought the supermarket chain OceanMart from Ocean Group and was rebranded as VinMart in a move to gain market share in the retail industry.",
+  "object": "OceanMart",
+  "object_kind": "Organization",
+  "predicate": "acquired",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "October 2015"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In October 2015, Vingroup bought the Vietnamese supermarket chain Maximark.",
+  "object": "Maximark",
+  "object_kind": "Organization",
+  "predicate": "acquired",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In 2016, Vingroup began operating its Vinmec healthcare and Vinschool education subsidiaries as non-profits.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Vinmec",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In 2016, Vingroup began operating its Vinmec healthcare and Vinschool education subsidiaries as non-profits.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Vinschool",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In September 2017, Vingroup started construction of a car factory for the VinFast subsidiary.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The 25th anniversary of Vingroup was celebrated by the opening of its Landmark 81 tower in Ho Chi Minh City, the tallest completed building in Southeast Asia at the time.",
+  "object": "Ho Chi Minh City",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Landmark 81",
+  "subject_kind": "Facility",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In October 2018, Vingroup announced that VinFast, its car division, would become the first domestic car manufacturer, with an annual production capacity of 250,000 cars.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "April 2020"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In November 2018, the city of Hanoi announced that the city would be hosting a Formula 1 Grand Prix starting in April 2020, with Vingroup as the promoter of the project.",
+  "object": "Formula 1 Grand Prix",
+  "object_kind": "Event",
+  "predicate": "hosts",
+  "subject": "Hanoi",
+  "subject_kind": "Location",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "April 2020"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In November 2018, the city of Hanoi announced that the city would be hosting a Formula 1 Grand Prix starting in April 2020, with Vingroup as the promoter of the project.",
+  "object": "Formula 1 Grand Prix",
+  "object_kind": "Event",
+  "predicate": "organizes",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The smartphones are produced by the VinSmart unit.",
+  "object": "VinSmart phones",
+  "object_kind": "Product",
+  "predicate": "produces",
+  "subject": "VinSmart",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "March 2019"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In March 2019, Vingroup acquired the e-wallet platform MonPay.",
+  "object": "MonPay",
+  "object_kind": "Organization",
+  "predicate": "acquired",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "6.1%"
+   },
+   {
+    "name": "amount",
+    "value": "$1 billion"
+   },
+   {
+    "name": "date",
+    "value": "May 2019"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In May 2019, South Korean conglomerate SK Group bought a 6.1% stake in Vingroup for $1 billion.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "SK Group",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vingroup was originally established as a merger of Vincom and VinPearl – the two businesses under Phạm Nhật Vượng ownership.",
+  "object": "Vincom",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Phạm Nhật Vượng",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vingroup was originally established as a merger of Vincom and VinPearl – the two businesses under Phạm Nhật Vượng ownership.",
+  "object": "VinPearl",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Phạm Nhật Vượng",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments.",
+  "object": "Hanoi",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vincom Center",
+  "subject_kind": "Project",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments.",
+  "object": "Ho Chi Minh City",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vincom Center",
+  "subject_kind": "Project",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments.",
+  "object": "Saigon",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vincom Center Đồng Khởi",
+  "subject_kind": "Project",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments.",
+  "object": "Ho Chi Minh City",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vincom Center Đồng Khởi",
+  "subject_kind": "Project",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments.",
+  "object": "Ngọc Hà",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vincom Center Metropolis",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments.",
+  "object": "Hanoi",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vincom Center Metropolis",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "They are typically located within new mixed-use urban complexes or very large residential areas that can be close or far to the city center and developed by Vinhomes (such as Vincom Mega Mall Grand Park within Vinhomes Grand Park) or other developers (such as Vincom Mega Mall Thảo Điền located within the Masteri Thảo Điền apartment complex).",
+  "object": "Vinhomes Grand Park",
+  "object_kind": "Project",
+  "predicate": "part_of",
+  "subject": "Vincom Mega Mall Grand Park",
+  "subject_kind": "Project",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "Vinpearl Safari",
+  "object_kind": "Facility",
+  "predicate": "operates",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "VinWonders Nha Trang",
+  "object_kind": "Facility",
+  "predicate": "operates",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "VinWonders Phú Quốc",
+  "object_kind": "Facility",
+  "predicate": "operates",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "VinWonders Nam Hội An",
+  "object_kind": "Facility",
+  "predicate": "operates",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "Vinpearl Aquarium",
+  "object_kind": "Facility",
+  "predicate": "operates",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "Phú Quốc",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vinpearl Safari",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "Nha Trang",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinWonders Nha Trang",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "Phú Quốc",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinWonders Phú Quốc",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "Nam Hội An",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinWonders Nam Hội An",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City.",
+  "object": "Times City",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Vinpearl Aquarium",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "low",
+  "evidence": "VinMec is a healthcare service subsidiary.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinMec",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The VinMec system includes the VinMec International General Hospital at Times City, Hanoi, and the VinMec Royal City International Clinic.",
+  "object": "VinMec",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "VinMec International General Hospital",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The VinMec system includes the VinMec International General Hospital at Times City, Hanoi, and the VinMec Royal City International Clinic.",
+  "object": "Times City",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinMec International General Hospital",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The VinMec system includes the VinMec International General Hospital at Times City, Hanoi, and the VinMec Royal City International Clinic.",
+  "object": "Hanoi",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinMec International General Hospital",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The VinMec system includes the VinMec International General Hospital at Times City, Hanoi, and the VinMec Royal City International Clinic.",
+  "object": "VinMec",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "VinMec Royal City International Clinic",
+  "subject_kind": "Facility",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands.",
+  "object": "United States",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands.",
+  "object": "Canada",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands.",
+  "object": "France",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands.",
+  "object": "Germany",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands.",
+  "object": "Netherlands",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2021"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands.",
+  "object": "United States",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vingroup established VinUniversity (VinUni) and VinMec University of Health Sciences.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "founded_by",
+  "subject": "VinUniversity",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vingroup established VinUniversity (VinUni) and VinMec University of Health Sciences.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "founded_by",
+  "subject": "VinMec University of Health Sciences",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "It has signed strategic cooperation agreements with two Ivy League institutions- Cornell University and the University of Pennsylvania (Penn).",
+  "object": "Cornell University",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "It has signed strategic cooperation agreements with two Ivy League institutions- Cornell University and the University of Pennsylvania (Penn).",
+  "object": "University of Pennsylvania",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In 2024, Vinfast launched the VF6 electric SUV in Europe and expanded its retail network in North America.",
+  "object": "VF6",
+  "object_kind": "Product",
+  "predicate": "produces",
+  "subject": "VinFast",
+  "subject_kind": "Organization",
+  "chunk": 4
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2023"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Since 2023, Vingroup has hosted annual 8Wonder music festivals, featuring Vietnamese and international artists, and other cultural and entertainment activities for audiences.",
+  "object": "8Wonder",
+  "object_kind": "Event",
+  "predicate": "organizes",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "November 2025"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In November 2025, Vingroup announced that they have invested in establishing three additional subsidiaries to preserve and promote Vietnamese traditional identity and culture. V-Culture Talents: This subsidiary focuses on selecting, training, and developing young talents in music, performing arts and traditional cultural forms.",
+  "object": "V-Culture Talents",
+  "object_kind": "Organization",
+  "predicate": "invests_in",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In November 2025, Vingroup announced that they have invested in establishing three additional subsidiaries to preserve and promote Vietnamese traditional identity and culture. V-Culture Talents: This subsidiary focuses on selecting, training, and developing young talents in music, performing arts and traditional cultural forms.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "V-Culture Talents",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "November 2025"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In November 2025, Vingroup announced that they have invested in establishing three additional subsidiaries to preserve and promote Vietnamese traditional identity and culture. V-Film Cinema: This subsidiary operates in film production and distribution, television programming, photography, audio recording and music publishing.",
+  "object": "V-Film Cinema",
+  "object_kind": "Organization",
+  "predicate": "invests_in",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In November 2025, Vingroup announced that they have invested in establishing three additional subsidiaries to preserve and promote Vietnamese traditional identity and culture. V-Film Cinema: This subsidiary operates in film production and distribution, television programming, photography, audio recording and music publishing.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "V-Film Cinema",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "November 2025"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In November 2025, Vingroup announced that they have invested in establishing three additional subsidiaries to preserve and promote Vietnamese traditional identity and culture. V-Spirit: This subsidiary organises, promotes and manages cultural and artistic events, exhibitions, conferences and seminars.",
+  "object": "V-Spirit",
+  "object_kind": "Organization",
+  "predicate": "invests_in",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "In November 2025, Vingroup announced that they have invested in establishing three additional subsidiaries to preserve and promote Vietnamese traditional identity and culture. V-Spirit: This subsidiary organises, promotes and manages cultural and artistic events, exhibitions, conferences and seminars.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "V-Spirit",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nVinID: Providing Fintech, Loyalty and Digital Marketing services with roughly 7 million users in 2019.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinID",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nVinAI: Artificial intelligence research.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinAI",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nVinBrain: Healthcare technology using AI and machine learning.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinBrain",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nVinBigData: AI and data science applications for business.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinBigData",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nVinCSS: Cyber security services.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinCSS",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nVinHMS: Hotel management software.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinHMS",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nThien Tam Fund: Philanthropic organization on behalf of Vingroup.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Thien Tam Fund",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Other subsidiaries\nGreen SM: Ridesharing company",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Green SM",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Sold or dissolved subsidiaries\nVinSmart: Smartphones and televisions.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinSmart",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Sold or dissolved subsidiaries\nVinCommerce: Convenience stores (VinMart+) and supermarkets (VinMart).",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "VinCommerce",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2019"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "The controlling stake was sold to Masan Group in 2019, but VinGroup retains a large stake.",
+  "object": "VinCommerce",
+  "object_kind": "Organization",
+  "predicate": "acquired",
+  "subject": "Masan Group",
+  "subject_kind": "Organization",
+  "chunk": 5
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The controlling stake was sold to Masan Group in 2019, but VinGroup retains a large stake.",
+  "object": "VinCommerce",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 5
+ }
+]

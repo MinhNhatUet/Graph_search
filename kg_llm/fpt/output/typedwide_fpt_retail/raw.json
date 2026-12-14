@@ -1,0 +1,165 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (tiếng Anh: FPT Digital Retail Joint Stock Company), gọi tắt là FPT Retail được thành lập từ năm 2012 tại Việt Nam, là một thành viên của Tập đoàn FPT.",
+  "object": "Tập đoàn FPT",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2012"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (tiếng Anh: FPT Digital Retail Joint Stock Company), gọi tắt là FPT Retail được thành lập từ năm 2012 tại Việt Nam, là một thành viên của Tập đoàn FPT.",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Shop",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "low",
+  "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Shop",
+  "object_kind": "Organization",
+  "predicate": "brand_of",
+  "subject": "FPT Shop",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "low",
+  "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Retail",
+  "subject_kind": "Person",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "quý 3 năm 2018"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Dược phẩm FPT Long Châu",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "75%"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+  "object": "Dược phẩm FPT Long Châu",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "quý 3 năm 2018"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "founded_by",
+  "subject": "Dược phẩm FPT Long Châu",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Ngày 28/5/2020, Công ty Bán lẻ Kỹ thuật số FPT tổ chức họp Đại hội đồng cổ đông năm 2020.",
+  "object": "Đại hội đồng cổ đông năm 2020",
+  "object_kind": "Event",
+  "predicate": "organizes",
+  "subject": "Công ty Bán lẻ Kỹ thuật số FPT",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "brand_of",
+  "subject": "FPT Shop",
+  "subject_kind": "Brand",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "brand_of",
+  "subject": "F.Studio By FPT",
+  "subject_kind": "Brand",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Pharma",
+  "subject_kind": "Organization",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "low",
+  "evidence": "Công ty đặt trụ sở chính tại 261 - 263 Khánh Hội, Phường 05, Quận 4, Thành phố Hồ Chí Minh.",
+  "object": "Thành phố Hồ Chí Minh",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 3
+ }
+]

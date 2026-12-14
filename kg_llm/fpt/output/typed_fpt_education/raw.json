@@ -1,0 +1,141 @@
+[
+ {
+  "attributes": [],
+  "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam.",
+  "object": "Tập đoàn FPT",
+  "predicate": "subsidiary_of",
+  "subject": "Tổ chức Giáo dục FPT",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam.",
+  "object": "Việt Nam",
+  "predicate": "located_in",
+  "subject": "Tổ chức Giáo dục FPT",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "mở chương trình FPT Greenwich tại Việt Nam"
+   }
+  ],
+  "evidence": "Đầu tiên là liên kết với Đại học Greenwich (Anh Quốc) mở chương trình FPT Greenwich (nay là Greenwich Việt Nam) đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Greenwich (Anh Quốc) cấp.",
+  "object": "Đại học Greenwich",
+  "predicate": "partner_of",
+  "subject": "Tổ chức Giáo dục FPT",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2006"
+   }
+  ],
+  "evidence": "Hai năm sau, tập đoàn FPT bắt đầu đào tạo Kỹ sư, Cử nhân bậc đại học thông qua việc thành lập Trường Đại học FPT vào năm 2006, đây được xem là bước tiến quan trọng trong lĩnh vực giáo dục của Tập đoàn FPT.",
+  "object": "Tập đoàn FPT",
+  "predicate": "founded_by",
+  "subject": "Trường Đại học FPT",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "Nhằm mở rộng mạng lưới và ngành nghề đào tạo, Tổ chức Giáo dục FPT (FPT Education) liên tiếp thành lập các đơn vị đào tạo hoặc liên kết với các trường đại học quốc tế mở cơ sở tại Việt Nam từ năm 2009. Đầu tiên là liên kết với Đại học Greenwich (Anh Quốc) mở chương trình FPT Greenwich (nay là Greenwich Việt Nam) đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Greenwich (Anh Quốc) cấp. Sau đó thành lập Viện Quản trị và Công nghệ FSB và đào tạo Thạc sĩ Quản trị kinh doanh và Công nghệ thông tin.",
+  "object": "Tổ chức Giáo dục FPT",
+  "predicate": "founded_by",
+  "subject": "Viện Quản trị và Công nghệ FSB",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "evidence": "FPT Education tham gia giáo dục phổ thông năm 2013 bằng việc thành lập Trường Trung học phổ thông (THPT) FPT tại Hòa Lạc (đào tạo bậc phổ thông từ lớp 10 đến lớp 12 theo mô hình nội trú)",
+  "object": "FPT Education",
+  "predicate": "founded_by",
+  "subject": "Trường THPT FPT Hòa Lạc",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "FPT Education tham gia giáo dục phổ thông năm 2013 bằng việc thành lập Trường Trung học phổ thông (THPT) FPT tại Hòa Lạc (đào tạo bậc phổ thông từ lớp 10 đến lớp 12 theo mô hình nội trú)",
+  "object": "Hòa Lạc",
+  "predicate": "located_in",
+  "subject": "Trường THPT FPT Hòa Lạc",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Trường Tiểu học và Trung học cơ sở (THCS) FPT Cầu Giấy (Hà Nội) trở thành trường tiểu học và trung học cơ sở đầu tiên của FPT Education vào 4 năm sau.",
+  "object": "FPT Education",
+  "predicate": "subsidiary_of",
+  "subject": "Trường Tiểu học và THCS FPT Cầu Giấy",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Trường Tiểu học và Trung học cơ sở (THCS) FPT Cầu Giấy (Hà Nội) trở thành trường tiểu học và trung học cơ sở đầu tiên của FPT Education vào 4 năm sau.",
+  "object": "Hà Nội",
+  "predicate": "located_in",
+  "subject": "Trường Tiểu học và THCS FPT Cầu Giấy",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn).",
+  "object": "Cần Thơ",
+  "predicate": "located_in",
+  "subject": "Trường THPT FPT Cần Thơ",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn).",
+  "object": "Đà Nẵng",
+  "predicate": "located_in",
+  "subject": "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn).",
+  "object": "Quy Nhơn",
+  "predicate": "located_in",
+  "subject": "Trường THPT FPT Quy Nhơn",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Năm 2026, FPT khánh thành trường phổ thông liên cấp FPT Vinh tại Nghệ An, với quy mô khoảng 2.800 học sinh.",
+  "object": "Tập đoàn FPT",
+  "predicate": "founded_by",
+  "subject": "Trường phổ thông liên cấp FPT Vinh",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "evidence": "Năm 2026, FPT khánh thành trường phổ thông liên cấp FPT Vinh tại Nghệ An, với quy mô khoảng 2.800 học sinh.",
+  "object": "Nghệ An",
+  "predicate": "located_in",
+  "subject": "Trường phổ thông liên cấp FPT Vinh",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "role",
+    "value": "thành viên chính thức"
+   },
+   {
+    "name": "since",
+    "value": "2017"
+   }
+  ],
+  "evidence": "CDIO: 2017: Trở thành thành viên chính thức của Hiệp hội CDIO thế giới.",
+  "object": "Hiệp hội CDIO thế giới",
+  "predicate": "member_of",
+  "subject": "CDIO",
+  "chunk": 2
+ }
+]

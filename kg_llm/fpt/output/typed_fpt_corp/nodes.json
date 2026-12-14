@@ -1,0 +1,246 @@
+[
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt",
+  "name": "FPT",
+  "aliases": [
+   "Tập đoàn FPT"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "lê trường tùng",
+  "name": "Lê Trường Tùng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương gia bình",
+  "name": "Trương Gia Bình",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "quỹ đầu tư texas pacific group",
+  "name": "Quỹ đầu tư Texas Pacific Group (TPG)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "intel capital",
+  "name": "Intel Capital",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn thành nam",
+  "name": "Nguyễn Thành Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt corporation",
+  "name": "FPT Corporation",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "synnex",
+  "name": "Tập đoàn Synnex",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thương mại fpt",
+  "name": "Công ty Cổ phần Thương mại FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt retail",
+  "name": "FPT Retail",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn văn khoa",
+  "name": "Nguyễn Văn Khoa",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hệ thống thông tin fpt",
+  "name": "Công ty TNHH Hệ thống Thông tin FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mila",
+  "name": "Mila",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lts inc",
+  "name": "LTS, Inc.",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "aosis",
+  "name": "AOSIS",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "silvaco",
+  "name": "Silvaco",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tresemi",
+  "name": "TreSemi",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt software",
+  "name": "FPT Software",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt is",
+  "name": "Công ty TNHH FPT IS",
+  "aliases": [
+   "FPT IS"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "dịch vụ trực tuyến fpt",
+  "name": "Công ty Cổ phần Dịch vụ Trực tuyến FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục fpt",
+  "name": "Công ty TNHH Giáo dục FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đầu tư fpt",
+  "name": "Công ty TNHH Đầu tư FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt smart cloud",
+  "name": "Công ty TNHH FPT Smart Cloud",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt digital",
+  "name": "Công ty TNHH FPT Digital",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc long châu",
+  "name": "Nhà thuốc Long Châu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bán lẻ kỹ thuật số fpt",
+  "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt shop",
+  "name": "FPT Shop",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bùi quang ngọc",
+  "name": "Bùi Quang Ngọc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đỗ cao bảo",
+  "name": "Đỗ Cao Bảo",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương đình anh",
+  "name": "Trương Đình Anh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt telecom",
+  "name": "FPT Telecom",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hoàng nam tiến",
+  "name": "Hoàng Nam Tiến",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đinh tiến dũng",
+  "name": "Đinh Tiến Dũng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương quý hải",
+  "name": "Trương Quý Hải",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mai thu huyền",
+  "name": "Mai Thu Huyền",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt media",
+  "name": "FPT Media",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn ngọc kiều duy",
+  "name": "Nguyễn Ngọc Kiều Duy",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học fpt",
+  "name": "Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ }
+]

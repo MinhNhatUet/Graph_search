@@ -1,0 +1,25 @@
+{
+ "raw_relations": 13,
+ "edges": 11,
+ "nodes": 10,
+ "dropped": {
+  "self_loop": 2
+ },
+ "by_type": {
+  "subsidiary_of": 3,
+  "located_in": 2,
+  "owns": 2,
+  "founded_by": 1,
+  "organizes": 1,
+  "brand_of": 2
+ },
+ "status": {
+  "candidate": 7,
+  "accepted": 4
+ },
+ "tokens": {
+  "in": 30191,
+  "out": 2825,
+  "calls": 4
+ }
+}

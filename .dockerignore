@@ -1,0 +1,11 @@
+.git/
+archives/
+data/
+docs/
+outputs/
+kg_llm/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.zip

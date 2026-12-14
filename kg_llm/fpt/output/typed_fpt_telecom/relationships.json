@@ -1,0 +1,125 @@
+[
+ {
+  "start": "fpt telecom",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty Cổ phần Viễn thông FPT (FPT Telecom) là công ty thành viên của Công ty Cổ phần FPT (FPT Corporation), được thành lập năm 1997."
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty/đơn vị trực thuộc: Trường Đại học FPT, Sendo.vn"
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trụ sở chính: Hà Nội"
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT Telecom hoạt động trong lĩnh vực viễn thông và dịch vụ Internet tại Việt Nam."
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ."
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "tp hcm",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ."
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "đà nẵng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ."
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "cần thơ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ."
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "monomax",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 12/2025: Ngày 8/12/2025, FPT Telecom công bố bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam với thời hạn từ 1/1/2026 đến hết mùa giải 2030/31, hợp tác với Jasmine International và Monomax.",
+   "scope": "bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam"
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "owns",
+  "end": "asia america gateway",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty đang sở hữu cổ phần và quyền sử dụng dung lượng trên các tuyến cáp quang biển quốc tế như: Asia-America Gateway (AAG)"
+  }
+ },
+ {
+  "start": "opennet",
+  "type": "subsidiary_of",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Campuchia: FPT Telecom hoạt động thông qua công ty con OpenNet từ năm 2012, trở thành một trong những Nhà cung cấp dịch vụ Internet (ISP lớn nhất) tại Campuchia.",
+   "since": "2012"
+  }
+ }
+]

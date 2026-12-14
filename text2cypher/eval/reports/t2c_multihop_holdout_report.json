@@ -1,0 +1,153 @@
+{
+ "n": 14,
+ "EA": 1.0,
+ "EA_by_type": {
+  "2-hop": "8/8",
+  "3-hop": "5/5",
+  "4-hop": "1/1"
+ },
+ "t2c_ms_mean": 0.5,
+ "t2c_ms_max": 1.0,
+ "items": [
+  {
+   "id": "M01",
+   "type": "2-hop",
+   "q": "Thương hiệu nào thuộc tập đoàn mà Trương Gia Bình đứng đầu?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nMATCH (t)-[:BRAND_OF|BRANCH_OF]-(v1:Organization)<-[:HOLDS_POSITION]-(a2:Person)\nWHERE v1.subtype = $subtype0 AND a2.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 6,
+   "gold": 6
+  },
+  {
+   "id": "M02",
+   "type": "3-hop",
+   "q": "Những lễ hội nào được tổ chức ở dự án do Vinhomes phát triển?",
+   "ok": true,
+   "cypher": "MATCH (t:Event)\nWHERE t.subtype = $subtype0\nMATCH (t)<-[:HOSTS]-(v1:Project)<-[:DEVELOPS]-(a2:Organization)\nWHERE a2.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "M03",
+   "type": "3-hop",
+   "q": "Có bao nhiêu cửa hàng của thương hiệu thuộc Lotte Group ở TP.HCM?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:BRANCH_OF]->(v1:Brand)-[:BRAND_OF|BRANCH_OF]-(a2:Organization)\nWHERE a2.name IN $name0\nMATCH (t)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a3:Location)\nWHERE a3.name IN $name1 AND a3.level = $level2\nRETURN count(DISTINCT t) AS so_luong",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "M04",
+   "type": "3-hop",
+   "q": "Những trung tâm thương mại nào có cửa hàng của thương hiệu do Jollibee Foods Corporation sở hữu?",
+   "ok": true,
+   "cypher": "MATCH (t:Project)\nWHERE t.subtype = $subtype0\nMATCH (t)<-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]-(v1:Organization)-[:BRANCH_OF]->(v2:Brand)-[:BRAND_OF]->(a3:Organization)\nWHERE a3.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 71,
+   "gold": 70
+  },
+  {
+   "id": "M05",
+   "type": "2-hop",
+   "q": "Ai làm đại sứ cho thương hiệu của Acecook?",
+   "ok": true,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:ENDORSES]->(v1:Brand)-[:BRAND_OF|OPERATES]-(a2:Organization)\nWHERE a2.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "M06",
+   "type": "2-hop",
+   "q": "Các công ty con của tập đoàn do Phạm Nhật Vượng sáng lập",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:SUBSIDIARY_OF]->(v1:Organization)-[:FOUNDED_BY]->(a2:Person)\nWHERE v1.subtype = $subtype0 AND a2.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 9,
+   "gold": 9
+  },
+  {
+   "id": "M07",
+   "type": "3-hop",
+   "q": "Tập đoàn nào có thương hiệu có cửa hàng ở Vincom Mega Mall Thảo Điền?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nWHERE t.subtype = $subtype0\nMATCH (t)-[:OPERATES|BRAND_OF]-(v1:Brand)<-[:BRANCH_OF]-(v2:Organization)-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]->(a3:Project)\nWHERE a3.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "M08",
+   "type": "2-hop",
+   "q": "Những tỉnh nào có cửa hàng của thương hiệu thuộc RedSun ITI?",
+   "ok": true,
+   "cypher": "MATCH (t:Location)\nWHERE t.level = $level0 AND t.era <> 'pre2025'\nMATCH (t)<-[:MERGED_INTO*0..1]-(:Location)<-[:PART_OF_REGION*0..3]-(:Location)<-[:LOCATED_IN]-(v1:Organization)-[:BRANCH_OF]->(v2:Brand)-[:BRAND_OF|BRANCH_OF]-(a3:Organization)\nWHERE a3.name IN $name1\nRETURN DISTINCT t.name AS ten, t.level AS cap, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 20,
+   "gold": 20
+  },
+  {
+   "id": "M09",
+   "type": "2-hop",
+   "q": "Sự kiện nào được tổ chức bởi công ty mà Trương Gia Bình làm chủ tịch?",
+   "ok": true,
+   "cypher": "MATCH (t:Event)\nMATCH (t)<-[:ORGANIZES]-(v1:Organization)<-[:HOLDS_POSITION]-(a2:Person)\nWHERE a2.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "M10",
+   "type": "2-hop",
+   "q": "Những thương hiệu của Golden Gate Group có cửa hàng ở Gigamall",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nMATCH (t)-[:BRAND_OF|OPERATES]-(a1:Organization)\nWHERE a1.name IN $name0\nMATCH (t)<-[:BRANCH_OF]-(v2:Organization)-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]->(a3:Project)\nWHERE a3.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 4,
+   "gold": 4
+  },
+  {
+   "id": "M11",
+   "type": "2-hop",
+   "q": "Những tập đoàn nào có thương hiệu có trên 1000 cửa hàng?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nWHERE t.subtype = $subtype0 AND EXISTS { MATCH (t)-[:OPERATES|BRAND_OF]-(v1:Brand) WHERE size(COLLECT { MATCH (v1)<-[:BRANCH_OF]-(v2:Organization) RETURN DISTINCT v2 }) > $n1 }\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  },
+  {
+   "id": "M12",
+   "type": "2-hop",
+   "q": "Thương hiệu nào của RedSun ITI không có cửa hàng ở Đà Nẵng?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nWHERE NOT EXISTS { MATCH (t)<-[:BRANCH_OF]-(v2:Organization)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a3:Location) WHERE a3.name IN $name1 AND a3.level = $level2 }\nMATCH (t)-[:BRAND_OF|OPERATES]-(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "M13",
+   "type": "3-hop",
+   "q": "Có bao nhiêu sự kiện diễn ra ở các khu đô thị do công ty con của Vingroup phát triển?",
+   "ok": true,
+   "cypher": "MATCH (t:Event)\nMATCH (t)<-[:HOSTS]-(v1:Project)<-[:DEVELOPS]-(v2:Organization)-[:SUBSIDIARY_OF]->(a3:Organization)\nWHERE v1.subtype = $subtype0 AND a3.name IN $name1\nRETURN count(DISTINCT t) AS so_luong",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "M14",
+   "type": "4-hop",
+   "q": "Thương hiệu nào thuộc tập đoàn do Nguyễn Đăng Quang làm chủ tịch có cửa hàng ở Hà Nội?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nMATCH (t)-[:BRAND_OF|BRANCH_OF]-(v1:Organization)<-[:HOLDS_POSITION]-(a2:Person)\nWHERE v1.subtype = $subtype0 AND a2.name IN $name1\nMATCH (t)<-[:BRANCH_OF]-(v3:Organization)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a4:Location)\nWHERE a4.name IN $name2 AND a4.level = $level3\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  }
+ ]
+}

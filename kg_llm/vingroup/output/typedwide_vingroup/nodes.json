@@ -1,0 +1,854 @@
+[
+ {
+  "id": "vingroup",
+  "name": "Vingroup",
+  "aliases": [
+   "Tập đoàn Vingroup"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "một nhóm các du học sinh người việt",
+  "name": "một nhóm các du học sinh người Việt",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "technocom",
+  "name": "Technocom",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "ukraina",
+  "name": "Ukraina",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl",
+  "name": "Vinpearl",
+  "aliases": [
+   "Công ty Cổ phần Vinpearl"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "nha trang",
+  "name": "Nha Trang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom center bà triệu",
+  "name": "Vincom Center Bà Triệu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl land",
+  "name": "Vinpearl Land",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hòn tre",
+  "name": "Hòn Tre",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "khánh hòa",
+  "name": "Khánh Hòa",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom center đồng khởi",
+  "name": "Vincom Center Đồng Khởi",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thành phố hồ chí minh",
+  "name": "Thành phố Hồ Chí Minh",
+  "aliases": [
+   "thành phố Hồ Chí Minh"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "bệnh viện đa khoa quốc tế vinmec",
+  "name": "Bệnh viện Đa khoa Quốc tế VinMec",
+  "aliases": [
+   "Bệnh viện Đa khoa Quốc tế Vinmec"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "vinhomes times city",
+  "name": "Vinhomes Times City",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "diễn đàn kinh tế thế giới",
+  "name": "Diễn đàn Kinh tế Thế giới",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "warburg pincus",
+  "name": "Warburg Pincus",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom retail",
+  "name": "Vincom Retail",
+  "aliases": [
+   "Công ty cổ phần Vincom Retail"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "vinhomes central park",
+  "name": "Vinhomes Central Park",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinsmart",
+  "name": "VinSmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bq",
+  "name": "BQ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vccorp",
+  "name": "VCCorp",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lotus",
+  "name": "LOTUS",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl air",
+  "name": "Vinpearl Air",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "điện thoại vsmart",
+  "name": "điện thoại Vsmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tv vinsmart",
+  "name": "TV Vinsmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lg",
+  "name": "LG",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà máy vsmart thứ 2",
+  "name": "nhà máy Vsmart thứ 2",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục văn lang",
+  "name": "Tập đoàn Giáo dục Văn Lang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trung tâm bóng đá trẻ pvf",
+  "name": "trung tâm bóng đá trẻ PVF",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinbus",
+  "name": "VinBus",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tuyến xe buýt điện đầu tiên",
+  "name": "tuyến xe buýt điện đầu tiên",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinhomes ocean park",
+  "name": "Vinhomes Ocean Park",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phú quốc united center",
+  "name": "Phú Quốc United Center",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phú quốc",
+  "name": "Phú Quốc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinfast",
+  "name": "VinFast",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "ces 2022",
+  "name": "CES 2022",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinspeed",
+  "name": "VinSpeed",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dự án đường sắt tốc độ cao bắc nam",
+  "name": "Dự án đường sắt tốc độ cao Bắc – Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tuyến đường sắt tốc độ cao hà nội quảng ninh",
+  "name": "tuyến đường sắt tốc độ cao Hà Nội – Quảng Ninh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "quảng ninh",
+  "name": "Quảng Ninh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl nha trang",
+  "name": "Vinpearl Nha Trang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl đà nẵng",
+  "name": "Vinpearl Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl làng vân",
+  "name": "Vinpearl Làng Vân",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl hải giang",
+  "name": "Vinpearl Hải Giang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmec",
+  "name": "VinMec",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phòng khám đa khoa quốc tế vinmec royal city",
+  "name": "Phòng khám Đa khoa Quốc tế VinMec Royal City",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "khu đô thị times city",
+  "name": "Khu đô thị Times City",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinschool",
+  "name": "Vinschool",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường đại học y vinmec",
+  "name": "Trường Đại học Y Vinmec",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinuni",
+  "name": "VinUni",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường đại học quốc tế vinuni",
+  "name": "Trường Đại học Quốc tế VinUni",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học cornell",
+  "name": "Đại học Cornell",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học pennsylvania",
+  "name": "Đại học Pennsylvania",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hoa kỳ",
+  "name": "Hoa Kỳ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "ivy league",
+  "name": "Ivy League",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpro",
+  "name": "VinPro",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "viễn thông a",
+  "name": "Viễn thông A",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmart",
+  "name": "VinMart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "masan",
+  "name": "Tập đoàn Masan",
+  "aliases": [
+   "Masan"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "vineco",
+  "name": "VinEco",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vsmart",
+  "name": "Vsmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà máy vsmart",
+  "name": "Nhà máy Vsmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "khu kinh tế đình vũ cát hải",
+  "name": "Khu kinh tế Đình Vũ – Cát Hải",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hải phòng",
+  "name": "Hải Phòng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn việt quang",
+  "name": "Nguyễn Việt Quang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lê thị thu thủy",
+  "name": "Lê Thị Thu Thủy",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà máy công nghệ cao hòa lạc",
+  "name": "Nhà máy công nghệ cao Hòa Lạc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thạch thất",
+  "name": "Thạch Thất",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bộ công an",
+  "name": "Bộ Công an",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "pvf",
+  "name": "PVF",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vietnam grand prix",
+  "name": "Vietnam Grand Prix",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vin ai",
+  "name": "Vin AI",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hàn quốc",
+  "name": "Hàn Quốc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhật bản",
+  "name": "Nhật Bản",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mỹ",
+  "name": "Mỹ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "almaz",
+  "name": "ALMAZ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "long biên",
+  "name": "Long Biên",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "upffinity gaming management",
+  "name": "Upffinity Gaming Management",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "casino corona phú quốc",
+  "name": "Casino Corona Phú Quốc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm nhật vượng",
+  "name": "Phạm Nhật Vượng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "sk group",
+  "name": "SK Group",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm thu hương",
+  "name": "Phạm Thu Hương",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm thúy hằng",
+  "name": "Phạm Thúy Hằng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đầu tư và phát triển địa ốc thành phố hoàng gia",
+  "name": "Công ty Cổ phần Đầu tư và Phát triển Địa ốc Thành phố Hoàng Gia (Royal City JSC)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm hồng linh",
+  "name": "Phạm Hồng Linh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn quốc thành",
+  "name": "Nguyễn Quốc Thành",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mundo reader s l",
+  "name": "Mundo Reader S.L",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn thị dịu",
+  "name": "Nguyễn Thị Dịu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinid",
+  "name": "VinID",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương lý hoàng phi",
+  "name": "Trương Lý Hoàng Phi",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vintech city",
+  "name": "VinTech City",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thái vân linh",
+  "name": "Thái Vân Linh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vingroup ventures",
+  "name": "Vingroup Ventures",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lê thúy an",
+  "name": "Lê Thúy An",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trần mai hoa",
+  "name": "Trần Mai Hoa",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vũ tuyết hằng",
+  "name": "Vũ Tuyết Hằng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phan hà thủy",
+  "name": "Phan Hà Thủy",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn thục hiền",
+  "name": "Nguyễn Thục Hiền",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinsoftware",
+  "name": "Vinsoftware",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn mai hoa",
+  "name": "Nguyễn Mai Hoa",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "adayroi com",
+  "name": "Adayroi.com",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "gm motors vietnam",
+  "name": "GM Motors Vietnam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinfast escooter",
+  "name": "VinFast Escooter",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinconnect",
+  "name": "Vinconnect",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đặng thanh thủy",
+  "name": "Đặng Thanh Thủy",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl land phú quốc",
+  "name": "Vinpearl Land Phú Quốc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincommerce",
+  "name": "VinCommerce",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hàng tiêu dùng bán lẻ hàng đầu việt nam",
+  "name": "Tập đoàn Hàng tiêu dùng - bán lẻ hàng đầu Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "masan consumer holding",
+  "name": "Masan Consumer Holding",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vcm",
+  "name": "VCM",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mai hương nội",
+  "name": "Mai Hương Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hệ thống 14 nông trường công nghệ cao vineco",
+  "name": "hệ thống 14 nông trường công nghệ cao VinEco",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "quỹ thiện tâm",
+  "name": "Quỹ Thiện Tâm",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "quỹ đầu tư và phát triển tài năng bóng đá việt nam pvf",
+  "name": "Quỹ Đầu tư và Phát triển Tài năng Bóng đá Việt Nam PVF",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đầu tư và thương mại pfv",
+  "name": "Công ty CP Đầu tư và Thương mại PFV",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mtv vinpearl",
+  "name": "Công ty TNHH MTV Vinpearl",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giải bóng chuyền nữ vtv cup",
+  "name": "Giải bóng chuyền nữ VTV Cup",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương minh tuấn",
+  "name": "Trương Minh Tuấn",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "những căn biệt thư triệu đô của vingroup",
+  "name": "những căn biệt thư triệu đô của Vingroup",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trần bình minh",
+  "name": "Trần Bình Minh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thông tin và truyền thông",
+  "name": "Thông tin và truyền thông",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đài truyền hình quốc gia",
+  "name": "Đài truyền hình quốc gia",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "toà cao ốc ở giảng võ",
+  "name": "toà cao ốc ở Giảng Võ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giảng võ",
+  "name": "Giảng Võ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cục chống phản động và khủng bố",
+  "name": "Cục Chống Phản động và Khủng bố",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "khu đô thị skylake",
+  "name": "Khu đô thị Skylake",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "woochan kim",
+  "name": "Woochan Kim",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học korea",
+  "name": "Đại học Korea",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "john reed",
+  "name": "John Reed",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "financial times",
+  "name": "Financial Times",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "buổi ra mắt điện thoại vsmart",
+  "name": "buổi ra mắt điện thoại VSmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bmw",
+  "name": "BMW",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn minh việt",
+  "name": "Nguyễn Minh Việt",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "viện nghiên cứu thiết bị di động",
+  "name": "Viện Nghiên cứu Thiết bị di động",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vsmart live",
+  "name": "VSmart Live",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đặng hoàng giang",
+  "name": "Đặng Hoàng Giang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cecodes",
+  "name": "CECODES",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hiệp hội các phát triển toàn cầu",
+  "name": "Hiệp hội các Công ty Phát triển toàn cầu (GGC)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "paris mondial show 2018",
+  "name": "Paris Mondial Show 2018",
+  "aliases": [],
+  "attrs": {}
+ }
+]

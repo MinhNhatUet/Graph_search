@@ -1,0 +1,304 @@
+[
+ {
+  "id": "vingroup",
+  "name": "Vingroup",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm nhật vượng",
+  "name": "Phạm Nhật Vượng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl land",
+  "name": "Vinpearl Land",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nha trang",
+  "name": "Nha Trang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mivina",
+  "name": "Mivina",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nestlé",
+  "name": "Nestlé",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "oceanmart",
+  "name": "OceanMart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "maximark",
+  "name": "Maximark",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmec",
+  "name": "Vinmec",
+  "aliases": [
+   "VinMec"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "vinschool",
+  "name": "Vinschool",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinfast",
+  "name": "VinFast",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "landmark 81",
+  "name": "Landmark 81",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "ho chi minh city",
+  "name": "Ho Chi Minh City",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hanoi",
+  "name": "Hanoi",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "formula 1 grand prix",
+  "name": "Formula 1 Grand Prix",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinsmart",
+  "name": "VinSmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinsmart phones",
+  "name": "VinSmart phones",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "monpay",
+  "name": "MonPay",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "sk group",
+  "name": "SK Group",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom",
+  "name": "Vincom",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl",
+  "name": "VinPearl",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom center",
+  "name": "Vincom Center",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom center đồng khởi",
+  "name": "Vincom Center Đồng Khởi",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "saigon",
+  "name": "Saigon",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom center metropolis",
+  "name": "Vincom Center Metropolis",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "ngọc hà",
+  "name": "Ngọc Hà",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom mega mall grand park",
+  "name": "Vincom Mega Mall Grand Park",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinhomes grand park",
+  "name": "Vinhomes Grand Park",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl safari",
+  "name": "Vinpearl Safari",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl aquarium",
+  "name": "Vinpearl Aquarium",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phú quốc",
+  "name": "Phú Quốc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinwonders nha trang",
+  "name": "VinWonders Nha Trang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinwonders phú quốc",
+  "name": "VinWonders Phú Quốc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinwonders nam hội an",
+  "name": "VinWonders Nam Hội An",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nam hội an",
+  "name": "Nam Hội An",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "times city",
+  "name": "Times City",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmec international general hospital",
+  "name": "VinMec International General Hospital",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "united states",
+  "name": "United States",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "canada",
+  "name": "Canada",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "france",
+  "name": "France",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "germany",
+  "name": "Germany",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "netherlands",
+  "name": "Netherlands",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinuniversity",
+  "name": "VinUniversity",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmec university of health sciences",
+  "name": "VinMec University of Health Sciences",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cornell university",
+  "name": "Cornell University",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "university of pennsylvania",
+  "name": "University of Pennsylvania",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vf6",
+  "name": "VF6",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "8wonder",
+  "name": "8Wonder",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "masan group",
+  "name": "Masan Group",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincommerce",
+  "name": "VinCommerce",
+  "aliases": [],
+  "attrs": {}
+ }
+]

@@ -1,0 +1,48 @@
+{
+ "base": [
+  7348,
+  14637
+ ],
+ "added_nodes": 81,
+ "added_edges": 140,
+ "kg_nodes": {
+  "matched_base": 31,
+  "new_node": 110,
+  "direction_fixed_with_base_types": 5
+ },
+ "dropped": {
+  "type_signature_violation:Organization-acquired-Person": 3,
+  "type_signature_violation:Person-subsidiary_of-Organization": 1,
+  "type_signature_violation:Person-located_in-Organization": 2,
+  "type_signature_violation:Organization-develops-Organization": 1,
+  "type_signature_violation:Organization-located_in-Person": 5,
+  "type_signature_violation:Organization-located_in-Organization": 10,
+  "type_signature_violation:Organization-brand_of-Organization": 1,
+  "type_signature_violation:Organization-produces-Person": 1,
+  "type_signature_violation:Person-partner_of-Organization": 1,
+  "type_signature_violation:Organization-produces-Organization": 2,
+  "type_signature_violation:Organization-owns-Brand": 1,
+  "type_signature_violation:Organization-organizes-Organization": 1,
+  "type_signature_violation:Person-brand_of-Organization": 1,
+  "type_signature_violation:Person-located_in-Location": 1,
+  "type_signature_violation:Organization-participates_in-Organization": 1,
+  "type_signature_violation:Organization-partner_of-Person": 1
+ },
+ "added_by_type": {
+  "subsidiary_of": 23,
+  "holds_position": 33,
+  "invests_in": 10,
+  "partner_of": 11,
+  "founded_by": 9,
+  "owns": 9,
+  "located_in": 19,
+  "brand_of": 2,
+  "member_of": 8,
+  "acquired": 1,
+  "branch_of": 15
+ },
+ "added_by_status": {
+  "candidate": 58,
+  "accepted": 82
+ }
+}

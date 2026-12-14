@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-6-luna",
+  "temperature": 1.0,
+  "no_dspy": true,
+  "chunk_size": 2000,
+  "articles_processed": 1,
+  "combined_stats": {
+    "entities": 105,
+    "edges": 13,
+    "relations": 78
+  },
+  "total_tokens": 0,
+  "per_article": [
+    {
+      "profile_key": "fpt_corp",
+      "title": "Tập đoàn FPT",
+      "char_len": 11762,
+      "seconds": 132.02,
+      "entities": 105,
+      "edges": 13,
+      "relations": 78,
+      "token_usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      },
+      "cached": false
+    }
+  ]
+}

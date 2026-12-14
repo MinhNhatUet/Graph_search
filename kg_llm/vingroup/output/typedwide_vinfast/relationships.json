@@ -1,0 +1,536 @@
+[
+ {
+  "start": "vinfast",
+  "type": "located_in",
+  "end": "hải phòng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trụ sở chính đặt tại thành phố Hải Phòng."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "member_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinFast là một thành viên của tập đoàn Vingroup do ông Phạm Nhật Vượng sáng lập."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "founded_by",
+  "end": "phạm nhật vượng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "VinFast là một thành viên của tập đoàn Vingroup do ông Phạm Nhật Vượng sáng lập."
+  }
+ },
+ {
+  "start": "nhà máy sản xuất chính của vinfast",
+  "type": "located_in",
+  "end": "hải phòng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "owns",
+  "end": "nhà máy sản xuất chính của vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "3 nhà máy khác",
+  "type": "located_in",
+  "end": "khu kinh tế vũng áng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "3 nhà máy khác",
+  "type": "located_in",
+  "end": "hà tĩnh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "3 nhà máy khác",
+  "type": "located_in",
+  "end": "khu công nghiệp sipcot",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "3 nhà máy khác",
+  "type": "located_in",
+  "end": "thoothukudi",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "3 nhà máy khác",
+  "type": "located_in",
+  "end": "tamil nadu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "3 nhà máy khác",
+  "type": "located_in",
+  "end": "ấn độ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "3 nhà máy khác",
+  "type": "located_in",
+  "end": "indonesia",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà máy sản xuất chính của VinFast được đặt tại thành phố Hải Phòng, có diện tích 335 hecta với tổng số vốn đầu tư 3,5 tỷ USD cùng 3 nhà máy khác tại tại Khu kinh tế Vũng Áng, Hà Tĩnh và tại Khu công nghiệp SIPCOT ở thành phố Thoothukudi, bang Tamil Nadu, Ấn Độ và Indonesia."
+  }
+ },
+ {
+  "start": "citroën",
+  "type": "produces",
+  "end": "la dalat",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 1970, hãng xe Citroën (Pháp) cho xuất xưởng chiếc xe hiệu La Dalat được lắp ráp tại nhà máy của hãng này tại Sài Gòn."
+  }
+ },
+ {
+  "start": "nguyễn việt quang",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Nguyễn Việt Quang, phó chủ tịch VinGroup chia sẻ:",
+   "title": "phó chủ tịch"
+  }
+ },
+ {
+  "start": "lê thị thu thủy",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phó Chủ tịch Vingroup, bà Lê Thị Thu Thủy cũng cho rằng đây là dự án phức tạp, không dễ dàng.",
+   "title": "Phó Chủ tịch Vingroup"
+  }
+ },
+ {
+  "start": "bùi ngọc huyên",
+  "type": "holds_position",
+  "end": "vinaxuki",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trong khi đó ông Bùi Ngọc Huyên, chủ tịch công ty sản xuất ô tô Vinaxuki, tin dự án ô tô này sẽ thành công.",
+   "title": "chủ tịch"
+  }
+ },
+ {
+  "start": "michel tosto",
+  "type": "works_for",
+  "end": "viet capital",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đánh giá về sự kiện này, ông Michel Tosto ở công ty chứng khoán Viet Capital cho rằng, đây là dự án rất khó khăn và công ty nên tìm kiếm hợp tác với các nhà sản xuất ô tô quốc tế."
+  }
+ },
+ {
+  "start": "steve man",
+  "type": "works_for",
+  "end": "bloomberg intelligence",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Steve Man, chuyên gia phân tích ngành ô tô của Bloomberg Intelligence, nhận định họ sẽ phải đối mặt với những thách thức trong việc thu hút người mua tương tự như với các công ty sản xuất ô tô nội địa của Trung Quốc.",
+   "role": "chuyên gia phân tích ngành ô tô"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "develops",
+  "end": "tổ hợp sản xuất ô tô vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 2 tháng 9 năm 2017, dự án Tổ hợp sản xuất ô tô VinFast tại khu kinh tế Đình Vũ – Cát Hải đã được Vingroup khởi công, với sự tham dự của Thủ tướng Nguyễn Xuân Phúc."
+  }
+ },
+ {
+  "start": "tổ hợp sản xuất ô tô vinfast",
+  "type": "located_in",
+  "end": "khu kinh tế đình vũ cát hải",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 2 tháng 9 năm 2017, dự án Tổ hợp sản xuất ô tô VinFast tại khu kinh tế Đình Vũ – Cát Hải đã được Vingroup khởi công, với sự tham dự của Thủ tướng Nguyễn Xuân Phúc."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "magna steyr",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Một số đối tác của họ cho đến thời điểm này là Magna Steyr, một nhà cung cấp phụ tùng của Áo, Siemens, hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển, các hãng thiết kế Pininfarina, Zagato, Torino và ItalDesign, Phòng Thương mại và Công nghiệp Đức tại Việt Nam."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "siemens",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Một số đối tác của họ cho đến thời điểm này là Magna Steyr, một nhà cung cấp phụ tùng của Áo, Siemens, hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển, các hãng thiết kế Pininfarina, Zagato, Torino và ItalDesign, Phòng Thương mại và Công nghiệp Đức tại Việt Nam.",
+   "scope": "hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "pininfarina",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Một số đối tác của họ cho đến thời điểm này là Magna Steyr, một nhà cung cấp phụ tùng của Áo, Siemens, hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển, các hãng thiết kế Pininfarina, Zagato, Torino và ItalDesign, Phòng Thương mại và Công nghiệp Đức tại Việt Nam."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "zagato",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Một số đối tác của họ cho đến thời điểm này là Magna Steyr, một nhà cung cấp phụ tùng của Áo, Siemens, hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển, các hãng thiết kế Pininfarina, Zagato, Torino và ItalDesign, Phòng Thương mại và Công nghiệp Đức tại Việt Nam."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "torino",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Một số đối tác của họ cho đến thời điểm này là Magna Steyr, một nhà cung cấp phụ tùng của Áo, Siemens, hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển, các hãng thiết kế Pininfarina, Zagato, Torino và ItalDesign, Phòng Thương mại và Công nghiệp Đức tại Việt Nam."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "italdesign",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Một số đối tác của họ cho đến thời điểm này là Magna Steyr, một nhà cung cấp phụ tùng của Áo, Siemens, hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển, các hãng thiết kế Pininfarina, Zagato, Torino và ItalDesign, Phòng Thương mại và Công nghiệp Đức tại Việt Nam."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "phòng thương mại và công nghiệp đức tại việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Một số đối tác của họ cho đến thời điểm này là Magna Steyr, một nhà cung cấp phụ tùng của Áo, Siemens, hợp tác xây dựng nhà máy và trung tâm nghiên cứu và phát triển, các hãng thiết kế Pininfarina, Zagato, Torino và ItalDesign, Phòng Thương mại và Công nghiệp Đức tại Việt Nam."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "bosch",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vingroup còn ký kết hợp tác với Bosch về việc cung cấp phụ tùng, linh kiện, hệ thống phần mềm cho ô tô xe máy và phần mềm quản lý doanh nghiệp.",
+   "scope": "cung cấp phụ tùng, linh kiện, hệ thống phần mềm cho ô tô xe máy và phần mềm quản lý doanh nghiệp"
+  }
+ },
+ {
+  "start": "trung tâm đào tạo kỹ thuật viên cơ khí cơ điện tử",
+  "type": "founded_by",
+  "end": "vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 7 tháng 2, họ thành lập Trung tâm Đào tạo Kỹ thuật viên Cơ khí, Cơ điện tử"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "organizes",
+  "end": "chọn xế yêu cùng vinfast 2",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 8 tháng 3, doanh nghiệp phát động cuộc thi bình chọn mẫu xe ô tô điện và xe cỡ nhỏ \"Chọn xế yêu cùng VinFast - 2\" với 36 mẫu xe gồm 17 mẫu xe điện và 19 mẫu xe cỡ nhỏ thiết kế bởi Ital Design, One One Lab, Pininfarina, Torino Design, với 2 mẫu xe ô tô điện IDG EV A và xe ô tô cỡ nhỏ IDG ICE A của ItalDesign đã chiến thắng.",
+   "date": "Ngày 8 tháng 3"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "participates_in",
+  "end": "triển lãm xe hơi paris 2018",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 10 năm 2018, doanh nghiệp giới thiệu hai mẫu xe LUX A2.0 thuộc dòng Sedan và LUX SA2.0 thuộc dòng SUV tại Triển lãm xe hơi Paris 2018.",
+   "date": "Tháng 10 năm 2018",
+   "role": "giới thiệu hai mẫu xe LUX A2.0 và LUX SA2.0"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "dầu việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Cuối tháng, VinFast ký thỏa thuận với Tổng Công ty Dầu Việt Nam triển khai hệ thống trạm sạc và thuê pin tại các điểm kinh doanh xăng dầu trên toàn quốc.",
+   "scope": "triển khai hệ thống trạm sạc và thuê pin tại các điểm kinh doanh xăng dầu trên toàn quốc",
+   "since": "Cuối tháng"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "produces",
+  "end": "vinfast klara",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 11 năm 2018, VinFast khánh thành nhà máy sản xuất xe máy điện thông minh eScooter và cho ra mắt dòng sản phẩm xe máy điện đầu tiên VinFast Klara với 2 phiên bản sử dụng pin Lithium-ion và sử dụng ắc quy Acid-chì."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "partner_of",
+  "end": "petrolimex",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Công ty tiếp tục ký thỏa thuận Petrolimex xây dựng các điểm dịch vụ xe chạy điện (sạc, cho thuê pin, kiểm tra, bảo dưỡng và sửa chữa ô tô, xe máy điện).",
+   "scope": "xây dựng các điểm dịch vụ xe chạy điện (sạc, cho thuê pin, kiểm tra, bảo dưỡng và sửa chữa ô tô, xe máy điện)"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "organizes",
+  "end": "cuộc thi chọn xế yêu cùng vinfast 3",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 15 tháng 1 năm 2019, doanh nghiệp tiếp tục tổ chức cuộc thi \"Chọn xế yêu cùng VinFast – 3\" bình chọn 7 mẫu xe ô tô nhãn hiệu Pre (viết tắt của Premium) trải dài trên 4 phân khúc hạng A, hạng B (xe ô tô đuôi cong và CUV), hạng C (Sedan, CUV) và hạng D (Sedan, SUV và xe gia đình).",
+   "date": "Ngày 15 tháng 1 năm 2019"
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trước hè, Vingroup quyết định thành lập VinBus kinh doanh vận tải hành khách công cộng sử dụng xe buýt điện do công ty sản xuất trong mối quan hệ công nghệ và linh kiện với Siemens, vốn điều lệ 1.000 tỉ đồng, dự kiến bắt đầu hoạt động tháng 3 năm 2020 với 3.000 đầu xe, triển khai tại 5 thành phố lớn Hà Nội, Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ."
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "partner_of",
+  "end": "siemens",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trước hè, Vingroup quyết định thành lập VinBus kinh doanh vận tải hành khách công cộng sử dụng xe buýt điện do công ty sản xuất trong mối quan hệ công nghệ và linh kiện với Siemens, vốn điều lệ 1.000 tỉ đồng, dự kiến bắt đầu hoạt động tháng 3 năm 2020 với 3.000 đầu xe, triển khai tại 5 thành phố lớn Hà Nội, Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ.",
+   "scope": "công nghệ và linh kiện"
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trước hè, Vingroup quyết định thành lập VinBus kinh doanh vận tải hành khách công cộng sử dụng xe buýt điện do công ty sản xuất trong mối quan hệ công nghệ và linh kiện với Siemens, vốn điều lệ 1.000 tỉ đồng, dự kiến bắt đầu hoạt động tháng 3 năm 2020 với 3.000 đầu xe, triển khai tại 5 thành phố lớn Hà Nội, Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ."
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "located_in",
+  "end": "hải phòng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trước hè, Vingroup quyết định thành lập VinBus kinh doanh vận tải hành khách công cộng sử dụng xe buýt điện do công ty sản xuất trong mối quan hệ công nghệ và linh kiện với Siemens, vốn điều lệ 1.000 tỉ đồng, dự kiến bắt đầu hoạt động tháng 3 năm 2020 với 3.000 đầu xe, triển khai tại 5 thành phố lớn Hà Nội, Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ."
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "located_in",
+  "end": "đà nẵng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trước hè, Vingroup quyết định thành lập VinBus kinh doanh vận tải hành khách công cộng sử dụng xe buýt điện do công ty sản xuất trong mối quan hệ công nghệ và linh kiện với Siemens, vốn điều lệ 1.000 tỉ đồng, dự kiến bắt đầu hoạt động tháng 3 năm 2020 với 3.000 đầu xe, triển khai tại 5 thành phố lớn Hà Nội, Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ."
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "located_in",
+  "end": "thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trước hè, Vingroup quyết định thành lập VinBus kinh doanh vận tải hành khách công cộng sử dụng xe buýt điện do công ty sản xuất trong mối quan hệ công nghệ và linh kiện với Siemens, vốn điều lệ 1.000 tỉ đồng, dự kiến bắt đầu hoạt động tháng 3 năm 2020 với 3.000 đầu xe, triển khai tại 5 thành phố lớn Hà Nội, Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ."
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "located_in",
+  "end": "cần thơ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trước hè, Vingroup quyết định thành lập VinBus kinh doanh vận tải hành khách công cộng sử dụng xe buýt điện do công ty sản xuất trong mối quan hệ công nghệ và linh kiện với Siemens, vốn điều lệ 1.000 tỉ đồng, dự kiến bắt đầu hoạt động tháng 3 năm 2020 với 3.000 đầu xe, triển khai tại 5 thành phố lớn Hà Nội, Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ."
+  }
+ },
+ {
+  "start": "kreisel electric",
+  "type": "partner_of",
+  "end": "vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng sau, Kreisel Electric có trụ sở tại Rainbach im Mühlkreis, Freistadt, Oberösterreich, Áo ký thỏa thuận hợp tác đóng gói pin cho xe ô tô điện VinFast.",
+   "scope": "hợp tác đóng gói pin cho xe ô tô điện VinFast"
+  }
+ },
+ {
+  "start": "kreisel electric",
+  "type": "located_in",
+  "end": "rainbach im mühlkreis",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng sau, Kreisel Electric có trụ sở tại Rainbach im Mühlkreis, Freistadt, Oberösterreich, Áo ký thỏa thuận hợp tác đóng gói pin cho xe ô tô điện VinFast."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "owns",
+  "end": "aapico vinfast auto parts co",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 cùng năm, VinFast đã mua lại 51% cổ phần của AAPICO Hitech trong AAPICO VinFast Auto Parts Co.",
+   "share_pct": "51%"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "supplies",
+  "end": "tiểu ban vật chất hậu cần",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Cuối năm, doanh nghiệp tài trợ và bàn giao 393 xe Lux gồm Sedan A2.0 và Suv SA2.0 cho Tiểu ban Vật chất - Hậu cần, Ủy ban Quốc gia ASEAN 2020 để đưa đón đại biểu trong thời gian đến Việt Nam tham dự Hội nghị.",
+   "product": "393 xe Lux gồm Sedan A2.0 và Suv SA2.0"
+  }
+ },
+ {
+  "start": "khu công nghiệp đình vũ",
+  "type": "located_in",
+  "end": "hải phòng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "ZF khánh thành nhà máy sản xuất trục cho hai mẫu VinFast Lux A2.0 và Lux SA2.0 tại khu công nghiệp Đình Vũ, Hải Phòng."
+  }
+ }
+]

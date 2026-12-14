@@ -1,0 +1,318 @@
+﻿Xây dựng hệ thống Text2Cypher tiếng Việt không dùng LLM: Kiến trúc, ngăn xếp NLP và lộ trình triển khai
+Hoàn toàn có thể xây dựng hệ thống chuyển đổi câu hỏi tiếng Việt tự nhiên sang truy vấn Cypher (Text2Cypher) trên Neo4j hoặc các cơ sở dữ liệu đồ thị thuộc tính (Property Graph) mà không sử dụng Mô hình Ngôn ngữ Lớn (LLM), với điều kiện phạm vi lược đồ (schema) và miền nghiệp vụ được giới hạn rõ ràng. Trên các đồ thị tri thức chuyên ngành như giáo dục, y tế, pháp lý hoặc dữ liệu doanh nghiệp, các kiến trúc phi-LLM kết hợp trích xuất thực thể dựa trên từ điển, phân loại ý định/điền khe (Intent/Slot NLU), phân tích cú pháp phụ thuộc và thuật toán cây Steiner trên đồ thị lược đồ đạt hiệu năng 82%–97% (theo độ chính xác hoặc chỉ số F1 tùy hệ thống) trong miền khép kín, với thời gian phản hồi thực nghiệm trung bình cỡ 150 ms, vận hành hoàn toàn nội bộ (on-premise) và loại bỏ rủi ro ảo giác cấu trúc từ mô hình sinh1.
+Thách thức cốt lõi không nằm ở việc sinh chuỗi cú pháp Cypher, mà ở sự đánh đổi có tính toán giữa tính tất định (determinism) và độ phủ ngôn ngữ tự do (paraphrasing coverage). Trong thực tế kỹ thuật, khái niệm "không dùng LLM" phân thành ba tầng triển khai rõ rệt: Tầng 0 thuần luật, từ điển và mẫu tham số hóa (0 tham số mạng nơ-ron); Tầng 1 dùng học máy cổ điển (TF-IDF + SVM, CRF, phân tích phụ thuộc dựa trên luật/chuyển trạng thái) kết hợp thuật toán đồ thị trên lược đồ; và Tầng 2 dùng mô hình bộ mã hóa (encoder-only) hoặc chuỗi-sang-chuỗi (seq2seq) gọn nhẹ như PhoBERT-base (135M tham số), PhoNLP (xây trên nền PhoBERT-base), các mô hình khôi phục dấu 115M–220M tham số hoặc bộ phân tích biểu diễn trung gian GraphQ IR — hoàn toàn khác với LLM sinh tự hồi quy cỡ hàng tỷ đến trăm tỷ tham số4.
+Một khoảng trống bằng chứng cần nhìn nhận thẳng thắn là cộng đồng NLP hiện chưa có bộ chuẩn đánh giá (benchmark) Text2Cypher tiếng Việt quy mô lớn, công khai và có đối chứng trực tiếp giữa mô hình phi-LLM với LLM. Bộ dữ liệu Neo4j Text2Cypher (2024) (44.387 mẫu) cùng phần mở rộng đa ngôn ngữ mới chỉ hỗ trợ tiếng Anh, Tây Ban Nha và Thổ Nhĩ Kỳ10, còn nghiên cứu về đường ống dịch và kiểm định dữ liệu Text2Cypher tiếng Việt bán tự động được chấp nhận tại hội nghị EAI GOODTECHS 2025 hiện chưa có bộ điểm chuẩn chi tiết công khai trong các tài liệu hiện có12. Do đó, các số liệu định lượng và lựa chọn kỹ thuật dưới đây được tổng hợp và hiệu chỉnh từ các hệ thống KGQA tiếng Việt trên Neo4j đã công bố, bộ chuẩn Text-to-SQL tiếng Việt (ViText2SQL), tác vụ phân tích ngữ nghĩa và NLU tiếng Việt (VLSP 2025 viSemParse, PhoATIS, VnDT) cùng các hệ thống Text2Cypher/KGQA quốc tế không dùng LLM1.
+Vì sao loại bỏ LLM khỏi Text2Cypher tiếng Việt là quyết định kỹ thuật có cơ sở
+Xu hướng mặc định gọi API LLM cho mọi câu hỏi trên đồ thị đang bộc lộ ba điểm gãy nghiêm trọng trong môi trường sản xuất: lỗi thực thi âm thầm (silent wrong answers), suy sụp khi hội thoại nhiều lượt và nghĩa vụ tuân thủ pháp lý dữ liệu tại Việt Nam. Ngay cả với tiếng Anh — ngôn ngữ giàu tài nguyên nhất — các mô hình nền tảng vẫn thiếu ổn định trên bộ chuẩn CypherBench (2.348 câu hỏi kiểm thử trên 7 đồ thị thuộc tính thực tế): ở chế độ zero-shot, GPT-4o chỉ đạt 60,2% và Claude-3.5-Sonnet đạt 61,6% độ chính xác thực thi (Execution Accuracy — EA), còn các mô hình tinh chỉnh chuyên biệt như Cypher-RI (7B, RL) mới đạt 69,6% và CypherSmith (SFT) đạt 74,8%15. Ở thế hệ mô hình biên giới theo tiền ấn phẩm CYQUARK (2026), dù Claude Opus 4.7 và GPT-5.5 nâng mức trên CypherBench lên 88,58% và 88,79%, độ chính xác thực thi trung bình trên cả 4 bộ chuẩn vẫn dừng ở 78,58% và 78,52%, và tụt xuống 63,75% cùng 57,76% ở bài kiểm tra tổng quát hóa độ dài trên Zograscope17.
+  
+
+Nguy hiểm hơn mức độ chính xác trung bình là bản chất các lỗi của LLM khi sinh Cypher. Tiền ấn phẩm CypherGuard phân loại các lỗi Text2Cypher lặp lại thành 8 họ lỗi gồm 32 mã lỗi chi tiết, trong đó có tới 7 họ lỗi (28/32 mã) vẫn tạo ra truy vấn hợp lệ về cú pháp và chạy trơn tru trên Neo4j mà không phát sinh ngoại lệ15. Các lỗi âm thầm này bao gồm duyệt ngược chiều quan hệ (trả về 0 dòng thay vì báo lỗi), khớp quan hệ đối xứng không có hướng trên cạnh lưu hai chiều gây đếm gấp đôi, phình dòng do quạt đường đi (path fan-out) khi viết count(p) thay vì count(DISTINCT p), nối sai cặp nhãn không có trong lược đồ, hoặc tự ý chèn ORDER BY/LIMIT15. Tương tự, nghiên cứu Mind the Query (EMNLP 2025) ghi nhận hai dạng ảo giác dai dẳng của LLM là ảo giác cấu trúc (nhầm PLAYED_IN thành PLAYED_FOR), ảo giác toán tử kiểu SQL (chèn INTERSECTION hoặc SUM ở ngữ cảnh không hợp lệ trong Cypher) và lỗi sai logic gom nhóm khiến truy vấn vẫn chạy thành công nhưng trả kết quả sai ý định18. Khi mở rộng sang hội thoại đa lượt trên bộ chuẩn CYPHERTURN (EMNLP 2026; 721 phiên, 5.927 lượt hỏi), ngay cả khi được cấp lịch sử chuẩn (oracle context), LLM tốt nhất chỉ đạt 64,7% độ chính xác từng lượt; khi tự vận hành, lỗi ngữ cảnh lan truyền giữa các lượt kéo độ chính xác toàn phiên xuống dưới 5%19.
+Chính hướng dẫn kỹ thuật của nhà cung cấp Neo4j cũng xác nhận rằng trong ma trận 4 góc phần tư giữa Độ phức tạp và Tần suất truy vấn, các công cụ truy vấn tham số hóa viết sẵn mang tính tất định (prewritten parameterized query tools) — chứ không phải LLM sinh tự do — mới là lựa chọn khuyến nghị cho 3 trên 4 góc phần tư: truy vấn đơn giản tần suất cao, truy vấn phức tạp tần suất cao và truy vấn phức tạp tần suất thấp20.
+Tại Việt Nam, động lực loại bỏ LLM đám mây còn gắn chặt với tuân thủ pháp lý kể từ ngày 01/01/2026, khi Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định số 356/2025/NĐ-CP chính thức có hiệu lực thay thế Nghị định 13/2023/NĐ-CP, đi kèm nghị định xử phạt (Nghị định 330/2026/NĐ-CP) có hiệu lực từ ngày 19/08/202621. Theo các phân tích pháp lý và hướng dẫn tuân thủ doanh nghiệp, việc chuyển dữ liệu cá nhân của công dân hoặc người cư trú tại Việt Nam sang các điểm cuối mô hình AI đặt ở nước ngoài (trừ trường hợp dữ liệu đã được ẩn danh hóa theo định nghĩa luật, hoặc tổ chức thuộc diện miễn/lộ trình 5 năm cho doanh nghiệp nhỏ và khởi nghiệp đối với nghĩa vụ lập hồ sơ) thuộc phạm vi chuyển dữ liệu xuyên biên giới: doanh nghiệp phải thu thập sự đồng ý tách biệt, thiết lập thỏa thuận chia sẻ dữ liệu xuyên biên giới nội địa hóa (bản sao nguyên xi điều khoản chuẩn SCC của châu Âu không được chấp nhận) và nộp Hồ sơ đánh giá tác động chuyển dữ liệu cá nhân ra nước ngoài (Mẫu số 09) tới Cục A05 – Bộ Công an trong vòng 60 ngày21. Mức phạt hành chính tối đa đối với hành vi chuyển dữ liệu xuyên biên giới trái phép lên tới 5% doanh thu năm liền trước (hoặc 3 tỷ đồng nếu không có doanh thu hay 5% thấp hơn)21. Triển khai bộ máy Text2Cypher tiếng Việt không dùng LLM ngay trong hạ tầng nội địa giúp loại bỏ hoàn toàn nghĩa vụ chuyển dữ liệu xuyên biên giới cho luồng truy vấn AI, đồng thời cắt bỏ chi phí token biến động.
+Năm kiến trúc Text2Cypher tiếng Việt không dùng LLM
+Để thay thế LLM mà không sa lầy vào việc bảo trì hàng nghìn biểu thức chính quy rời rạc, đội ngũ kỹ sư cần chọn kiến trúc tương xứng với độ mở của lược đồ đồ thị và mức độ biến thiên của câu hỏi. Năm kiến trúc dưới đây bao phủ toàn bộ phổ từ 0 tham số mạng nơ-ron đến mô hình encoder/IR gọn nhẹ chạy cục bộ.
+
+
+Kiến trúc
+	Tầng mô hình
+	Cơ chế lõi sinh Cypher
+	Độ phức tạp truy vấn hỗ trợ
+	Bằng chứng thực nghiệm tiêu biểu
+	Giới hạn / Điểm gãy chính
+	1. Từ điển Bi-MM / SCRDR + Mẫu Cypher
+	Tầng 0 (Thuần tất định, 0 neural)
+	Tách thực thể bằng Bi-MM/Aho-Corasick; tập luật cây ngoại lệ SCRDR sinh bộ trung gian và điền mẫu tham số hóa
+	1–2 hop, lọc thuộc tính, so sánh, đếm cơ bản
+	TNU 2026 (VN Neo4j, 70 nút, 50 câu): 92% F1, 88% multi-hop, 150 ms1; KbQAS (VN SCRDR trên ontology): 84,1% phân tích, 82,4% trả lời2
+	Cứng nhắc với cấu trúc câu lạ (~25% lỗi trong TNU 2026 đến từ mẫu cố định1); quy mô thử nghiệm còn nhỏ
+	2. Rasa NLU (SVM / FastText / PhoBERT) + Hành động Cypher
+	Tầng 1 (Cổ điển) hoặc Tầng 2 (Encoder PhoBERT 135M)
+	Phân loại ý định (Intent) + trích xuất khe (Slot/NER) → gọi mẫu Cypher tham số hóa tương ứng từng ý định
+	Mọi độ phức tạp (nhưng phải định nghĩa trước theo danh mục ý định)
+	Y tế VN trên Neo4j (13.311 nút): PhoBERT NER 76,3% F1 + Rasa + Node Similarity13; Rasa VN Intent: SVM 75,92% F1, PhoBERT 90,19% F16; PhoATIS JointIDSF: 97,62% Intent, 94,98% Slot F127
+	Chỉ trả lời được các nhóm ý định đã thiết kế; chi phí gán nhãn tăng tuyến tính theo số ý định
+	3. Phân tích cú pháp phụ thuộc → Đồ thị truy vấn ngữ nghĩa (gAnswer / PhoNLP)
+	Tầng 1 (VnCoreNLP) hoặc Tầng 2 (PhoNLP, nền PhoBERT-base 135M)
+	Dựng cây phụ thuộc tiếng Việt → trích bộ ba ngữ nghĩa & nút đích nghi vấn → ánh xạ lược đồ bằng từ điển + NPMI → sinh Cypher
+	Đa mệnh đề, quan hệ lồng nhau, phủ định, diễn đạt tự do
+	VnCoreNLP (NAACL 2018): 70,23% LAS (8K từ/s CPU)28; PhoNLP: 79,11% LAS / 85,47% UAS (15 câu/s CPU lô 8, 129 câu/s GPU)7; NPMI giữ >6% độ chính xác trên ViText2SQL4
+	Lỗi tầng phân tích phụ thuộc lan truyền sang Cypher; phải viết luật chuyển đổi riêng cho nhãn UD tiếng Việt (clf, acl:tonp)29
+	4. Cây Steiner xấp xỉ trên Đồ thị lược đồ (Bio-SODA / SEMPRE Bridging)
+	Tầng 0–1 (Zero-training, hướng lược đồ)
+	Lấy meta-graph từ apoc.meta.graph(), định vị tập nhãn đích từ câu hỏi, giải cây Steiner xấp xỉ KMB và xếp hạng bằng PageRank
+	Đa hop tự động (2–5 hop) không cần khai báo trước đường nối
+	Bio-SODA (SPARQL, zero-training): 60% F1 (QALD-4), 66% F1 (CORDIS)30; WDAqua-core1 (miền doanh nghiệp): 90%–97% F13
+	Mơ hồ khi nhiều đường nối đồng chi phí trên lược đồ dày đặc; yếu với phủ định/so sánh phức tạp nếu không ghép phân tích cú pháp
+	5. Biểu diễn trung gian (GraphQ IR) + Bộ phân tích gọn nhẹ + ANTLR4
+	Tầng 2 (Compact Neural + Trình biên dịch tất định)
+	Mô hình seq2seq gọn nhẹ sinh văn phạm phi ngữ cảnh GraphQ IR → trình biên dịch ANTLR4 tạo Cypher chuẩn
+	Tổ hợp phức tạp: đa hop, tổng hợp, so sánh, logic AND/OR/NOT, thuộc tính cạnh
+	GraphQ IR: giảm 25,28% khoảng cách ngữ nghĩa vs SPARQL, tăng tới +11% độ chính xác tổ hợp8; CySpider (SQL2Cypher): 88,43% EA ánh xạ31
+	Cần dữ liệu huấn luyện song song tiếng Việt–IR (có thể khởi tạo từ 9.691 cặp ViText2SQL4)
+	Kiến trúc 1: Từ điển thực thể (Bi-MM) và Tập luật cây ngoại lệ (SCRDR)
+Đây là phương án nhanh nhất để đưa vào vận hành trên đồ thị chuyên ngành ổn định, không cần GPU hay tập huấn luyện lớn. Bằng chứng trực tiếp nhất cho tiếng Việt trên Neo4j là hệ thống tra cứu tri thức môn Cơ sở dữ liệu công bố trên Tạp chí Khoa học và Công nghệ Đại học Thái Nguyên (tháng 5/2026) trên đồ thị 70 nút khái niệm, 150 cạnh và 8 loại quan hệ1. Quy trình 4 giai đoạn thuần tất định của hệ thống gồm: (1) trích xuất danh sách khái niệm từ Neo4j để dựng conceptDictionary và conceptMap theo độ dài cụm từ giảm dần, mở rộng bằng từ đồng nghĩa song ngữ (bảng ↔ table) và viết tắt (CSDL, PK, FK); (2) chuẩn hóa văn bản và tách thực thể ghép bằng thuật toán so khớp tối đa hai chiều (Bidirectional Maximum Matching — Bi-MM); (3) ánh xạ cụm từ về tên chuẩn trong Neo4j và điền vào mẫu Cypher tham số hóa; (4) thực thi qua chỉ mục B-tree và định dạng kết quả1. Trên 50 câu hỏi chuẩn học thuật, hệ thống đạt 92% F1 (vượt +35 điểm phần trăm so với tìm kiếm từ khóa 57%), 88% độ chính xác suy luận đa bước và độ trễ trung bình 150 ms1. Dù vậy, cần lưu ý quy mô đồ thị thử nghiệm còn rất nhỏ (70 nút) và chính phân tích lỗi của bài báo ghi nhận sự cứng nhắc của mẫu cố định chiếm khoảng 25% tổng số lỗi khi câu hỏi có cấu trúc cú pháp khác thường1.
+Để khắc phục nhược điểm chồng chéo luật của hệ thống dựa trên mẫu, mô hình từ hệ thống hỏi đáp tiếng Việt KbQAS (Nguyễn Đạt Quốc và cộng sự, Semantic Web Journal 2017) mang lại giải pháp quản trị luật bền vững2. Thay vì viết các điều kiện rời rạc, KbQAS dùng Single Classification Ripple Down Rules (SCRDR) — cấu trúc cây ngoại lệ mà mỗi luật mới chỉ gắn vào nhánh ngoại lệ để sửa lỗi của luật cha mà không làm hỏng các ca đã đúng2. SCRDR phân tích câu hỏi tiếng Việt thành bộ biểu diễn trung gian (sub-structure, question-category, Term1, Relation, Term2, Term3) bao phủ 13 cấu trúc câu hỏi (như Normal, Compare, ThreeTerm, Clause, And, Or, Affirm) và 10 loại câu hỏi (Who, What, Where, When, Many, List, YesNo, Entity, ...)2. Trên tập câu hỏi tiếng Việt đa dạng (như "Phạm Đức Đăng học trường đại học nào và được hướng dẫn bởi ai?" hay "sinh viên nào có điểm trung bình cao nhất khoa công nghệ thông tin?"), KbQAS đạt 84,1% độ chính xác phân tích câu hỏi và 82,4% độ chính xác truy xuất câu trả lời, đồng thời chỉ mất 7 giờ xây dựng tập luật khi chuyển sang tiếng Anh2. Vì KbQAS gốc nhắm tới ontology (Semantic Web), việc áp dụng cho Text2Cypher đòi hỏi thay tầng Ontology Mapping bằng bộ biên dịch AST sang Cypher.
+Một biến thể đặc biệt hữu dụng ở Tầng 0 cho giao diện phân tích dữ liệu (BI/Graph Explorer) là Ngôn ngữ tự nhiên có kiểm soát (CNL) và gợi ý cụm tìm kiếm, tiêu biểu như Neo4j Bloom Search Phrases hoặc Sparklis34. Người dùng gõ cụm gần tự nhiên tiếng Việt (ví dụ "Khách hàng tại <tỉnh> mua sản phẩm thuộc <danh_mục>"), hệ thống tự động gợi ý danh sách giá trị hợp lệ theo chuỗi tham số (parameter chaining — tham số đầu lọc trực tiếp danh sách gợi ý cho tham số sau) và chạy truy vấn Cypher tham số hóa phía sau37. Khi triển khai Bloom Search Phrases cho người dùng doanh nghiệp, cần chú ý ba điểm thực tế từ tài liệu Neo4j: Bloom giới hạn mặc định 10.000 bản ghi trực quan hóa trừ khi đặt LIMIT nhỏ hơn, xử lý không phân biệt chữ hoa/thường phải được viết rõ trong câu Cypher, và cần tránh các mẹo ghép chuỗi kết hợp apoc.cypher.run() từng xuất hiện trên blog vì có thể mở lỗ hổng tiêm mã37.
+Kiến trúc 2: Phân loại ý định + Điền khe (Rasa NLU / JointIDSF) gắn mẫu Cypher tham số hóa
+Khi ứng dụng là chatbot nghiệp vụ hoặc cổng tra cứu doanh nghiệp có danh mục nhu cầu truy vấn tương đối ổn định (chăm sóc khách hàng, tra cứu pháp lý, hỏi đáp y tế, quản trị nhân sự/ERP), kiến trúc Intent + Slot Filling kết nối tới Custom Actions chứa mẫu Cypher tham số hóa mang lại độ tin cậy vận hành cao nhất.
+Một triển khai thực tế tại Việt Nam trên đồ thị tri thức y tế Neo4j quy mô 13.311 nút (symptom: 10.520, disease: 2.666, diagram: 63, typical_symptom: 62) và 16.638 cạnh quan hệ đã kết hợp Rasa Framework (6 nhóm ý định y tế, mỗi ý định chỉ cần 10–20 câu mẫu huấn luyện, dùng ConveRTTokenizer và ConveRTFeaturize) cùng mô hình PhoBERT tinh chỉnh cho NER đạt 76,3% F1 trên 2.104 câu y tế tiếng Việt (26.106 token có nhãn), vượt xa XLM-R-large (66,7%) và BERT (66,4%)13. Điểm kỹ thuật đáng học hỏi là khi triệu chứng người dùng rơi ra ngoài các phác đồ chẩn đoán có sẵn, hành động tùy biến không cố sinh truy vấn tự do mà gọi trực tiếp thuật toán Node Similarity nội sinh của Neo4j để tìm triệu chứng đồng xuất hiện và gợi ý hỏi tiếp13. Tuy nhiên, nghiên cứu này mới báo cáo định lượng ở mức NER (76,3% F1) và độ tin cậy liên kết đồ thị (LightGBM 98,26% AUC-ROC), chưa có chỉ số Execution Accuracy riêng cho tầng sinh Cypher13.
+Về lựa chọn mô hình phân loại ý định trong Rasa NLU tiếng Việt, kết quả đối chứng thực nghiệm trên dữ liệu tiếng Việt chỉ ra hai kết luận quan trọng6. Thứ nhất, nếu hệ thống yêu cầu tuyệt đối không dùng Transformer, mô hình cổ điển SVM kết hợp TF-IDF đạt 77,46% độ chính xác (75,92% F1) — vượt cả bộ phân loại mặc định DIET của Rasa (71,3% / 70,09% F1), FastText (70,70% / 70,64% F1) và Naive Bayes (65,92% / 64,54% F1) trong điều kiện ít dữ liệu6. Thứ hai, nếu cho phép dùng bộ mã hóa đơn ngữ gọn nhẹ 135M tham số, PhoBERT đạt ~90,5% độ chính xác (90,19% F1), bỏ xa mBERT đa ngôn ngữ (65,99% / 62,51% F1 — thấp nhất bảng)6. Ở các bài toán cần độ chính xác cấp câu cao khi ý định và khe ràng buộc chặt nhau, mô hình học đồng thời JointIDSF (có tầng chú ý ý định–khe mềm, đánh giá trên bộ chuẩn tiếng Việt PhoATIS gồm 5.871 câu, 28 ý định, 82 loại khe) đạt 97,62% độ chính xác ý định, 94,98% F1 điền khe và 86,25% độ chính xác toàn câu27.
+Kiến trúc 3: Phân tích cú pháp phụ thuộc sang Đồ thị truy vấn ngữ nghĩa (gAnswer / PhoNLP)
+Khi người dùng đặt các câu hỏi tổng hợp tự do vượt quá danh mục ý định định trước, cần đến bước trung gian là Đồ thị truy vấn ngữ nghĩa (Semantic Query Graph — SQG) khởi nguồn từ hệ thống gAnswer (SIGMOD 2014) và gần đây được áp dụng trực tiếp cho Neo4j Cypher trên các ngôn ngữ ngoài tiếng Anh như tiếng Hy Lạp (Tsampos & Marakakis, HeDAI 2023; lưu ý công trình 2023 này mới ở giai đoạn kiểm chứng kiến trúc và chưa công bố bảng điểm F1 định lượng)42.
+Quy trình chuyển đổi gồm 4 bước tất định trên nền cây phụ thuộc tiếng Việt:
+1. Phân tích câu hỏi bằng VnCoreNLP (bộ phân tích chuyển trạng thái cổ điển, chạy CPU thuần, đạt 70,23% LAS / 76,93% UAS với tốc độ 8.000 từ/giây trong công bố NAACL 2018, và đạt 71,38% LAS / 77,35% UAS trên bảng VnDT v1.1 dự đoán POS27) hoặc PhoNLP (mô hình đa tác vụ trên nền PhoBERT-base 135M tham số, đồng thời dự đoán POS 96,76%, NER 94,41% F1 và phân tích phụ thuộc 79,11% LAS / 85,47% UAS trên VnDT v1.1, đạt thông lượng 15 câu/giây trên CPU Intel Core i5-8265U ở lô 8 câu độ dài trung bình 23 từ và 129 câu/giây trên GPU RTX 2080Ti7).
+2. Duyệt đường đi đơn giản trên cây phụ thuộc giữa các cụm danh từ thực thể và động từ/giới từ lõi (nsubj, obj, obl, nmod), đồng thời xử lý gom gọn loại từ (clf, det:clf) và danh hóa động từ (acl:tonp) đặc thù tiếng Việt29 để trích các cạnh ngữ nghĩa ứng viên (Thực_thể_1, Cụm_vị_từ, Thực_thể_2) và đánh dấu biến đích trả về tại nút từ nghi vấn (ai, gì, nào, ở đâu, bao nhiêu).
+3. Ánh xạ cụm vị từ sang loại quan hệ (relationship type) hoặc thuộc tính trong Neo4j bằng từ điển đồng nghĩa kết hợp chỉ số đồng xuất hiện chuẩn hóa NPMI (Normalized Pointwise Mutual Information). Trên ViText2SQL, vì ConceptNet tiếng Việt thiếu các quan hệ phân loại như bản tiếng Anh, việc thay thế bằng chấm điểm NPMI giúp giữ lại hơn 6 điểm phần trăm tuyệt đối độ chính xác khớp lược đồ cho IRNet trên cả tập phát triển và kiểm thử4.
+4. Kiểm tra tính tương thích kiểu thực thể theo lược đồ đồ thị rồi biên dịch SQG sang Cypher, ánh xạ các nhánh phụ thuộc bổ nghĩa nmod thành mệnh đề WHERE EXISTS(...) khi cần biểu diễn ràng buộc lồng nhau45.
+Kiến trúc 4: Khám phá đường nối bằng Cây Steiner xấp xỉ trên Đồ thị lược đồ (Bio-SODA & SEMPRE Bridging)
+Một thách thức kinh điển của hệ thống dựa trên luật là quan hệ ngầm (implicit multi-hop relations): người dùng hỏi "Những thuốc nào chữa bệnh có triệu chứng đau đầu?" hoặc "Khách hàng nào từng mua hàng của nhà cung cấp tại Đà Nẵng?", khi câu hỏi bỏ qua hoàn toàn các nút trung gian (Đơn hàng, Sản phẩm). Giải pháp đã kiểm chứng trong cộng đồng KGQA không dùng LLM là giải bài toán cây Steiner xấp xỉ trên đồ thị lược đồ (Schema Graph) của Bio-SODA kết hợp phép bắc cầu (bridging)    của SEMPRE — cho phép sinh đường nối đa hop mà không cần bất kỳ dữ liệu huấn luyện nào30.
+Cơ chế triển khai trên Neo4j gồm 4 bước:
+1. Trích xuất đồ thị lược đồ chuẩn    bằng thủ tục CALL apoc.meta.graph() (hoặc apoc.meta.schema()), tuyệt đối không dùng CALL db.schema.visualization() làm nguồn chân lý vì db.schema.visualization() không lọc bỏ đường đi không tồn tại và có thể sinh cạnh đệ quy ảo (phantom connections) trên các nút đa nhãn48.
+2. Định vị tập đỉnh đích (Terminal Set   ) bằng cách khớp các cụm danh từ và giá trị thực thể tiếng Việt vào nhãn nút và thuộc tính của    thông qua Neo4j Full-Text Index và từ điển đồng nghĩa miền.
+3. Tìm cây khung tối thiểu phủ tập đỉnh đích    trên    bằng thuật toán xấp xỉ Kou–Markowsky–Berman (KMB, 1981) — đảm bảo tỷ số xấp xỉ ≤ 2 (cụ thể   ) với độ phức tạp    (hoặc biến thể tối ưu của Mehlhorn với cận thời gian   )52 — hay dùng thuật toán tìm đường ngắn nhất A* nối các nhãn đã định vị56. Vì phép tính chạy trên đồ thị lược đồ (thường chỉ có vài nhãn đến vài chục nhãn, như VieMedKG có 5 nhãn nút57 hay trung bình khoảng 4 nhãn mỗi cơ sở dữ liệu trong CySpider31) thay vì đồ thị dữ liệu hàng triệu nút, chi phí tính toán trên CPU là không đáng kể.
+4. Xếp hạng các cây ứng viên theo tổng điểm khớp từ vựng kết hợp độ trung tâm nút (PageRank) trong đồ thị dữ liệu — giúp ưu tiên ngữ nghĩa phổ biến (như cách Bio-SODA ưu tiên Disease thay vì SideEffect cho từ "hen suyễn") — và dùng số lượng cạnh tối thiểu làm tiêu chí phân thắng bại khi đồng điểm30. Khi hai đường nối dẫn đầu có điểm sát nhau, áp dụng mẫu Bio-SODA UX: hiển thị diễn giải ngắn gọn hai phương án bằng tiếng Việt để người dùng chọn một chạm thay vì đoán ngầm59. Trên bộ chuẩn SPARQL thực tế không cần tập huấn luyện, Bio-SODA đạt 60% F1 (QALD-4) và 66% F1 (CORDIS)30. Khi bổ sung từ điển quan hệ miền đóng theo hướng WDAqua-core1, các hệ thống phi-LLM dạng này đạt 90%–97% F1 trên các tập đánh giá doanh nghiệp chưa công bố (EU 90%, cocktail 92%, HR 97%)3, dù các nghiên cứu đối chứng lưu ý rằng việc bỏ qua cấu trúc cú pháp kiểu WDAqua có thể làm giảm độ chính xác (precision) trên câu hỏi mở phức tạp60.
+Kiến trúc 5: Biểu diễn trung gian (GraphQ IR) kết hợp Bộ phân tích nhỏ gọn và Trình biên dịch ANTLR4
+Nếu bài toán bắt buộc phải xử lý các câu hỏi tổ hợp tự do rất phức tạp (tổng hợp lồng nhau, so sánh nhiều vế, phủ định kết hợp AND/OR) mà vẫn không dùng LLM, sai lầm lớn nhất là huấn luyện một mô hình Seq2Seq cỡ nhỏ dịch thẳng từ tiếng Việt sang chuỗi Cypher thô. Thực nghiệm trên bộ chuẩn tiếng Trung SpCQL (10.000 cặp NL–Cypher) cho thấy khung Seq2Seq cơ bản chỉ đạt độ chính xác nhỉnh hơn 2%56 do khoảng cách cú pháp quá xa giữa ngôn ngữ tự nhiên và ký pháp đồ thị/biến ẩn của Cypher.
+Giải pháp khoa học đã được kiểm chứng là tách làm hai pha: một mô hình gọn nhẹ dự đoán Biểu diễn trung gian (Intermediate Representation — IR) có văn phạm phi ngữ cảnh gần với câu nghi vấn tự nhiên, sau đó một trình biên dịch tất định chuyển IR sang Cypher. Điển hình là GraphQ IR (EMNLP 2022) với các quy tắc sản xuất chuẩn hóa (EntityQuery, AttributeQuery, CountQuery, VerifyQuery, AttributeConstraint, RelationConstraint, toán tử LOP, VOP, COP) giúp giảm 25,28% khoảng cách ngữ nghĩa so với SPARQL (và 16,57% so với KoPL trên KQA PRO), tăng tới +11% độ chính xác trong kịch bản tổ hợp/ít dữ liệu, và dùng ANTLR 4.9.2 biên dịch không mất mát sang Neo4j Cypher8. Trong hướng tiếp cận học sâu gọn nhẹ không dùng LLM, có hai đòn bẩy đáng chú ý: thứ nhất là kiến trúc tích hợp bộ mã hóa đồ thị lược đồ như GCN-T5 hay CoBGT (kết hợp BERT, GraphSAGE và Transformer, đạt điểm EM và EX vượt mức 80 trên SpCQL31); thứ hai là tận dụng thuật toán chuyển đổi SQL2Cypher (đạt độ chính xác thực thi ánh xạ 88,43% trên 5.574 truy vấn của CySpider31) để chuyển hóa bộ chuẩn 9.691 cặp câu hỏi–SQL tiếng Việt của ViText2SQL4 thành tập huấn luyện khởi tạo cho bộ phân tích IR tiếng Việt.
+Cần phân định rạch ròi ranh giới kiến trúc: nếu tổ chức chấp nhận nới lỏng ràng buộc "không dùng LLM" sang mô hình ngôn ngữ cực nhỏ tự lưu trữ (SLM 0,8B–4B tham số), tiền ấn phẩm CYQUARK (2026) cho thấy một mô hình 0.8B tinh chỉnh trên dữ liệu tổng hợp hướng đồ thị có thể đạt 71,51% độ chính xác thực thi trung bình trên 4 bộ chuẩn (81,13% trên CypherBench)17. Tuy nhiên, SLM vẫn là mô hình sinh xác suất, không có bảo chứng tất định như các kiến trúc Tầng 0–1 và vẫn bắt buộc phải đứng sau tầng kiểm chứng luật nghiêm ngặt.
+Sáu đặc thù tiếng Việt quyết định sống còn khi thiết kế ngăn xếp NLP không LLM
+Khi không có LLM để tự bù đắp lỗi chính tả, thiếu dấu hay ranh giới từ, chất lượng của hệ thống Text2Cypher tiếng Việt phi-LLM được quyết định bởi 6 bài toán kỹ thuật ngôn ngữ đặc thù. Các phép đo thực nghiệm dưới đây cho thấy chọn sai công cụ tiền xử lý có thể đánh mất từ 5 đến hơn 30 điểm phần trăm độ chính xác trước khi câu hỏi kịp đi tới tầng biên dịch Cypher.
+  
+
+Chuẩn hóa Unicode NFC và thống nhất vị trí dấu thanh
+Một lỗi âm thầm rất phổ biến trên cơ sở dữ liệu đồ thị tiếng Việt là sự lệch mã hóa giữa Unicode tổ hợp (NFD) với Unicode dựng sẵn (NFC), và giữa quy tắc bỏ dấu kiểu cũ (hoà, thuý, uỷ) với kiểu mới (hòa, thúy, ủy)63. Trong phép so khớp chính xác của Cypher (WHERE n.name = $val), hai chuỗi "Hòa Bình" và "Hoà Bình" khác nhau hoàn toàn ở mức chuỗi byte và trả về tập rỗng. Do đó, cả đường ống nạp dữ liệu vào Neo4j lẫn bước tiền xử lý câu hỏi người dùng đều bắt buộc quy đổi về Unicode NFC, loại bỏ ký tự điều khiển ẩn và thống nhất một chuẩn vị trí dấu thanh duy nhất63.
+Chiến lược kép xử lý tiếng Việt không dấu
+Người dùng Việt Nam trên ô tìm kiếm và thiết bị di động thường xuyên gõ không dấu, làm sụt giảm nghiêm trọng chất lượng truy xuất nếu hệ thống chỉ khớp chuỗi có dấu65. Theo bộ đánh giá mở của dự án nom-vn, việc dùng bảng luật tĩnh để tự thêm dấu (nom.text.fix_diacritics) chỉ đạt 41,06% độ chính xác từ trên văn bản doanh nghiệp (40,59% tổng thể trên 4 văn phong)5 — quá thấp để đưa vào truy vấn cơ sở dữ liệu. Thay vì phó mặc cho luật thêm dấu, kiến trúc bền vững áp dụng cơ chế phòng thủ hai lớp.
+Ở Lớp 1 (khớp bỏ dấu ngay trong Neo4j, ưu tiên mặc định với 0 ms chi phí mô hình NLP ngoài), hệ thống cấu hình Full-Text Index dùng bộ phân tích standard-folding tích hợp sẵn của Neo4j, vốn áp dụng ASCIIFoldingFilter của Apache Lucene để loại bỏ dấu thanh và chuẩn hóa cả ký tự Đ/đ sang D/d (tránh bẫy phổ biến khi tách dấu bằng Unicode NFD làm sót ký tự đ67). Vì mỗi chỉ mục toàn văn trong Neo4j chỉ hỗ trợ một bộ phân tích duy nhất71, thực hành tối ưu là tạo cặp chỉ mục kép trên cùng thuộc tính tên thực thể: một chỉ mục giữ nguyên dấu (độ chính xác cao cho câu hỏi gõ chuẩn) và một chỉ mục dùng standard-folding — hoặc đăng ký một lớp Java AnalyzerProvider tùy biến qua Java SPI (META-INF/services/org.neo4j.graphdb.schema.AnalyzerProvider) bọc coccoc-tokenizer + LowerCaseFilterFactory + ASCIIFoldingFilter71. Khi tự đóng gói AnalyzerProvider, cần đặc biệt tránh hai bẫy kỹ thuật của Neo4j: lớp mở rộng bắt buộc có hàm tạo công khai không tham số (nếu thiếu, Neo4j bỏ qua hoàn toàn mà không ghi cảnh báo), nếu dùng maven-shade-plugin phải thêm ServicesResourceTransformer, và nếu createAnalyzer() trả về null hoặc ném ngoại lệ thì chỉ mục sẽ chuyển sang trạng thái FAILED74. Từ Neo4j 2026.09 / Cypher 25 trở đi, ưu tiên mệnh đề SEARCH node IN (FULLTEXT INDEX ...) thay cho thủ tục CALL db.index.fulltext.queryNodes(...) đã bị đánh dấu lỗi thời75.
+Ở Lớp 2 (khôi phục dấu bằng mô hình Seq2Seq gọn nhẹ, chỉ kích hoạt khi đầu vào không dấu gây mơ hồ cú pháp), nếu câu hỏi không dấu làm nhập nhằng thực thể hoặc động từ ("ban" có thể là bán, bàn, bạn, bản), hệ thống mới định tuyến qua một mô hình khôi phục dấu chuyên biệt cỡ nhỏ (Apache 2.0) theo kết quả đo của dự án nom-vn: nrl-ai/vn-diacritic-small (BARTpho-syllable, 115M tham số, 530 MB, 38–94 ms/câu trên RTX 3080, đạt 94,44% trên văn bản doanh nghiệp), Toshiiiii1/Vietnamese_diacritics_restoration_5th (T5 200M, ~1 GB, 97,81% doanh nghiệp / 98,14% hành chính, trung bình 152 ms trên RTX 3090 hoặc 377 ms trên CPU 8 nhân), hoặc nrl-ai/vn-diacritic-vit5-base (ViT5-base 220M, 900 MB, dẫn đầu văn bản hành chính/pháp lý ở mức 99,43% và tăng thông lượng 7,60× khi suy luận lô 16 trên GPU)5. Đáng lưu ý là cả ba mô hình đều sụt giảm mạnh trên văn bản diễn đàn nhiễu (43,54%–60,11%) và chuỗi gõ Telex thô chưa chuyển bộ gõ (9,33%–18,54%)5, nên phải đặt bộ giải mã Telex riêng trước khi khôi phục dấu.
+Tách từ ghép tiếng Việt: Tác động định lượng và bẫy giấy phép
+Khoảng 85% loại từ tiếng Việt gồm từ hai âm tiết trở lên nhưng lại được phân tách bằng khoảng trắng4. Trên bộ chuẩn ViText2SQL, chỉ riêng việc áp dụng tách từ tự động (RDRSegmenter) đã nâng độ chính xác khớp tuyệt đối của EditSQL từ 24,1% lên 30,2% (+6,1 điểm) và IRNet từ 38,2% lên 43,6% (+5,4 điểm); bổ sung đặc trưng cú pháp tiềm ẩn từ bộ phân tích phụ thuộc jPTDP đẩy EditSQL lên 42,2% và IRNet lên 47,1%4. Tương tự, tại tác vụ phân tích ngữ nghĩa tiếng Việt VLSP 2025 viSemParse (2.500 câu chuẩn AMR PENMAN), đội LangMind dùng mô hình BARTpho (phi-LLM) ghi nhận tách từ ghép cải thiện rõ rệt tính liên thông của đồ thị ngữ nghĩa so với cấp âm tiết (dù độ phủ hồi tưởng còn thấp nên tổng Smatch đạt 0,33 so với mức dẫn đầu 0,55 trên tập công khai)14. Tuy vậy, bằng chứng đối chứng từ PhoATIS cho thấy với tác vụ nhận diện ý định và điền khe hội thoại thuần túy, tác động của tách từ tự động yếu hơn đáng kể so với bài toán phân tích cấu trúc truy vấn41.
+Khi chọn thư viện tách từ không dùng LLM cho sản xuất, không nên chỉ nhìn vào một con số F1 công bố trên tập huấn luyện vì chênh lệch ngoài miền, tốc độ và giấy phép phần mềm là rất lớn:
+
+
+Công cụ tách từ
+	Thuật toán & Định dạng
+	F1 trên chuẩn công bố / UD-VTB (nom-vn)
+	Độ chính xác trên chuẩn cộng đồng huybik (800+ câu UD-VTB)
+	Tốc độ / Độ trễ
+	Giấy phép & Rủi ro triển khai
+	VnCoreNLP (RDRSegmenter)
+	Luật Ripple Down Rules (Java JAR)
+	97,90% F1 (bài báo NAACL 2018)28
+	78,37% (67,42 s cả tập; POS 63,29%)78
+	62K từ/s (Java thuần)28
+	GPL-3 — không tương thích đóng gói thương mại đóng hoặc bộ công cụ Apache 2.079; cần cầu nối JVM nếu backend là Python
+	Underthesea (v9.4.0)
+	Binary CRF (Python)
+	95,70% F1 trên UD-VTB (P 95,42%, R 95,98%)79
+	80,04% — dẫn đầu tách từ (38,30 s; POS 60,21%)78
+	38K tok/s (~1 ms/câu)79
+	Apache 2.0 — thân thiện doanh nghiệp và hệ sinh thái Python79
+	nom.text.word_tokenize
+	Thuần luật (Python, không trọng số)
+	76,46% F1 trên UD-VTB79
+	Chưa đo
+	747K tok/s (< 0,1 ms/câu)79
+	Apache 2.0 — phù hợp làm luồng nhanh tiền lọc hoặc môi trường tài nguyên hạn hẹp79
+	PyVi (vi_spacy)
+	Mô hình học máy nén pickle (Python/spaCy)
+	Không đo trong kiểm toán nom-vn79
+	57,88% tách từ nhưng nhanh nhất (18,31 s) và POS cao nhất (68,20%)78
+	Rất nhanh qua spaCy78
+	MIT, nhưng đóng gói nhị phân pickle (rủi ro kiểm toán bảo mật) và dễ tách sai ngoài miền78
+	Kỹ thuật bắt buộc trong Text2Cypher là ưu tiên từ điển đồ thị trước bộ tách từ tổng quát (Graph-First Bi-MM / Aho-Corasick): khóa cứng trước toàn bộ cụm danh từ thực thể và thuật ngữ chuyên ngành lấy trực tiếp từ Neo4j (như chữ ký điện tử, quyền sử dụng đất, hợp đồng lao động, khóa ngoại) rồi mới giao phần văn bản còn lại cho Underthesea hoặc VnCoreNLP, tránh tình trạng bộ tách từ chặt gãy tên thực thể trong đồ thị1.
+Đặc thù cú pháp tiếng Việt: Không biến hình, loại từ, từ nghi vấn tại chỗ và thời gian/số đếm
+Tiếng Việt là ngôn ngữ đơn lập không biến đổi hình thái (dạng gốc LEMMA trùng với mặt chữ FORM81), đồng thời có những cấu trúc ngữ pháp khiến các bộ luật Text2Cypher dịch trực tiếp từ tiếng Anh dễ sụp đổ. Trước hết, khác với tiếng Anh đặt từ nghi vấn (Who/Which/What) ở đầu câu — vốn là tiền đề luật của gAnswer gốc44 — từ nghi vấn tiếng Việt nằm tại chỗ ở vị trí chủ ngữ hoặc bổ ngữ ("Công ty nào cung cấp thiết bị cho dự án X?" và "Dự án X do công ty nào cung cấp thiết bị?"). Do đó, bộ phân tích phải đánh dấu biến đích trả về (RETURN target) dựa trên nhãn từ nghi vấn kết hợp quan hệ phụ thuộc (nào, ai, gì, ở đâu, bao nhiêu) thay vì vị trí xuất hiện đầu câu2.
+Thứ hai, theo bộ chuẩn phụ thuộc phổ quát tiếng Việt VLSP 2020 (độ đồng thuận giữa các chuyên gia gán nhãn đạt trung bình 95,42% UAS / 91,75% LAS), trình chuyển đổi cây phụ thuộc sang đồ thị truy vấn phải viết luật xử lý 4 quan hệ đặc thù: clf (loại từ gắn vào số từ, như "hai con mèo"), det:clf (loại từ đóng vai trò hạn định từ, như "Con mèo đang chạy"), acl:tonp (động từ bị danh hóa bởi cái, việc, sự như "việc thanh toán"), và csubj:vsubj (động từ/tính từ trần làm chủ ngữ)29. Nếu bỏ sót clf/det:clf, bộ ánh xạ lược đồ có thể hiểu nhầm loại từ thành một thực thể riêng biệt. Thứ ba, trong UD_Vietnamese-VTB, có 9 từ (bị, chắc chắn, có vẻ, cần, muốn, nên, phải, được, định) vừa làm trợ động từ (aux / aux:pass) vừa làm động từ chính82; đặc biệt, trợ từ bị động được/bị (ví dụ "được hướng dẫn bởi ai"2) đảo ngược hướng cạnh trong đồ thị thuộc tính (<-[:HUONG_DAN]- thay vì -[:HUONG_DAN]->), nên bộ dựng AST phải kiểm tra nhãn aux:pass để lật chiều mũi tên ngay từ đầu. Cuối cùng, thay vì viết regex thủ công cho biểu thức thời gian và số đếm ("tháng trước", "hơn ba mươi triệu"), hệ thống nên tích hợp dịch vụ Facebook Duckling chạy cục bộ — vốn đã tích hợp sẵn bộ luật tiếng Việt Duckling.Time.VI và Duckling.Numeral.VI để chuẩn hóa trực tiếp sang kiểu date($d) và giá trị số cho Cypher37.
+Khắc phục lỗi nhắc ngầm thuộc tính và liên kết thực thể mờ
+Phân tích lỗi trên ViText2SQL với hệ thống dẫn đầu IRNet+PhoBERT (382 ca sai trên 954 câu tập phát triển) chỉ ra nguyên nhân lỗi đơn lẻ lớn nhất (32% tổng số lỗi, 121/382 ca) là dự đoán sai tên cột/thuộc tính khi câu hỏi không nhắc tường minh hoặc chỉ nhắc một phần — ví dụ câu "Hiển thị tên và năm phát hành của những bài hát..." khiến mô hình chọn nhầm thuộc tính "tên" thay vì "tên bài hát"4. Trong Neo4j, lỗi này được giảm đáng kể bằng thiết kế liên kết thực thể 3 tầng: (1) kết hợp từ điển chuẩn hóa với thư viện RapidFuzz (viết bằng C++ SIMD giấy phép MIT, xử lý nhanh hơn 40% các thư viện đối chiếu trong một nghiên cứu so sánh đa ngôn ngữ84): dùng Jaro-Winkler cho tên riêng tiếng Việt (đạt độ tương đồng 0,967 giữa "nguyen" và "nguyn" và 92,70% độ chính xác phát hiện đồng âm85), Damerau-Levenshtein cho lỗi đảo phím liền kề và token_set_ratio cho cụm từ đảo trật tự84 (kèm lưu ý giữ Levenshtein chuẩn khi dữ liệu trộn ký tự phi-Latin85); (2) khóa không gian chọn thuộc tính theo nhãn nút cha đã định vị (nút :BaiHat chỉ khớp trong tập thuộc tính của :BaiHat); và (3) chấm điểm NPMI giữa giá trị xuất hiện trong câu hỏi với tập giá trị thực lưu trong thuộc tính đồ thị4.
+Quản lý ngữ cảnh đa lượt và đồng tham chiếu tất định
+Hội thoại nhiều lượt tiếng Việt thường lược bỏ chủ ngữ hoặc dùng đại từ hồi chỉ ("họ", "những sản phẩm đó", "điểm trung bình của chúng"), trong khi bài toán phân giải đồng tham chiếu tiếng Việt vẫn là thách thức ngay cả với các mô hình lớn14. Để tránh thảm họa tích tụ lỗi ngữ cảnh khiến độ chính xác toàn phiên rơi xuống dưới 5% như trên CYPHERTURN19, thiết kế kiến trúc khuyến nghị cho hệ thống phi-LLM là duy trì một Khung trạng thái phiên tất định (Deterministic Session Frame) lưu tập nhãn đang kích hoạt (active_label), danh sách định danh nút kết quả lượt trước (prev_node_ids, có giới hạn số lượng an toàn) và bộ lọc đang mở (active_predicates). Khi lượt hỏi kế tiếp chứa từ chỉ định (đó, này, họ, trên) hoặc tín hiệu nối lượt ("còn...", "chỉ lấy...", "tính trung bình...", "ngoại trừ..."), bộ phân loại hành vi lượt hỏi ánh xạ vào các chế độ nối đồ thị chuẩn của CYPHERTURN (expand, narrow/value_narrow, aggregate, contrast, topic_shift19) và chèn trực tiếp điều kiện WHERE n.id IN $prev_ids hoặc nối thêm mệnh đề MATCH/WHERE vào cây AST của lượt trước.
+Bản thiết kế kiến trúc tham chiếu đầu-cuối (Kiến trúc lai tất định 5 tầng)
+Trong môi trường sản xuất doanh nghiệp, hiếm có một phương pháp đơn lẻ nào xử lý trọn vẹn mọi kiểu câu hỏi. Thiết kế thực dụng và bền vững nhất là Kiến trúc lai tất định 5 tầng có bộ định tuyến phân cấp (Cascaded Non-LLM Router): các truy vấn thường gặp đi qua luồng cực nhanh (Tầng 0/1: Từ điển + Intent/Slot với chi phí tầng NLP chỉ tính bằng vài mili-giây28), các truy vấn cấu trúc tự do rơi xuống luồng phân tích phụ thuộc kết hợp cây Steiner trên đồ thị lược đồ, và tất cả đều hội tụ về Trình biên dịch Cypher AST tham số hóa cùng Cổng kiểm chứng tất định (CyVer + Sửa hướng cạnh) trước khi thực thi chỉ đọc trên Neo4j.
+  
+
+Quy tắc ánh xạ tất định từ cấu trúc tiếng Việt sang Cypher hiện đại (Cypher 5.26+ / Cypher 25)
+Thay vì để mô hình sinh đoán cú pháp Cypher cũ dễ sai logic gom nhóm hoặc kém hiệu năng, trình biên dịch AST ở Tầng 4 ánh xạ trực tiếp các cấu trúc ngữ nghĩa tiếng Việt đã nhận diện sang các cấu trúc chuẩn GQL/Cypher hiện đại của Neo4j:
+
+
+Cấu trúc câu hỏi tiếng Việt
+	Tín hiệu nhận diện (Từ vựng / Phụ thuộc / Slot)
+	Mẫu biên dịch Cypher chuẩn (Cypher 5 / 25)
+	Lợi ích kỹ thuật so với cú pháp cũ
+	Tìm thực thể mờ / không dấu ("benh vien bach mai")
+	Thực thể ứng viên không khớp tuyệt đối
+	MATCH (n) SEARCH n IN (FULLTEXT INDEX idx_fold FOR $q LIMIT 10) SCORE AS s (Cypher 25) hoặc CALL db.index.fulltext.queryNodes('idx_fold', $q) (Cypher 5)76
+	Xử lý tự động không dấu, sai chính tả nhẹ và xếp hạng độ liên quan bằng Lucene
+	Phủ định quan hệ ("không có", "chưa từng", "ngoại trừ")
+	Trạng từ phủ định không/chưa chi phối động từ/cạnh đích
+	WHERE NOT EXISTS { MATCH (a)-[:REL]->(b:Target) WHERE ... }88
+	Ngắn mạch ngay dòng khớp đầu tiên, cho phép WHERE nội bộ mà không rò rỉ biến ra phạm vi ngoài88
+	Lọc theo ngưỡng số lượng ("nhiều hơn 3", "ít nhất 2", "đúng 1")
+	So sánh số học đi kèm lượng từ (hơn, ít nhất, trên) + Duckling Numeral
+	WHERE COUNT { (a)-[:REL]->(:Target) } > $threshold89
+	Tránh bẫy gom nhóm WITH count(...) và lỗi phình số đếm từ các nhánh cạnh khác15
+	Đếm / Tổng hợp chống phình ("có bao nhiêu", "tổng doanh thu", "cao nhất")
+	Từ nghi vấn bao nhiêu, mấy, tổng, trung bình, nhất
+	RETURN count(DISTINCT target) AS total hoặc CALL (g) { MATCH (g)-[:R]->(x) RETURN sum(x.val) AS s }15
+	DISTINCT ngăn lỗi quạt đường đi (path fan-out); CALL (g) xử lý từng nút gốc giúp giảm áp lực bộ nhớ heap15
+	Đa bước & Đường đi ngắn nhất ("gián tiếp", "cấp dưới", "ngắn nhất giữa A và B")
+	Từ khóa khoảng cách / phân cấp hoặc cây Steiner có cạnh đệ quy
+	MATCH p = SHORTEST 1 (a:Node) ((:Node)-[:REL]->(:Node)){1,4} (b:Node) hoặc MATCH ACYCLIC (a)-[:REL]->{1,4}(b)91
+	Chuẩn hóa theo GQL (thay cho [*1..4] và shortestPath() cũ), chặn vòng lặp vô hạn nhờ cận trên {1,4} và chế độ ACYCLIC92
+	Thông tin bổ trợ không bắt buộc ("kèm email nếu có")
+	Mệnh đề điều kiện tùy chọn hoặc thuộc tính nối phụ
+	OPTIONAL MATCH (a)-[:HAS_CONTACT]->(c:Contact)1
+	Không làm rơi bản ghi chính khi nhánh thông tin phụ bị thiếu trong đồ thị18
+	Ví dụ minh họa luồng chuyển đổi đầu-cuối không dùng LLM
+Để thấy cách các tầng phối hợp mà không cần bất kỳ lời gọi LLM nào, xét câu hỏi minh họa tiếng Việt không dấu chứa đồng thời bộ lọc địa lý, ngưỡng đếm và phủ định: "Liet ke cac benh vien o Ha Noi co tren 3 bac si tim mach nhung chua co may MRI".
+   1. Tầng 1 (Tiền xử lý & Trích xuất): Chuẩn hóa NFC; Duckling.Numeral.VI trích ngưỡng số (`$min_doctors = 3`, toán tử >); từ điển đồ thị kết hợp RapidFuzz và chỉ mục standard-folding khớp các khái niệm miền: benh vien → nhãn :BenhVien, Ha Noi → nút :TinhThanh ("Hà Nội"), bac si → nhãn :BacSi, tim mach → thuộc tính chuyên khoa ("Tim mạch"), may MRI → thực thể :ThietBi ("MRI").
+   2. Tầng 2–3 (Phân tích cấu trúc & Cây Steiner trên lược đồ): Do câu hỏi ghép ba điều kiện khác loại vượt quá các mẫu 1-hop đơn giản, bộ định tuyến chuyển sang nhánh mở. Bộ phân tích phụ thuộc tách thành 3 nhánh bổ nghĩa cùng quy về nút đích :BenhVien: vị trí (o Ha Noi), định lượng (co tren 3 bac si tim mach → COUNT > 3), và phủ định (chua co may MRI → NOT EXISTS). Thuật toán KMB trên đồ thị lược đồ trích từ apoc.meta.graph() xác định các cạnh hợp lệ ngắn nhất cùng đúng hướng lưu trữ: (:BenhVien)-[:THUOC_TINH]->(:TinhThanh), (:BacSi)-[:LAM_VIEC_TAI]->(:BenhVien) (chiều cạnh hướng vào bệnh viện), và (:BenhVien)-[:SO_HUU]->(:ThietBi).
+   3. Tầng 4–5 (Biên dịch AST tham số hóa & Kiểm chứng tất định): Trình biên dịch AST đối chiếu toàn bộ nhãn và loại quan hệ với danh sách trắng lược đồ, xuất nhãn tĩnh kèm tham số `specialty`, `device` (tuyệt đối không nối chuỗi), rồi đưa qua CyVer kiểm tra cú pháp, hướng cạnh và thuộc tính trước khi chạy giao dịch chỉ đọc:
+
+
+
+
+
+
+Cypher
+MATCH (bv:BenhVien)-[:THUOC_TINH]->(t:TinhThanh)
+WHERE t.ten = $city
+ AND COUNT {
+   MATCH (bs:BacSi)-[:LAM_VIEC_TAI]->(bv)
+   WHERE bs.chuyen_khoa = $specialty
+ } > $min_doctors
+ AND NOT EXISTS {
+   MATCH (bv)-[:SO_HUU]->(tb:ThietBi)
+   WHERE tb.loai = $device
+ }
+RETURN DISTINCT bv.ma AS ma_benh_vien, bv.ten AS ten_benh_vien
+LIMIT $limit
+
+Xét về chi phí vận hành trên CPU dựa trên các mức đo thành phần, khâu phân tích ngôn ngữ chỉ mất vài mili-giây với VnCoreNLP (tốc độ phân tích phụ thuộc 8.000 từ/giây28) hoặc vài chục mili-giây với PhoNLP (15 câu/giây ở lô 8 trên CPU Core i57), cộng thêm thời gian truy vấn chỉ mục trên Neo4j (tương đồng với mức tổng trung bình 150 ms ghi nhận ở hệ thống mẫu TNU 20261), đồng thời bảo đảm đúng hướng cạnh (:BacSi)-[:LAM_VIEC_TAI]->(bv), chống phình số đếm và miễn nhiễm với tiêm mã Cypher.
+Bảo mật chống Cypher Injection, kiểm chứng tất định và tối ưu vận hành trên Neo4j
+Loại bỏ LLM giúp loại bỏ nguy cơ prompt injection, nhưng một hệ thống Text2Cypher lập trình theo luật/mẫu lại đối mặt trực tiếp với lỗ hổng Cypher Injection nếu kỹ sư ghép chuỗi ngây thơ như f"MATCH (n:{label}) WHERE n.name = '{user_text}'". Thực tế giai đoạn 2025–2026 ghi nhận liên tiếp các lỗ hổng bảo mật nghiêm trọng dạng này trong hệ sinh thái Neo4j, gồm CVE-2025-66169, CVE-2026-46591 (thành phần Apache Camel Neo4j), CVE-2026-86460 (tầng tìm kiếm FIQL trên Neo4j) và CVE-2026-32247 (tiêm mã Cypher qua tham số node_labels chưa lọc trong công cụ MCP Graphiti)94.
+Trình dựng AST và ranh giới hiệu năng của Cypher Dynamism
+Phòng thủ tuyến đầu là thay thế hoàn toàn phép nối chuỗi bằng Trình dựng AST (Query Builder) như Neo4j Cypher-DSL (cho Java97), Neo4j Cypher Builder (cho JavaScript/TypeScript — tự động bọc mọi giá trị bằng new Cypher.Param(...) và trả về cặp {cypher, params} tách biệt99), hoặc bộ dựng AST dựa trên văn phạm EBNF openCypher cho Python100. Cách tiếp cận này bảo đảm tính đúng đắn cú pháp ngay từ lúc tạo truy vấn (correct-by-construction).
+Một bước tiến lớn từ Cypher 5.26+ là tính năng Cypher Dynamism, cho phép tham số hóa trực tiếp cả nhãn nút, loại quan hệ (MATCH (n:label))-[:relType)]->(m)) và khóa thuộc tính động (n[$propKey]) thay vì chỉ tham số hóa giá trị như trước, đồng thời thay thế hoàn toàn các thủ tục APOC rủi ro như apoc.cypher.doIt101. Tuy nhiên, Cypher Dynamism đi kèm đánh đổi hiệu năng lớn: khi gặp nhãn hoặc loại quan hệ động trong MATCH/MERGE, bộ lập kế hoạch truy vấn (Cypher Planner) không thể tối ưu bằng NodeByLabelScan mà phải rơi về AllNodesScan kết hợp Filter, gây chậm nặng trên đồ thị lớn101. Vì vậy, thực hành chuẩn nhất cho Text2Cypher phi-LLM là kiểm duyệt toàn bộ tên nhãn, loại quan hệ và khóa thuộc tính đối chiếu với danh sách trắng (allowlist) trích từ apoc.meta.graph(), xuất chúng dưới dạng ký hiệu tĩnh trong AST (giữ trọn hiệu năng chỉ mục và NodeByLabelScan), còn 100% giá trị thực thể từ câu hỏi bắt buộc đi qua tham số `$params`99. Song song đó, mọi phiên truy vấn phải chạy bằng giao dịch chỉ đọc (read-only transaction) với tài khoản Neo4j chỉ có quyền đọc, chặn triệt để các mệnh đề ghi (CREATE, MERGE, DELETE, SET)20.
+Cổng kiểm chứng và tự sửa tất định (CyVer và bộ sửa hướng cạnh)
+Trước khi trả kết quả về giao diện người dùng, truy vấn Cypher phát sinh nên đi qua lớp kiểm định và tự sửa hoàn toàn không cần LLM Judge. Ở tầng kiểm chứng, thư viện nguồn mở CyVer (Python) kết nối trực tiếp qua Neo4j driver để chạy 3 bộ kiểm định độc lập: SyntaxValidator (bắt lỗi ngoặc, thiếu tham số, xung đột nhãn trên cùng biến, lỗi chia cho 0), SchemaValidator (bắt nhãn/quan hệ lạ, sai hướng cạnh, đường nối không tồn tại trong lược đồ, đồng thời tính điểm khớp lược đồ schema_score), và PropertiesValidator (ngăn truy cập thuộc tính không thuộc nhãn nút tương ứng, như truy cập .name trên :Movie thay vì .title)103. Khi vận hành CyVer, cần lưu ý hai giới hạn kỹ thuật là thư viện yêu cầu kết nối tới một phiên bản Neo4j đang chạy để đối chiếu lược đồ và sử dụng biểu thức chính quy để phân tách mẫu nút/cạnh nên truy vấn cần tuân theo quy chuẩn sạch (cũng như có thể sinh nhiều suy luận đường đi khi truy vấn bỏ qua nhãn nút)103.
+Ở tầng tự sửa tất định, nên tích hợp bộ 3 phép sửa lấy cảm hứng từ CypherGuard và lớp CypherQueryCorrector của LangChain Neo4j: FixRelTypes (thay loại quan hệ lạ bằng loại hợp lệ trong lược đồ nối đúng cặp nhãn đầu-cuối), AlignDirections (tự động đảo chiều mũi tên nếu lược đồ chỉ khai báo hướng ngược lại), và RedirectSelfLoops (chuyển vòng lặp vô hướng trên quan hệ lưu hai chiều thành có hướng để tránh đếm gấp đôi)15. Nếu truy vấn chạy không lỗi nhưng trả về 0 dòng, bộ điều phối tự động thử đảo chiều cạnh một lần trước khi kết luận không có dữ liệu15.
+Ngân sách độ trễ, tài nguyên CPU và khoảng trống đo kiểm
+Dựa trên các phép đo đã công bố, một hệ thống Text2Cypher tiếng Việt không dùng LLM hoàn toàn vận hành mượt trên máy chủ CPU phổ thông mà không cần GPU. Ở tầng NLP cổ điển (Tầng 0–1), tốc độ xử lý đạt 747K token/giây (< 0,1 ms/câu) với nom.text.word_tokenize, 38K token/giây (~1 ms/câu) với Underthesea 9.4.0 CRF, hoặc 62K từ/giây tách từ và 8K từ/giây phân tích phụ thuộc với VnCoreNLP28; kết hợp với Neo4j đã đánh chỉ mục B-tree (cấu hình thực nghiệm heap.max_size = 2G, pagecache = 1G ở TNU 2026), thời gian phản hồi đầu-cuối đạt mức trung bình 150 ms1. Ở tầng mô hình gọn nhẹ (Tầng 2), PhoNLP đạt 15 câu/giây trên CPU (Intel Core i5-8265U 8 GB RAM, lô 8 câu) và 129 câu/giây trên GPU RTX 2080Ti7, với dung lượng đĩa cho PhoBERT-base khoảng 1,2 GB (tệp nén 135M tham số)104, vn-diacritic-small 530 MB, vn-diacritic-vit5-base 900 MB và Toshiiiii1 ~1 GB5.
+Cần lưu ý hai khoảng trống đo kiểm hiện tại để tránh ước lượng lạc quan khi lập kế hoạch hạ tầng: thứ nhất, các bộ đánh giá mở (nom-vn, PhoNLP) mới báo cáo dung lượng đĩa hoặc cấu hình máy kiểm thử chứ chưa công bố mức RAM vận hành trực tiếp (active RAM) cho toàn bộ chuỗi mô hình kết hợp7; thứ hai, chưa có phép đo thực chứng công khai cho lượng tử hóa ONNX INT8 trên CPU đối với PhoBERT/ViT5 — ngược lại, kiểm thử thực tế trên nom-vn cho thấy ONNX Runtime FP32 trên CPU 8 nhân chậm hơn PyTorch CPU (410 ms so với 377 ms trên Toshiiiii1 T5 200M) và chỉ ghi nhận mức tăng tốc 2–3× của INT8 như kỳ vọng lý thuyết cần tự đo kiểm trên mô hình đích66.
+Ma trận lựa chọn kiến trúc và lộ trình triển khai thực chiến
+Để tránh tình trạng thiết kế quá phức tạp hoặc chọn sai kiến trúc ngay từ đầu, đội ngũ phát triển nên phân loại nhu cầu câu hỏi của người dùng theo Ma trận Độ phức tạp × Tần suất (chuyển hóa khung quyết định của Neo4j20 sang 100% ngăn xếp tiếng Việt phi-LLM). Các mức độ trễ hiển thị trong từng ô của ma trận là mục tiêu thiết kế (latency targets) xây dựng từ thông lượng thành phần đã đo trên hệ thống có chỉ mục đầy đủ, và sẽ cần hiệu chỉnh riêng trên đồ thị có quy mô hàng chục triệu nút.
+  
+
+Lộ trình triển khai 4 giai đoạn
+      1. Giai đoạn 1 — Chuẩn hóa đồ thị, chỉ mục tiếng Việt và bộ kiểm thử chuẩn (Tuần 1–2): Kiểm toán lược đồ Neo4j bằng CALL apoc.meta.graph() (không dùng db.schema.visualization() để tránh cạnh ảo trên nút đa nhãn49), chuẩn hóa toàn bộ thuộc tính văn bản về Unicode NFC và một quy chuẩn đặt dấu thanh thống nhất63. Khởi tạo chỉ mục B-tree cho khóa định danh cùng cặp Full-Text Index kép (một bản giữ dấu, một bản dùng standard-folding hoặc AnalyzerProvider tùy biến tích hợp coccoc-tokenizer1). Thu thập ngay tối thiểu 50–150 câu hỏi thực tế của người dùng (bao gồm câu không dấu, từ viết tắt miền, câu 2-hop, câu đếm và câu phủ định) cùng truy vấn Cypher chuẩn để xây dựng bộ đo Execution Accuracy (EA) hồi quy tự động1.
+      2. Giai đoạn 2 — Vận hành Nhánh nhanh Tầng 0–1 + Khung bảo mật AST & CyVer (Tuần 3–4): Xây dựng bộ đồng bộ từ điển thực thể tự động từ Neo4j kèm bảng từ đồng nghĩa/viết tắt, bộ tách thực thể Graph-First Bi-MM kết hợp RapidFuzz và Duckling VI cho ngày/số1. Hoàn thiện trình biên dịch Cypher AST đối chiếu danh sách trắng lược đồ và tham số hóa 100% giá trị người dùng qua `$params`, kết nối cổng kiểm định CyVer (SyntaxValidator, SchemaValidator, PropertiesValidator) cùng giao dịch Neo4j chỉ đọc99. Đóng gói các nhóm truy vấn tần suất cao qua Rasa NLU (bắt đầu từ 10–20 câu mẫu mỗi ý định như triển khai y tế Việt Nam13), dùng SVM + TF-IDF nếu yêu cầu 0 deep learning hoặc PhoBERT / JointIDSF nếu chấp nhận encoder 135M6.
+      3. Giai đoạn 3 — Mở rộng Nhánh cấu trúc tự do (Tuần 5–8): Bổ sung luồng dự phòng cho các câu hỏi có điểm tin cậy ý định dưới ngưỡng bằng Underthesea / VnCoreNLP hoặc PhoNLP để phân tích phụ thuộc (tích hợp luật xử lý clf, det:clf, acl:tonp, trợ từ bị động được/bị và phủ định không/chưa7). Triển khai thuật toán KMB Cây Steiner xấp xỉ trên đồ thị lược đồ kết hợp xếp hạng PageRank để tự động tìm đường nối đa hop, kèm giao diện xác nhận một chạm khi hai đường nối có điểm số xấp xỉ nhau30. Bổ sung Session Frame tất định theo dõi danh sách định danh nút kết quả và bộ lọc qua các lượt hỏi để hỗ trợ nối lượt (expand, narrow, aggregate, contrast) mà không làm hỏng ngữ cảnh19.
+      4. Giai đoạn 4 — Cải thiện tăng trưởng kiểu SCRDR và tiêu chí mở rộng kiến trúc (Tuần 9 trở đi): Ghi nhật ký toàn bộ câu hỏi bị từ chối, trả về 0 dòng hoặc bị người dùng chọn lại đường nối; định kỳ hằng tuần áp dụng nguyên tắc cây ngoại lệ SCRDR để bổ sung luật hoặc mẫu tham số hóa mới mà không làm sụt giảm điểm kiểm thử hồi quy2. Nếu sau giai đoạn 3, tỷ lệ câu hỏi tổ hợp hoàn toàn tự do nằm ngoài vùng bao phủ của SCRDR và Cây Steiner vẫn vượt ngưỡng vận hành khoảng 30% và người dùng không thể dùng giao diện gợi ý CNL, đội ngũ mới nên cân nhắc mở rộng sang bộ phân tích GraphQ IR + ANTLR4 (tận dụng ViText2SQL chuyển đổi qua SQL2Cypher4) hoặc đặt một mô hình SLM nội bộ siêu nhỏ (cỡ 0.8B–4B tinh chỉnh on-premise17) đứng phía sau chính cổng kiểm chứng CyVer và bộ sửa hướng cạnh tất định đã xây dựng sẵn.
+Nguồn trích dẫn
+      1. building a knowledge graph on neo4j to support knowledge retrieval, https://jst.tnu.edu.vn/jst/article/download/15000/pdf
+      2. Ripple Down Rules for Question Answering - Semantic Web Journal, https://www.semantic-web-journal.net/system/files/swj956.pdf
+      3. https://www.semantic-web-journal.net/system/files/swj3417.pdf
+      4. https://aclanthology.org/2020.findings-emnlp.364.pdf
+      5. https://nom-vn.nrl.ai/tasks/diacritic-restoration
+      6. https://scispace.com/pdf/integrating-transformer-based-and-embedding-models-into-rasa-cqfmgkbkc0j8.pdf
+      7. https://aclanthology.org/2021.naacl-demos.1.pdf
+      8. https://aclanthology.org/2022.emnlp-main.394.pdf
+      9. vinai/phobert-base-v2 - Hugging Face, https://huggingface.co/vinai/phobert-base-v2
+      10. BD-AgriKG: A Knowledge Graph and Bilingual Text2Cypher, https://aclanthology.org/2026.nora-1.6.pdf
+      11. Text2Cypher: Bridging Natural Language and Graph Databases, https://www.alphaxiv.org/abs/2412.10064
+      12. Accepted Papers – GOODTECHS 2025, https://goodtechs.eai-conferences.org/2025/registered-accepted-papers/
+      13. https://annals-csis.org/Volume_33/drp/pdf/44.pdf
+      14. VLSP 2025 challenge: Vietnamese Semantic Parsing, https://jcsce.vnu.edu.vn/index.php/jcsce/article/view/6493/213
+      15. Database-Grounded Correction for Reliable Text-to-Cypher - arXiv, https://arxiv.org/pdf/2610.41755
+      16. Cypher-RI : Apprentissage par renforcement pour l'intégration de la, https://hyper.ai/fr/papers/neurips__2025__4zhhgKkVzY
+      17. https://arxiv.org/pdf/2606.14325
+      18. https://aclanthology.org/2025.emnlp-industry.133.pdf
+      19. https://aclanthology.org/2026.emnlp-main.1186.pdf
+      20. https://neo4j.com/blog/genai/text2cypher-guide/
+      21. Vietnam Personal Data Protection Law Guide (2026), https://nhimg.org/vietnam-personal-data-protection-guide
+      22. Vietnam Personal Data Protection Law Compliance | Thales, https://cpl.thalesgroup.com/compliance/apac/vietnam-personal-data-protection-law
+      23. Data Protection Guide | Asia Counsel, https://asia-counsel.com/wp-content/uploads/2026/02/Asia-Counsel-Data-Protection-Guide-2026.pdf
+      24. Personal Data Privacy Protection Law: Comprehensive Guide, https://www.vietnam-briefing.com/doing-business-guide/vietnam/company-establishment/vietnam-personal-data-privacy-law
+      25. Cross-Border Data Sharing Agreement & 2026 Law - Altas Corp, https://altas.vn/guide-to-drafting-a-standard-cross-border-data-sharing-agreement-dsa-2026
+      26. New Personal Data Protection Law Demands Business Actions, https://indochinecounsel.com/special-alert-vietnam-new-personal-data-protection-law-demands-business-actions
+      27. Vietnamese NLP tasks, http://nlpprogress.com/vietnamese/vietnamese.html
+      28. https://datquocnguyen.github.io/resources/VnCoreNLP_NAACL2018.pdf
+      29. VLSP 2020 Shared Task: Universal Dependency Parsing for, https://aclanthology.org/2020.vlsp-1.15.pdf
+      30. https://arxiv.org/pdf/2104.13744
+      31. https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/408446770/THESIS_-_DOCTOR_OF_PHILOSOPHY_-_ZHAO_Ziyu_-_2023.pdf
+      32. Dat Quoc Nguyen's papers on Vietnamese NLP, https://datquocnguyen.github.io/resources/vietnamese.html
+      33. Son Bao Pham | alphaXiv, https://www.alphaxiv.org/@son-bao-pham
+      34. Neo4j Bloom by Neo4j | SoftwareOne Marketplace, https://platform.softwareone.com/product/neo4j-bloom/PCP-6702-5971
+      35. Sparklis is a query builder in natural language that allows ... - GitHub, https://github.com/sebferre/sparklis
+      36. Graph pattern search - Neo4j Bloom, https://neo4j.com/docs/bloom-user-guide/current/bloom-tutorial/graph-pattern-search/
+      37. Search phrases for advanced queries - Neo4j Bloom, https://neo4j.com/docs/bloom-user-guide/current/bloom-tutorial/search-phrases-advanced/
+      38. Search bar - Neo4j Bloom, https://neo4j.com/docs/bloom-user-guide/current/bloom-visual-tour/search-bar/
+      39. How to create conditional and dynamic queries in Neo4j Bloom, https://neo4j.com/blog/developer/how-to-create-conditional-and-dynamic-queries-in-neo4j-bloom/
+      40. How to Create Conditional and Dynamic Queries in Neo4j Bloom, https://medium.com/neo4j/how-to-create-conditional-and-dynamic-queries-in-neo4j-bloom-bdf0a2984837
+      41. Intent Detection and Slot Filling for Vietnamese - ISCA Archive, https://www.isca-archive.org/interspeech_2021/dao21_interspeech.pdf
+      42. pkumod/gAnswer: A KBQA system based on DBpedia. - GitHub, https://github.com/pkumod/gAnswer
+      43. A survey on semantic question answering systems, https://maxapress.com/data/article/ker/preview/pdf/S0269888921000138.pdf
+      44. https://arxiv.org/pdf/2303.00595
+      45. https://ceur-ws.org/Vol-3379/HeDAI_2023_paper406.pdf
+      46. Making Mathematical Knowledge Explainable, Accessible and, https://wikidataworkshop.github.io/2026/papers/paper6.pdf
+      47. https://aclanthology.org/D13-1160.pdf
+      48. Graph Visualization with db.schema.visualization() and apoc.meta, https://support.neo4j.com/s/article/15673354892947-Graph-Visualization-with-db-schema-visualization-and-apoc-meta-graph
+      49. CALL db.schema adding connections where they don't belong?, https://community.neo4j.com/t/call-db-schema-adding-connections-where-they-dont-belong-recursion-vs-hierarchy-use-case/12456
+      50. Neo4j db.schema.visualization gives additional recursive relationships, https://stackoverflow.com/questions/62172319/neo4j-db-schema-visualization-gives-additional-recursive-relationships
+      51. Neo4j Aura Documentation, https://we-yun.com/doc/neo4j-doc/neo4j-pdf/neo4j-aura-current.pdf
+      52. The Steiner tree problem, http://www.cs.ucr.edu/~michalis/COURSES/240-08/steiner.html
+      53. Steiner tree problem - Wikipedia, https://en.wikipedia.org/wiki/Steiner_tree_problem
+      54. Approximate Steiner Tree Requiring O(n) Update Time, https://www.cs.hiroshima-u.ac.jp/Proceedings23/CANDAR%202023/pdfs/CANDAR2023-1SROm9fDeMyoBrKU1vPn44/067000a168/067000a168.pdf
+      55. a faster approximation algorithm for the steiner problem in graphs, https://people.mpi-inf.mpg.de/~mehlhorn/ftp/SteinerTrees.pdf
+      56. https://arxiv.org/pdf/2402.16567
+      57. https://www.biorxiv.org/content/10.1101/2024.08.07.606195v3.full-text
+      58. Domain- and Language-Adaptable Natural Language Interface for, https://www.researchgate.net/publication/391623922_Domain-_and_Language-Adaptable_Natural_Language_Interface_for_Property_Graphs
+      59. Bio-SODA UX: enabling natural language question answering over, https://www.researchgate.net/publication/362055312_Bio-SODA_UX_enabling_natural_language_question_answering_over_knowledge_graphs_with_user_disambiguation
+      60. Efficient SPARQL Queries Generator for Question Answering Systems, https://www.researchgate.net/publication/363605674_Efficient_SPARQL_Queries_Generator_for_Question_Answering_Systems
+      61. Multi-turn Natural Language to Graph Query Language Translation, https://arxiv.org/pdf/2508.01871
+      62. Multi-turn Natural Language to Graph Query Language Translation, https://arxiv.org/html/2508.01871v1
+      63. Xử Lý Ngôn Ngữ Tự Nhiên NLP Tiếng Việt | Big-O Coding, https://bigocoding.com/bai-viet/xu-ly-ngon-ngu-tu-nhien-nlp-tieng-viet/
+      64. vietnamese-ai Changelog - Safety, https://data.safetycli.com/packages/pypi/vietnamese-ai/changelog?page=2&
+      65. a unified rag and tool-calling framework with safety and compliance, https://jst.tnu.edu.vn/jst/article/download/15914/pdf
+      66. benchmark.md - nrl-ai/nom-vn - GitHub, https://github.com/nrl-ai/nom-vn/blob/main/docs/benchmark.md
+      67. Dấu or Die: Can LLMs put the accents back on Vietnamese?, https://dev.to/felixdoit/dau-or-die-can-llms-put-the-accents-back-on-vietnamese-1k8c
+      68. Does standard-folding analyzer in Neo4j perform stemming like the, https://community.neo4j.com/t/does-standard-folding-analyzer-in-neo4j-perform-stemming-like-the-english-analyzer/74291
+      69. ASCIIFoldingFilter.java - GitHub, https://github.com/yintaoxue/read-open-source-code/blob/master/lucene-4.7.2/src/org/apache/lucene/analysis/miscellaneous/ASCIIFoldingFilter.java
+      70. Class ASCIIFoldingFilter | Apache Lucene.NET 4.8.0-beta00008, https://lucenenet.apache.org/docs/4.8.0-beta00008/api/Lucene.Net.Analysis.Common/Lucene.Net.Analysis.Miscellaneous.ASCIIFoldingFilter.html
+      71. How to use a full text index with different lucene analyzers for, https://community.neo4j.com/t/how-to-use-a-full-text-index-with-different-lucene-analyzers-for-indexing-and-searching-in-neo4j/10742
+      72. elasticsearch-analysis-vietnamese/src/main/java/org/apache/lucene, https://github.com/duydo/elasticsearch-analysis-vietnamese/blob/master/src/main/java/org/apache/lucene/analysis/vi/VietnameseTokenizer.java
+      73. How to add custom Lucene analyzer? - Neo4j Online Community, https://community.neo4j.com/t/how-to-add-custom-lucene-analyzer/3923
+      74. https://neo4j.com/docs/java-reference/current/extending-neo4j/full-text-analyzer-provider/
+      75. Full-Text Search Meets the Graph: Apache Lucene Inside Neo4j, https://dzone.com/articles/neo4j-full-text-graph-search
+      76. https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/full-text-indexes/
+      77. Vietnamese Generative AI Accuracy — What Breaks ... - TOMAS TECH, https://tomastc.com/en/blog/vietnamese-language-generative-ai-2026-en/
+      78. https://huybik.github.io/Word-Tokenizer-Benchmark/
+      79. https://nom-vn.nrl.ai/tasks/word-segmentation
+      80. Integrating Knowledge Graph with RAG for Legal QA in Vietnam, https://www.studocu.vn/vn/document/truong-dai-hoc-fpt/ai-programming-project/dst-v5i1p101-integrating-knowledge-graph-with-rag-for-legal-qa-in-vietnam/171792034
+      81. Dependency Parsing for Vietnamese, https://vlsp.org.vn/vlsp2019/eval/udp
+      82. UD_Vietnamese-VTB - Universal Dependencies, https://universaldependencies.org/treebanks/vi_vtb/index.html
+      83. duckling/duckling.cabal at main · meta/duckling - GitHub, https://github.com/facebook/duckling/blob/main/duckling.cabal
+      84. RapidFuzz. A Fast, Flexible, and Modern Library… | by Amar Shaw, https://medium.com/@amarshaw83/rapidfuzz-339295aece71
+      85. (PDF) A Comparative Analysis of Python Text Matching Libraries, https://www.researchgate.net/publication/390846511_A_Comparative_Analysis_of_Python_Text_Matching_Libraries_A_Multilingual_Evaluation_of_Capabilities_Performance_and_Resource_Utilization
+      86. Levenshtein Distance: Approximate String Matching - NEU, https://fit.neu.edu.vn/en/post/levenshtein-distance-approximate-string-matching-and-spelling-correction
+      87. [2504.19606] Coreference Resolution for Vietnamese Narrative Texts, https://arxiv.org/abs/2504.19606
+      88. EXISTS subqueries - Cypher Manual - Neo4j, https://neo4j.com/docs/cypher-manual/current/subqueries/existential/
+      89. COUNT subqueries - Cypher Manual - Neo4j, https://neo4j.com/docs/cypher-manual/current/subqueries/count/
+      90. CALL subqueries - Cypher Manual - Neo4j, https://neo4j.com/docs/cypher-manual/current/subqueries/call-subquery/
+      91. Variable-length paths - Cypher Manual - Neo4j, https://neo4j.com/docs/cypher-manual/current/patterns/variable-length-paths/
+      92. Basic queries - Cypher Manual - Neo4j, https://neo4j.com/docs/cypher-manual/current/queries/basic/
+      93. Match modes and path modes - Cypher Manual - Neo4j, https://neo4j.com/docs/cypher-manual/current/patterns/reference/match-modes-and-path-modes/
+      94. CVE-2026-46591 - CVE Record, https://www.cve.org/CVERecord?id=CVE-2026-46591
+      95. CVE-2026-86460 Security Vulnerability Analysis & Exploit Details, https://cve.akaoma.com/cve-2026-86460
+      96. romain-deperne/CVE-2026-32247: Cypher injection in Graphiti via, https://github.com/romain-deperne/CVE-2026-32247
+      97. GitHub - neo4j/cypher-dsl: A Java DSL (Builder) for the Cypher, https://github.com/neo4j/cypher-dsl
+      98. The Neo4j Cypher-DSL, https://neo4j.github.io/cypher-dsl/
+      99. https://neo4j.com/docs/cypher-builder/current/
+      100. OpenCypher AST and Builder API - GitHub, https://github.com/globality-corp/opencypher
+      101. https://neo4j.com/blog/developer/cypher-dynamism/
+      102. Neo4j Security - General, https://community.neo4j.com/t/neo4j-security/16044
+      103. Verify Neo4j Cypher queries with CyVer, https://neo4j.com/blog/developer/verify-neo4j-cypher-queries-with-cyver/
+      104. PhoBERT/README_fairseq.md at master - GitHub, https://github.com/VinAIResearch/PhoBERT/blob/master/README_fairseq.md
+      105. Daily Papers - Hugging Face, https://huggingface.co/papers?q=9B

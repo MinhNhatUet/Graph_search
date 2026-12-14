@@ -1,0 +1,24 @@
+{
+ "raw_relations": 11,
+ "edges": 6,
+ "nodes": 9,
+ "dropped": {
+  "entities_not_near_evidence": 4,
+  "name_not_in_text": 1
+ },
+ "by_type": {
+  "develops": 1,
+  "located_in": 3,
+  "acquired": 1,
+  "branch_of": 1
+ },
+ "status": {
+  "accepted": 5,
+  "candidate": 1
+ },
+ "tokens": {
+  "in": 14907,
+  "out": 2755,
+  "calls": 2
+ }
+}

@@ -1,0 +1,961 @@
+[
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 8 tháng 9 năm 2006, Thủ tướng Chính phủ Việt Nam ký quyết định thành lập trường Đại học FPT trực thuộc Công ty FPT."
+  }
+ },
+ {
+  "start": "lê trường tùng",
+  "type": "holds_position",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiệu trưởng của trường là Tiến sĩ Lê Trường Tùng, còn Chủ tịch Hội đồng Quản trị là Phó giáo sư, Tiến sĩ Trương Gia Bình.",
+   "title": "Hiệu trưởng"
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiệu trưởng của trường là Tiến sĩ Lê Trường Tùng, còn Chủ tịch Hội đồng Quản trị là Phó giáo sư, Tiến sĩ Trương Gia Bình.",
+   "title": "Chủ tịch Hội đồng Quản trị"
+  }
+ },
+ {
+  "start": "texas pacific group",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 24 tháng 10 năm 2006, FPT đã công bố quyết định phát hành thêm cổ phiếu cho hai nhà đầu tư chiến lược là Quỹ đầu tư Texas Pacific Group (TPG) và Intel Capital.",
+   "date": "24 tháng 10 năm 2006"
+  }
+ },
+ {
+  "start": "intel capital",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 24 tháng 10 năm 2006, FPT đã công bố quyết định phát hành thêm cổ phiếu cho hai nhà đầu tư chiến lược là Quỹ đầu tư Texas Pacific Group (TPG) và Intel Capital.",
+   "date": "24 tháng 10 năm 2006",
+   "amount": "36,5 triệu USD"
+  }
+ },
+ {
+  "start": "tpg ventures",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT nhận được một khoản đầu tư là 36,5 triệu USD thông qua quỹ đầu tư TPG Ventures và Intel Capital.",
+   "amount": "36,5 triệu USD"
+  }
+ },
+ {
+  "start": "microsoft",
+  "type": "partner_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 18 tháng 11 năm 2006, Tập đoàn Microsoft và công ty FPT ký thoả thuận liên minh chiến lược.",
+   "scope": "liên minh chiến lược"
+  }
+ },
+ {
+  "start": "bán lẻ fpt",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 1 tháng 1 năm 2007, FPT thành lập Công ty TNHH Bán lẻ FPT với mô hình Công ty TNHH một thành viên.",
+   "date": "1 tháng 1 năm 2007"
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 24 tháng 12 năm 2008, Công ty FPT công bố quyết định bổ nhiệm Tổng Giám đốc mới là ông Nguyễn Thành Nam thay ông Trương Gia Bình.",
+   "title": "Tổng Giám đốc",
+   "since": "24 tháng 12 năm 2008",
+   "until": "Tháng 2 năm 2011"
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 24 tháng 12 năm 2008, Công ty FPT công bố quyết định bổ nhiệm Tổng Giám đốc mới là ông Nguyễn Thành Nam thay ông Trương Gia Bình.",
+   "title": "Tổng Giám đốc",
+   "until": "24 tháng 12 năm 2008"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "nguyễn thành nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Nam là thành viên sáng lập Công ty FPT, Chủ tịch HĐQT của Công ty Phần mềm FPT (FSOFT)."
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "phần mềm fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Nam là thành viên sáng lập Công ty FPT, Chủ tịch HĐQT của Công ty Phần mềm FPT (FSOFT).",
+   "title": "Chủ tịch HĐQT"
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 2 năm 2011, Hội đồng Quản trị Công ty FPT có nghị quyết bổ nhiệm ông Trương Đình Anh làm Tổng giám đốc thay thế cho ông Nguyễn Thành Nam.",
+   "title": "Tổng giám đốc",
+   "since": "Tháng 2 năm 2011",
+   "until": "Ngày 31 tháng 7 năm 2013"
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 31 tháng 7 năm 2013, Hội đồng Quản trị Công ty FPT FPT đã thông qua nghị quyết bổ nhiệm ông Bùi Quang Ngọc, Tiến sĩ về cơ sở dữ liệu, làm Tổng Giám đốc FPT thay thế ông Trương Đình Anh.",
+   "title": "Tổng Giám đốc",
+   "since": "Ngày 31 tháng 7 năm 2013"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "bùi quang ngọc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Ngọc là một trong các thành viên sáng lập và hiện là Phó Chủ tịch Hội đồng Quản trị FPT."
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Ngọc là một trong các thành viên sáng lập và hiện là Phó Chủ tịch Hội đồng Quản trị FPT.",
+   "title": "Phó Chủ tịch Hội đồng Quản trị"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "acquired",
+  "end": "rwe it slovakia",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2014, FPT là công ty CNTT đầu tiên của Việt Nam mua lại 1 công ty CNTT nước ngoài, RWE IT Slovakia (đơn vị thành viên của Tập đoàn năng lượng hàng đầu châu Âu, RWE).",
+   "date": "Năm 2014"
+  }
+ },
+ {
+  "start": "rwe it slovakia",
+  "type": "subsidiary_of",
+  "end": "rwe",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2014, FPT là công ty CNTT đầu tiên của Việt Nam mua lại 1 công ty CNTT nước ngoài, RWE IT Slovakia (đơn vị thành viên của Tập đoàn năng lượng hàng đầu châu Âu, RWE)."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 8 năm 2017, FPT chuyển nhượng 30% vốn tại Công ty Cổ phần Bán lẻ kỹ thuật số FPT (FPT Retail) cho Vina Capital và Dragon Capital, giảm tỷ lệ sở hữu của Công ty tại FPT Retail xuống còn 55%.",
+   "share_pct": "55%",
+   "since": "Tháng 8 năm 2017"
+  }
+ },
+ {
+  "start": "synnex",
+  "type": "owns",
+  "end": "thương mại fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 năm 2017, FPT chuyển nhượng 47% vốn tại Công ty Cổ phần Thương mại FPT (FPT Trading) cho Tập đoàn Synnex (Đài Loan), giảm tỷ lệ sở hữu của Công ty tại FPT Retail xuống còn 48%.",
+   "share_pct": "47",
+   "since": "Tháng 9 năm 2017"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 năm 2017, FPT chuyển nhượng 47% vốn tại Công ty Cổ phần Thương mại FPT (FPT Trading) cho Tập đoàn Synnex (Đài Loan), giảm tỷ lệ sở hữu của Công ty tại FPT Retail xuống còn 48%.",
+   "share_pct": "48",
+   "since": "Tháng 9 năm 2017"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "acquired",
+  "end": "intellinet consulting",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 7 năm 2018, FPT mua 90% cổ phần của Intellinet Consulting (Intellinet), một trong những công ty tư vấn công nghệ có tốc độ tăng trưởng nhanh nhất tại Mỹ.",
+   "date": "Tháng 7 năm 2018",
+   "value": "90% cổ phần"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "intellinet consulting",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 7 năm 2018, FPT mua 90% cổ phần của Intellinet Consulting (Intellinet), một trong những công ty tư vấn công nghệ có tốc độ tăng trưởng nhanh nhất tại Mỹ.",
+   "share_pct": "90",
+   "since": "Tháng 7 năm 2018"
+  }
+ },
+ {
+  "start": "intellinet consulting",
+  "type": "located_in",
+  "end": "mỹ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 7 năm 2018, FPT mua 90% cổ phần của Intellinet Consulting (Intellinet), một trong những công ty tư vấn công nghệ có tốc độ tăng trưởng nhanh nhất tại Mỹ."
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 3 năm 2019, FPT đã bổ nhiệm ông Nguyễn Văn Khoa - Phó Tổng Giám đốc FPT kiêm Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT - đảm trách vị trí Tổng Giám đốc FPT, thay thế ông Bùi Quang Ngọc hết nhiệm kỳ.",
+   "title": "Phó Tổng Giám đốc FPT",
+   "since": "Tháng 3 năm 2019"
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "holds_position",
+  "end": "hệ thống thông tin fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 3 năm 2019, FPT đã bổ nhiệm ông Nguyễn Văn Khoa - Phó Tổng Giám đốc FPT kiêm Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT - đảm trách vị trí Tổng Giám đốc FPT, thay thế ông Bùi Quang Ngọc hết nhiệm kỳ.",
+   "title": "Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT",
+   "since": "Tháng 3 năm 2019"
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 3 năm 2019, FPT đã bổ nhiệm ông Nguyễn Văn Khoa - Phó Tổng Giám đốc FPT kiêm Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT - đảm trách vị trí Tổng Giám đốc FPT, thay thế ông Bùi Quang Ngọc hết nhiệm kỳ.",
+   "title": "Tổng Giám đốc FPT",
+   "since": "Tháng 3 năm 2019"
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 3 năm 2019, FPT đã bổ nhiệm ông Nguyễn Văn Khoa - Phó Tổng Giám đốc FPT kiêm Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT - đảm trách vị trí Tổng Giám đốc FPT, thay thế ông Bùi Quang Ngọc hết nhiệm kỳ.",
+   "title": "Tổng Giám đốc FPT",
+   "until": "Tháng 3 năm 2019"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "partner_of",
+  "end": "mila",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 6 năm 2020, FPT ký kết thỏa thuận hợp tác chiến lược với Viện nghiên cứu trí tuệ nhân tạo hàng đầu thế giới Mila, mở ra cơ hội cọ xát, nâng cao năng lực công nghệ cho cộng đồng công nghệ trẻ của Việt Nam.",
+   "scope": "hợp tác chiến lược",
+   "since": "Tháng 6 năm 2020"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "base vn",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 5 năm 2021, FPT đầu tư chiến lược vào nền tảng quản trị doanh nghiệp số 1 Việt Nam - Base.vn thúc đẩy chuyển đổi số doanh nghiệp SMEs.",
+   "date": "Tháng 5 năm 2021"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "acquired",
+  "end": "intertec international",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 7 năm 2021, FPT mua công ty Intertec International - doanh nghiệp cung cấp dịch vụ công nghệ thông tin có hơn 20 năm kinh nghiệm ở châu Mỹ Latinh.",
+   "date": "Tháng 7 năm 2021"
+  }
+ },
+ {
+  "start": "intertec international",
+  "type": "located_in",
+  "end": "châu mỹ latinh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 7 năm 2021, FPT mua công ty Intertec International - doanh nghiệp cung cấp dịch vụ công nghệ thông tin có hơn 20 năm kinh nghiệm ở châu Mỹ Latinh."
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 năm 2021, ông Trương Gia Bình, Chủ tịch Hội đồng Quản trị Tập đoàn FPT đã khởi xướng ý tưởng xây dựng một ngôi trường dành cho các em nhỏ mất cha, mẹ do dịch COVID-19.",
+   "missing_required": [
+    "title"
+   ]
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 9 năm 2021, ông Trương Gia Bình, Chủ tịch Hội đồng Quản trị Tập đoàn FPT đã khởi xướng ý tưởng xây dựng một ngôi trường dành cho các em nhỏ mất cha, mẹ do dịch COVID-19.",
+   "title": "Chủ tịch Hội đồng Quản trị"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "develops",
+  "end": "tổ hợp giáo dục fpt unischool hà nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 5 năm 2022, FPT tổ chức khởi công xây dựng Tổ hợp giáo dục FPT UniSchool Hà Nam - cơ sở tập trung đào tạo các cấp học từ phổ thông đến cao đẳng với quy mô đào tạo 10.000 người theo học, nâng tổng số cơ sở đào tạo tại 14 tỉnh, thành phố."
+  }
+ },
+ {
+  "start": "tổ hợp giáo dục fpt unischool hà nam",
+  "type": "located_in",
+  "end": "hà nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 5 năm 2022, FPT tổ chức khởi công xây dựng Tổ hợp giáo dục FPT UniSchool Hà Nam - cơ sở tập trung đào tạo các cấp học từ phổ thông đến cao đẳng với quy mô đào tạo 10.000 người theo học, nâng tổng số cơ sở đào tạo tại 14 tỉnh, thành phố."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "new york",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bằng việc mở thêm văn phòng thứ hai tại New York vào tháng 5 năm 2022 và khai trương văn phòng đại diện đầu tiên ở Bắc Âu tại Copenhagen, Đan Mạch vào tháng 9 năm 2022, FPT đã tăng cường sự hiện diện tại 27 quốc gia trên thế giới."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "copenhagen",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bằng việc mở thêm văn phòng thứ hai tại New York vào tháng 5 năm 2022 và khai trương văn phòng đại diện đầu tiên ở Bắc Âu tại Copenhagen, Đan Mạch vào tháng 9 năm 2022, FPT đã tăng cường sự hiện diện tại 27 quốc gia trên thế giới."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "đan mạch",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bằng việc mở thêm văn phòng thứ hai tại New York vào tháng 5 năm 2022 và khai trương văn phòng đại diện đầu tiên ở Bắc Âu tại Copenhagen, Đan Mạch vào tháng 9 năm 2022, FPT đã tăng cường sự hiện diện tại 27 quốc gia trên thế giới."
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 năm 2022, Phó Thủ tướng Chính phủ Singapore Heng Swee Keat thăm FPT Software (Công ty thành viên của Tập đoàn FPT), đẩy mạnh hoạt động liên kết, hợp tác giữa các doanh nghiệp khu vực tư nhân giữa Việt Nam và Singapore."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "lts inc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 10 năm 2022,  FPT trở Thành Cổ Đông Chiến Lược Của LTS, Inc."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "intertec international",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2023, FPT tiến hành 04 thương vụ M&A và đầu tư chiến lược vào các công ty: Intertec International (Mỹ), Cardinal Peak (Bắc Mỹ), AOSIS (Pháp), Landing AI (Mỹ);"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "cardinal peak",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2023, FPT tiến hành 04 thương vụ M&A và đầu tư chiến lược vào các công ty: Intertec International (Mỹ), Cardinal Peak (Bắc Mỹ), AOSIS (Pháp), Landing AI (Mỹ);"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "aosis",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2023, FPT tiến hành 04 thương vụ M&A và đầu tư chiến lược vào các công ty: Intertec International (Mỹ), Cardinal Peak (Bắc Mỹ), AOSIS (Pháp), Landing AI (Mỹ);"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "invests_in",
+  "end": "landing ai",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2023, FPT tiến hành 04 thương vụ M&A và đầu tư chiến lược vào các công ty: Intertec International (Mỹ), Cardinal Peak (Bắc Mỹ), AOSIS (Pháp), Landing AI (Mỹ);"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "partner_of",
+  "end": "silvaco",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khai mở loạt cơ hội hợp tác quốc tế trong ngành bán dẫn với các tập đoàn công nghệ lớn của Mỹ: Silvaco và TreSemi, đồng thời nhận đơn đặt hàng 70 triệu đơn vị chíp bán dẫn.",
+   "scope": "hợp tác quốc tế trong ngành bán dẫn"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "partner_of",
+  "end": "tresemi",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khai mở loạt cơ hội hợp tác quốc tế trong ngành bán dẫn với các tập đoàn công nghệ lớn của Mỹ: Silvaco và TreSemi, đồng thời nhận đơn đặt hàng 70 triệu đơn vị chíp bán dẫn.",
+   "scope": "hợp tác quốc tế trong ngành bán dẫn"
+  }
+ },
+ {
+  "start": "fpt automotive",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 12 năm 2023, FPT thành lập FPT Automotive – Công ty chuyên về dịch vụ và sản phẩm phần mềm cho ngành công nghiệp ô tô."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Công ty đặt trụ sở chính tại Tòa nhà FPT, số 10 Phố Phạm Văn Bạch, Phuờng Cầu Giấy, Thành phố Hà Nội, với 7 công ty thành viên và 3 công ty liên kết."
+  }
+ },
+ {
+  "start": "fpt is",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty TNHH FPT IS (FPT IS)"
+  }
+ },
+ {
+  "start": "fpt online",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty Cổ phần Dịch vụ Trực tuyến FPT (FPT Online)"
+  }
+ },
+ {
+  "start": "giáo dục fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty TNHH Giáo dục FPT (FPT Education):"
+  }
+ },
+ {
+  "start": "fpt investment",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty TNHH Đầu tư FPT (FPT Investment)"
+  }
+ },
+ {
+  "start": "fpt smart cloud",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty TNHH FPT Smart Cloud (FPT Smart Cloud)"
+  }
+ },
+ {
+  "start": "fpt digital",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty TNHH FPT Digital (FPT Digital)"
+  }
+ },
+ {
+  "start": "fpt school",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT School, Hệ thống giáo dục phổ thông của FPT"
+  }
+ },
+ {
+  "start": "fpt university",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT University, Hệ thống giáo dục đại học của FPT"
+  }
+ },
+ {
+  "start": "nhà thuốc long châu",
+  "type": "brand_of",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhà thuốc Long Châu, thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT."
+  }
+ },
+ {
+  "start": "bán lẻ kỹ thuật số fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà thuốc Long Châu, thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT."
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "brand_of",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT Shop, thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT."
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Gia Bình, thành viên sáng lập, Chủ tịch HĐQT FPT, nguyên Tổng giám đốc FPT",
+   "title": "Chủ tịch HĐQT"
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Gia Bình, thành viên sáng lập, Chủ tịch HĐQT FPT, nguyên Tổng giám đốc FPT",
+   "title": "Tổng giám đốc"
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bùi Quang Ngọc, thành viên sáng lập, Phó Chủ tịch HĐQT FPT, nguyên Tổng giám đốc FPT",
+   "title": "Phó Chủ tịch HĐQT"
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bùi Quang Ngọc, thành viên sáng lập, Phó Chủ tịch HĐQT FPT, nguyên Tổng giám đốc FPT",
+   "title": "Tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Thành Nam, thành viên sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Software",
+   "title": "Tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Thành Nam, thành viên sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Software",
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "đỗ cao bảo",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đỗ Cao Bảo, thành viên sáng lập, Ủy viên HĐQT FPT, nguyên Phó Tổng giám đốc FPT, nguyên Chủ tịch FPT IS",
+   "title": "Ủy viên HĐQT"
+  }
+ },
+ {
+  "start": "đỗ cao bảo",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đỗ Cao Bảo, thành viên sáng lập, Ủy viên HĐQT FPT, nguyên Phó Tổng giám đốc FPT, nguyên Chủ tịch FPT IS",
+   "title": "Phó Tổng giám đốc"
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Đình Anh, thành viên hội đồng sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Telecom",
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom",
+   "title": "Ủy viên HĐQT"
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom",
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom",
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Văn Khoa, Tổng giám đốc FPT",
+   "title": "Tổng giám đốc"
+  }
+ },
+ {
+  "start": "đinh tiến dũng",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đinh Tiến Dũng, nghệ sĩ, diễn viên hài, nổi tiếng với vai Giáo sư Cù Trọng Xoay, Trưởng ban Văn hóa Tinh thần FPT",
+   "title": "Trưởng ban Văn hóa Tinh thần"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "trương gia bình",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Gia Bình, thành viên sáng lập, Chủ tịch HĐQT FPT, nguyên Tổng giám đốc FPT"
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "đỗ cao bảo",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đỗ Cao Bảo, thành viên sáng lập, Ủy viên HĐQT FPT, nguyên Phó Tổng giám đốc FPT, nguyên Chủ tịch FPT IS"
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "member_of",
+  "end": "hội đồng sáng lập",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Đình Anh, thành viên hội đồng sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Telecom",
+   "role": "thành viên hội đồng sáng lập"
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "member_of",
+  "end": "hội đồng sáng lập",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom",
+   "role": "thành viên hội đồng sáng lập"
+  }
+ },
+ {
+  "start": "trương quý hải",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Quý Hải, nhạc sĩ nổi tiếng với bài Hà Nội vắng những cơn mưa, nguyên chánh văn phòng đoàn thể FPT",
+   "title": "chánh văn phòng đoàn thể"
+  }
+ },
+ {
+  "start": "mai thu huyền",
+  "type": "holds_position",
+  "end": "fpt media",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Mai Thu Huyền, người mẫu, diễn viên, nổi tiếng với vai Trúc trong bộ phim truyền hình Những ngọn nến trong đêm, nguyên Tổng giám đốc FPT Media",
+   "title": "Tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn ngọc kiều duy",
+  "type": "member_of",
+  "end": "đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Ngọc Kiều Duy, Hoa hậu quốc gia Việt Nam 2024, sinh viên Đại học FPT",
+   "role": "sinh viên"
+  }
+ }
+]

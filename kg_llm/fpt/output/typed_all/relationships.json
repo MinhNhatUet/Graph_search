@@ -1,0 +1,1387 @@
+[
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trụ sở chính: Hà Nội",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Quốc gia: Việt Nam",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty/đơn vị trực thuộc: Trường Đại học FPT, Sendo.vn",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 8 tháng 9 năm 2006, Thủ tướng Chính phủ Việt Nam ký quyết định thành lập trường Đại học FPT trực thuộc Công ty FPT.",
+   "articles": [
+    "fpt_corp",
+    "fpt_education"
+   ],
+   "date": "2006"
+  }
+ },
+ {
+  "start": "lê trường tùng",
+  "type": "holds_position",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiệu trưởng của trường là Tiến sĩ Lê Trường Tùng, còn Chủ tịch Hội đồng Quản trị là Phó giáo sư, Tiến sĩ Trương Gia Bình.",
+   "title": "Hiệu trưởng",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiệu trưởng của trường là Tiến sĩ Lê Trường Tùng, còn Chủ tịch Hội đồng Quản trị là Phó giáo sư, Tiến sĩ Trương Gia Bình.",
+   "title": "Chủ tịch Hội đồng Quản trị",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "texas pacific group",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 24 tháng 10 năm 2006, FPT đã công bố quyết định phát hành thêm cổ phiếu cho hai nhà đầu tư chiến lược là Quỹ đầu tư Texas Pacific Group (TPG) và Intel Capital.",
+   "amount": "36,5 triệu USD",
+   "date": "Ngày 24 tháng 10 năm 2006",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "intel capital",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 24 tháng 10 năm 2006, FPT đã công bố quyết định phát hành thêm cổ phiếu cho hai nhà đầu tư chiến lược là Quỹ đầu tư Texas Pacific Group (TPG) và Intel Capital.",
+   "amount": "36,5 triệu USD",
+   "date": "Ngày 24 tháng 10 năm 2006",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "tpg ventures",
+  "type": "invests_in",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT nhận được một khoản đầu tư là 36,5 triệu USD thông qua quỹ đầu tư TPG Ventures và Intel Capital.",
+   "amount": "36,5 triệu USD",
+   "date": "Ngày 24 tháng 10 năm 2006",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "partner_of",
+  "end": "microsoft",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 18 tháng 11 năm 2006, Tập đoàn Microsoft và công ty FPT ký thoả thuận liên minh chiến lược.",
+   "scope": "liên minh chiến lược",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương gia bình",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 24 tháng 12 năm 2008, Công ty FPT công bố quyết định bổ nhiệm Tổng Giám đốc mới là ông Nguyễn Thành Nam thay ông Trương Gia Bình.",
+   "title": "Tổng giám đốc",
+   "until": "Ngày 24 tháng 12 năm 2008",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "phần mềm fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Nam là thành viên sáng lập Công ty FPT, Chủ tịch HĐQT của Công ty Phần mềm FPT (FSOFT).",
+   "title": "Chủ tịch HĐQT",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "bùi quang ngọc",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 31 tháng 7 năm 2013, Hội đồng Quản trị Công ty FPT FPT đã thông qua nghị quyết bổ nhiệm ông Bùi Quang Ngọc, Tiến sĩ về cơ sở dữ liệu, làm Tổng Giám đốc FPT thay thế ông Trương Đình Anh.",
+   "title": "Tổng giám đốc",
+   "since": "Ngày 31 tháng 7 năm 2013",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "bán lẻ fpt",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 1 tháng 1 năm 2007, FPT thành lập Công ty TNHH Bán lẻ FPT với mô hình Công ty TNHH một thành viên.",
+   "date": "Ngày 1 tháng 1 năm 2007",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "nguyễn thành nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Nam là thành viên sáng lập Công ty FPT, Chủ tịch HĐQT của Công ty Phần mềm FPT (FSOFT).",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "founded_by",
+  "end": "bùi quang ngọc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Ngọc là một trong các thành viên sáng lập và hiện là Phó Chủ tịch Hội đồng Quản trị FPT.",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 8 năm 2017, FPT chuyển nhượng 30% vốn tại Công ty Cổ phần Bán lẻ kỹ thuật số FPT (FPT Retail) cho Vina Capital và Dragon Capital, giảm tỷ lệ sở hữu của Công ty tại FPT Retail xuống còn 55%.",
+   "share_pct": "55%",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "synnex",
+  "type": "owns",
+  "end": "thương mại fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 năm 2017, FPT chuyển nhượng 47% vốn tại Công ty Cổ phần Thương mại FPT (FPT Trading) cho Tập đoàn Synnex (Đài Loan), giảm tỷ lệ sở hữu của Công ty tại FPT Retail xuống còn 48%.",
+   "share_pct": "47%",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 năm 2017, FPT chuyển nhượng 47% vốn tại Công ty Cổ phần Thương mại FPT (FPT Trading) cho Tập đoàn Synnex (Đài Loan), giảm tỷ lệ sở hữu của Công ty tại FPT Retail xuống còn 48%.",
+   "share_pct": "48%",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 3 năm 2019, FPT đã bổ nhiệm ông Nguyễn Văn Khoa - Phó Tổng Giám đốc FPT kiêm Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT - đảm trách vị trí Tổng Giám đốc FPT, thay thế ông Bùi Quang Ngọc hết nhiệm kỳ.",
+   "title": "Tổng giám đốc",
+   "since": "Tháng 3 năm 2019",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn văn khoa",
+  "type": "holds_position",
+  "end": "hệ thống thông tin fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 3 năm 2019, FPT đã bổ nhiệm ông Nguyễn Văn Khoa - Phó Tổng Giám đốc FPT kiêm Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT - đảm trách vị trí Tổng Giám đốc FPT, thay thế ông Bùi Quang Ngọc hết nhiệm kỳ.",
+   "title": "Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "partner_of",
+  "end": "mila",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 6 năm 2020, FPT ký kết thỏa thuận hợp tác chiến lược với Viện nghiên cứu trí tuệ nhân tạo hàng đầu thế giới Mila, mở ra cơ hội cọ xát, nâng cao năng lực công nghệ cho cộng đồng công nghệ trẻ của Việt Nam.",
+   "scope": "hợp tác chiến lược",
+   "since": "Tháng 6 năm 2020",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 9 năm 2022, Phó Thủ tướng Chính phủ Singapore Heng Swee Keat thăm FPT Software (Công ty thành viên của Tập đoàn FPT), đẩy mạnh hoạt động liên kết, hợp tác giữa các doanh nghiệp khu vực tư nhân giữa Việt Nam và Singapore.",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt automotive",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 12 năm 2023, FPT thành lập FPT Automotive – Công ty chuyên về dịch vụ và sản phẩm phần mềm cho ngành công nghiệp ô tô.",
+   "date": "Tháng 12 năm 2023",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt is",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "7 Công ty thành viên: Công ty TNHH Phần mềm FPT (FPT Software): Công ty TNHH FPT IS (FPT IS) Công ty Cổ phần Dịch vụ Trực tuyến FPT (FPT Online) Công ty TNHH Giáo dục FPT (FPT Education): FPT School, Hệ thống giáo dục phổ thông của FPT FPT University, Hệ thống giáo dục đại học của FPT Công ty TNHH Đ",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt smart cloud",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "7 Công ty thành viên: Công ty TNHH Phần mềm FPT (FPT Software): Công ty TNHH FPT IS (FPT IS) Công ty Cổ phần Dịch vụ Trực tuyến FPT (FPT Online) Công ty TNHH Giáo dục FPT (FPT Education): FPT School, Hệ thống giáo dục phổ thông của FPT FPT University, Hệ thống giáo dục đại học của FPT Công ty TNHH Đ",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "fpt digital",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "7 Công ty thành viên: Công ty TNHH Phần mềm FPT (FPT Software): Công ty TNHH FPT IS (FPT IS) Công ty Cổ phần Dịch vụ Trực tuyến FPT (FPT Online) Công ty TNHH Giáo dục FPT (FPT Education): FPT School, Hệ thống giáo dục phổ thông của FPT FPT University, Hệ thống giáo dục đại học của FPT Công ty TNHH Đ",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "bán lẻ kỹ thuật số fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Nhà thuốc Long Châu, thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT.",
+   "articles": [
+    "fpt_corp",
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Thành Nam, thành viên sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Software",
+   "title": "Tổng giám đốc",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn thành nam",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Thành Nam, thành viên sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Software",
+   "title": "Chủ tịch",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "đỗ cao bảo",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đỗ Cao Bảo, thành viên sáng lập, Ủy viên HĐQT FPT, nguyên Phó Tổng giám đốc FPT, nguyên Chủ tịch FPT IS",
+   "title": "Phó Tổng giám đốc",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "đỗ cao bảo",
+  "type": "holds_position",
+  "end": "fpt is",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đỗ Cao Bảo, thành viên sáng lập, Ủy viên HĐQT FPT, nguyên Phó Tổng giám đốc FPT, nguyên Chủ tịch FPT IS",
+   "title": "Chủ tịch",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Đình Anh, thành viên hội đồng sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Telecom",
+   "title": "Tổng giám đốc",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "trương đình anh",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Đình Anh, thành viên hội đồng sáng lập, nguyên Tổng giám đốc FPT, nguyên Chủ tịch FPT Telecom",
+   "title": "Chủ tịch",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom",
+   "title": "Ủy viên HĐQT",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom",
+   "title": "Chủ tịch",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "hoàng nam tiến",
+  "type": "holds_position",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom",
+   "title": "Chủ tịch",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "đinh tiến dũng",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đinh Tiến Dũng, nghệ sĩ, diễn viên hài, nổi tiếng với vai Giáo sư Cù Trọng Xoay, Trưởng ban Văn hóa Tinh thần FPT",
+   "title": "Trưởng ban Văn hóa Tinh thần",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "mai thu huyền",
+  "type": "holds_position",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Quý Hải, nhạc sĩ nổi tiếng với bài Hà Nội vắng những cơn mưa, nguyên chánh văn phòng đoàn thể FPT Mai Thu Huyền, người mẫu, diễn viên, nổi tiếng với vai Trúc trong bộ phim truyền hình Những ngọn nến trong đêm, nguyên Tổng giám đốc FPT Media Nguyễn Ngọc Kiều Duy, Hoa hậu quốc gia Việt Nam 2024",
+   "title": "chánh văn phòng đoàn thể FPT",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn ngọc kiều duy",
+  "type": "holds_position",
+  "end": "fpt media",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Quý Hải, nhạc sĩ nổi tiếng với bài Hà Nội vắng những cơn mưa, nguyên chánh văn phòng đoàn thể FPT Mai Thu Huyền, người mẫu, diễn viên, nổi tiếng với vai Trúc trong bộ phim truyền hình Những ngọn nến trong đêm, nguyên Tổng giám đốc FPT Media Nguyễn Ngọc Kiều Duy, Hoa hậu quốc gia Việt Nam 2024",
+   "title": "Tổng giám đốc FPT Media",
+   "former": "true",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn ngọc kiều duy",
+  "type": "member_of",
+  "end": "đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Quý Hải, nhạc sĩ nổi tiếng với bài Hà Nội vắng những cơn mưa, nguyên chánh văn phòng đoàn thể FPT Mai Thu Huyền, người mẫu, diễn viên, nổi tiếng với vai Trúc trong bộ phim truyền hình Những ngọn nến trong đêm, nguyên Tổng giám đốc FPT Media Nguyễn Ngọc Kiều Duy, Hoa hậu quốc gia Việt Nam 2024",
+   "role": "sinh viên",
+   "articles": [
+    "fpt_corp"
+   ]
+  }
+ },
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam.",
+   "articles": [
+    "fpt_education"
+   ]
+  }
+ },
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam.",
+   "articles": [
+    "fpt_education"
+   ]
+  }
+ },
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "partner_of",
+  "end": "đại học greenwich",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đầu tiên là liên kết với Đại học Greenwich (Anh Quốc) mở chương trình FPT Greenwich (nay là Greenwich Việt Nam) đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Greenwich (Anh Quốc) cấp.",
+   "scope": "mở chương trình FPT Greenwich tại Việt Nam",
+   "articles": [
+    "fpt_education"
+   ]
+  }
+ },
+ {
+  "start": "trường phổ thông liên cấp fpt vinh",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2026, FPT khánh thành trường phổ thông liên cấp FPT Vinh tại Nghệ An, với quy mô khoảng 2.800 học sinh.",
+   "articles": [
+    "fpt_education"
+   ]
+  }
+ },
+ {
+  "start": "trường phổ thông liên cấp fpt vinh",
+  "type": "located_in",
+  "end": "nghệ an",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2026, FPT khánh thành trường phổ thông liên cấp FPT Vinh tại Nghệ An, với quy mô khoảng 2.800 học sinh.",
+   "articles": [
+    "fpt_education"
+   ]
+  }
+ },
+ {
+  "start": "cdio",
+  "type": "member_of",
+  "end": "hiệp hội cdio thế giới",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "CDIO: 2017: Trở thành thành viên chính thức của Hiệp hội CDIO thế giới.",
+   "role": "thành viên chính thức",
+   "since": "2017",
+   "articles": [
+    "fpt_education"
+   ]
+  }
+ },
+ {
+  "start": "bán lẻ kỹ thuật số fpt",
+  "type": "acquired",
+  "end": "nhà thuốc long châu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2017, Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail) mua lại chuỗi Long Châu khi hệ thống có 4 nhà thuốc tại Thành phố Hồ Chí Minh.",
+   "date": "2017",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "dược phẩm fpt long châu",
+  "type": "founded_by",
+  "end": "bán lẻ kỹ thuật số fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2018, FPT Retail thành lập Công ty Cổ phần Dược phẩm FPT Long Châu (FPT Pharma) với vốn điều lệ ban đầu 100 tỷ đồng, trong đó FPT Retail nắm 75%.",
+   "date": "2018",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "bán lẻ kỹ thuật số fpt",
+  "type": "owns",
+  "end": "dược phẩm fpt long châu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2018, FPT Retail thành lập Công ty Cổ phần Dược phẩm FPT Long Châu (FPT Pharma) với vốn điều lệ ban đầu 100 tỷ đồng, trong đó FPT Retail nắm 75%.",
+   "share_pct": "75%",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhà thuốc Long Châu là thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT, hệ thống Nhà thuốc Long Châu là một trong những chuỗi bán lẻ dược phẩm tại Việt Nam.",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "creador",
+  "type": "owns",
+  "end": "dược phẩm fpt long châu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 4 năm 2025, FPT Retail công bố đã hoàn tất bán 10% cổ phần tại Công ty Cổ phần Dược phẩm FPT Long Châu cho quỹ đầu tư Creador (Malaysia).",
+   "share_pct": "10%",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nguyễn bạch điệp",
+  "type": "holds_position",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bà Nguyễn Bạch Điệp là Chủ tịch Hội đồng Quản trị FPT Retail kiêm Tổng giám đốc hệ thống nhà thuốc và trung tâm tiêm chủng Long Châu.",
+   "title": "Chủ tịch Hội đồng Quản trị FPT Retail",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "hoàng trung kiên",
+  "type": "holds_position",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Hoàng Trung Kiên là Tổng giám đốc FPT Retail.",
+   "title": "Tổng giám đốc FPT Retail",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu 673",
+  "type": "located_in",
+  "end": "đắk lắk",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "31/8/2022, Trung tâm kiểm nghiệm Thuốc, Mỹ phẩm, Thực phẩm Đắk Lắk có báo cáo về kết quả kiểm nghiệm sản phẩm Nước muối Vĩnh Phúc lấy mẫu tại Công ty CP Dược phẩm FPT Long Châu – Nhà thuốc Long Châu 673 (Đắk Lắk) không đáp ứng yêu cầu chất lượng về giới hạn vi sinh vật trong mỹ phẩm nên sản phẩm này",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu 629",
+  "type": "located_in",
+  "end": "lâm đồng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "10/2022 Nhà thuốc Long Châu 629 tại Lâm Đồng Thanh tra Sở Y Tế quyết định xử phạt số tiền 12 triệu do người phụ trách chuyên môn của sơ sở bán lẻ thuốc vắng mặt trong thời gian hoạt động của cơ sở dược mà không thực hiện việc ủy quyền theo quy định của pháp luật, thêm vào đó, cơ sở đã niêm yết giá b",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu 396",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "22/9/2022 Nhà thuốc Long Châu 396 bị Sở y tế Hà Nội ra quyết định xử phạt hành chính 34 triệu đồng vì bán thuốc kê đơn khi không có đơn thuốc và niêm yết giá thuốc không đầy đủ theo quy định.",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhà thuốc Long Châu (244 phố Minh Khai, phường Minh Khai, quân Hai Bà Trưng, Hà Nội) cũng bị Thanh tra Sở Y tế Hà Nội xử phạt vì bán thuốc kháng sinh, thuốc kê đơn mà không có đơn của bác sĩ",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc số 870",
+  "type": "branch_of",
+  "end": "dược phẩm fpt long châu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "24/10/2022 Nhà thuốc số 870 thuộc Công ty Cổ phần Dược phẩm FPT Long Châu tại Sơn La bị lực lượng Quản lý thị trường tỉnh Sơn La xử phạt 19 triệu đồng vì vi phạm niêm yết giá bán lẻ.",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc số 870",
+  "type": "located_in",
+  "end": "sơn la",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "24/10/2022 Nhà thuốc số 870 thuộc Công ty Cổ phần Dược phẩm FPT Long Châu tại Sơn La bị lực lượng Quản lý thị trường tỉnh Sơn La xử phạt 19 triệu đồng vì vi phạm niêm yết giá bán lẻ.",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "nhà thuốc long châu 632",
+  "type": "located_in",
+  "end": "khánh hòa",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "1/2023 Cục Quản lý Dược - Bộ Y tế có kết luận thanh tra về nhiều sai phạm của Nhà thuốc Long Châu 632 tại Khánh Hòa về quy trình thao tác sơ sài, chưa có quy trình sắp xếp trình bày, quy trình vệ sinh nhà thuốc, Quy trình theo dõi phản ứng có hại của thuốc (ADR), sai lệch thông tin về số lượng, khôn",
+   "articles": [
+    "fpt_long_chau"
+   ]
+  }
+ },
+ {
+  "start": "viễn thông fpt",
+  "type": "owns",
+  "end": "fpt play",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển.",
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "viễn thông fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển.",
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "tiktok",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2022 Ngày 5 tháng 7, FPT Play chính thức ký kết biên bản ghi nhớ đối tác chiến lược cùng TikTok, đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam.",
+   "scope": "đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam",
+   "unverified_attrs": [
+    "since"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "vpf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Cuối năm, FPT Play và VPF phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League.",
+   "scope": "phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League",
+   "unverified_attrs": [
+    "since"
+   ],
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 10 tháng 7, FPT Play ký biên bản hợp tác chiến lược với Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH) nhằm đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục.",
+   "since": "Ngày 10 tháng 7",
+   "scope": "đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục",
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "tcl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Từ năm 2019, FPT Play phối hợp cùng TCL đồng thực hiện chương trình \"Rạp phim trường em\" hướng đến đối tượng học sinh vùng sâu, vùng xa khu vực miền Trung Việt Nam.",
+   "scope": "đồng thực hiện chương trình \"Rạp phim trường em\" hướng đến đối tượng học sinh vùng sâu, vùng xa khu vực miền Trung Việt Nam",
+   "since": "2019",
+   "articles": [
+    "fpt_play"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (tiếng Anh: FPT Digital Retail Joint Stock Company), gọi tắt là FPT Retail được thành lập từ năm 2012 tại Việt Nam, là một thành viên của Tập đoàn FPT.",
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "owns",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt pharma",
+  "type": "subsidiary_of",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma.",
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT Shop là hệ thống bán lẻ đầu tiên ở Việt Nam được cấp chứng chỉ ISO 9001:2000 về quản lý chất lượng theo tiêu chuẩn quốc tế.",
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt pharma",
+  "type": "owns",
+  "end": "nhà thuốc long châu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Pharma (thành lập ngày 13/9/2018): sở hữu chuỗi Nhà thuốc Long Châu chuyên kinh doanh dược phẩm, dụng cụ y khoa, thực phẩm chức năng chính hãng.",
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "dược phẩm fpt long châu",
+  "type": "subsidiary_of",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "owns",
+  "end": "dược phẩm fpt long châu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+   "share_pct": "75%",
+   "articles": [
+    "fpt_retail"
+   ]
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "subsidiary_of",
+  "end": "fpt corporation",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam.",
+   "articles": [
+    "fpt_software"
+   ]
+  }
+ },
+ {
+  "start": "fpt university",
+  "type": "founded_by",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In 2006, it created a school for programming called FPT University that grew to 16,000 students by 2017.",
+   "date": "2006",
+   "articles": [
+    "fpt_software"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty Cổ phần Viễn thông FPT (FPT Telecom) là công ty thành viên của Công ty Cổ phần FPT (FPT Corporation), được thành lập năm 1997.",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty/đơn vị trực thuộc: Trường Đại học FPT, Sendo.vn",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trụ sở chính: Hà Nội",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT Telecom hoạt động trong lĩnh vực viễn thông và dịch vụ Internet tại Việt Nam.",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ.",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "tp hcm",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ.",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "đà nẵng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ.",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "trí tuệ việt nam",
+  "type": "located_in",
+  "end": "cần thơ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhiệm vụ ban đầu của FOX là nghiên cứu và phát triển mạng Intranet-WAN \"Trí tuệ Việt Nam\" tại 4 điểm: Hà Nội, TP.HCM, Đà Nẵng và Cần Thơ.",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "monomax",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 12/2025: Ngày 8/12/2025, FPT Telecom công bố bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam với thời hạn từ 1/1/2026 đến hết mùa giải 2030/31, hợp tác với Jasmine International và Monomax.",
+   "scope": "bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "owns",
+  "end": "asia america gateway",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty đang sở hữu cổ phần và quyền sử dụng dung lượng trên các tuyến cáp quang biển quốc tế như: Asia-America Gateway (AAG)",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "opennet",
+  "type": "subsidiary_of",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Campuchia: FPT Telecom hoạt động thông qua công ty con OpenNet từ năm 2012, trở thành một trong những Nhà cung cấp dịch vụ Internet (ISP lớn nhất) tại Campuchia.",
+   "since": "2012",
+   "articles": [
+    "fpt_telecom"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trường Đại học FPT là một trường đại học tư thục tại Việt Nam, được thành lập theo Quyết định số 208/2006/QĐ-TTg của Thủ tướng Chính phủ.",
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trường do Tập đoàn FPT đầu tư 100% vốn, trở thành trường đại học đầu tiên do doanh nghiệp thành lập tại Việt Nam.",
+   "share_pct": "100%",
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "partner_of",
+  "end": "giáo dục sengsavanh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2018, Trường Đại học FPT hợp tác với Tập đoàn Giáo dục Sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử.",
+   "scope": "triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử",
+   "since": "2018",
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "phân hiệu trường đại học fpt tại tỉnh gia lai",
+  "type": "located_in",
+  "end": "gia lai",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai • Khu đô thị mới An Phú Thịnh, phường Quy Nhơn Đông, tỉnh Gia Lai.",
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt edu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA).",
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "member_of",
+  "end": "mạng lưới các trường đại học đông nam á",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA).",
+   "role": "thành viên liên kết (Associate Member)",
+   "since": "25/03/2018",
+   "articles": [
+    "fpt_university"
+   ]
+  }
+ }
+]

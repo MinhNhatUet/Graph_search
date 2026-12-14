@@ -1,0 +1,164 @@
+{
+  "entities": [
+    "Sendo.vn",
+    "Tiki.vn",
+    "nền tảng thương mại trực tuyến",
+    "sáp nhập tiềm năng giữa Sendo và Tiki.vn",
+    "2012",
+    "7 July 2014",
+    "thương mại điện tử",
+    "2017",
+    "$US 469,500",
+    "FPT Corporation",
+    "VNG Corporation",
+    "February 2020",
+    "thị trường trực tuyến",
+    "Thành phố Hồ Chí Minh",
+    "cửa hàng trực tuyến",
+    "123mua.vn",
+    "Việt Nam",
+    "Sen Do Joint Stock Company",
+    "May 2015",
+    "Internet",
+    "VND10 billion",
+    "123 Mua",
+    "Tập đoàn FPT"
+  ],
+  "edges": [
+    "được chuyển hướng toàn bộ lưu lượng sang",
+    "hoạt động trong ngành",
+    "được chuyển hướng vào năm",
+    "vẫn hoạt động như một website riêng vào",
+    "có website riêng",
+    "mua lại vào ngày",
+    "có tổ chức mẹ là",
+    "được đề cập vào",
+    "có loại hình",
+    "từ chối bình luận về khả năng sáp nhập với",
+    "là một",
+    "thuộc quốc gia",
+    "được thành lập năm",
+    "được mua lại từ",
+    "được mua lại với giá quy đổi",
+    "được mua lại với giá",
+    "mua lại",
+    "liên quan đến",
+    "là công ty con của",
+    "có trụ sở chính tại"
+  ],
+  "relations": [
+    [
+      "Sendo.vn",
+      "có trụ sở chính tại",
+      "Thành phố Hồ Chí Minh"
+    ],
+    [
+      "Sen Do Joint Stock Company",
+      "là công ty con của",
+      "FPT Corporation"
+    ],
+    [
+      "123 Mua",
+      "được mua lại với giá",
+      "VND10 billion"
+    ],
+    [
+      "123mua.vn",
+      "được chuyển hướng vào năm",
+      "2017"
+    ],
+    [
+      "Sen Do Joint Stock Company",
+      "là một",
+      "nền tảng thương mại trực tuyến"
+    ],
+    [
+      "Sendo.vn",
+      "được thành lập năm",
+      "2012"
+    ],
+    [
+      "Sendo.vn",
+      "có loại hình",
+      "thị trường trực tuyến"
+    ],
+    [
+      "sáp nhập tiềm năng giữa Sendo và Tiki.vn",
+      "được đề cập vào",
+      "February 2020"
+    ],
+    [
+      "sáp nhập tiềm năng giữa Sendo và Tiki.vn",
+      "liên quan đến",
+      "Tiki.vn"
+    ],
+    [
+      "Sendo.vn",
+      "thuộc quốc gia",
+      "Việt Nam"
+    ],
+    [
+      "Sen Do Joint Stock Company",
+      "mua lại vào ngày",
+      "7 July 2014"
+    ],
+    [
+      "123 Mua",
+      "được mua lại từ",
+      "VNG Corporation"
+    ],
+    [
+      "123mua.vn",
+      "được chuyển hướng toàn bộ lưu lượng sang",
+      "Sendo.vn"
+    ],
+    [
+      "Sendo.vn",
+      "từ chối bình luận về khả năng sáp nhập với",
+      "Tiki.vn"
+    ],
+    [
+      "123 Mua",
+      "vẫn hoạt động như một website riêng vào",
+      "May 2015"
+    ],
+    [
+      "Sendo.vn",
+      "hoạt động trong ngành",
+      "thương mại điện tử"
+    ],
+    [
+      "Sendo.vn",
+      "có tổ chức mẹ là",
+      "Tập đoàn FPT"
+    ],
+    [
+      "Sendo.vn",
+      "có loại hình",
+      "cửa hàng trực tuyến"
+    ],
+    [
+      "Sen Do Joint Stock Company",
+      "mua lại",
+      "123 Mua"
+    ],
+    [
+      "123 Mua",
+      "được mua lại với giá quy đổi",
+      "$US 469,500"
+    ],
+    [
+      "123 Mua",
+      "có website riêng",
+      "123mua.vn"
+    ],
+    [
+      "Tiki.vn",
+      "từ chối bình luận về khả năng sáp nhập với",
+      "Sendo.vn"
+    ]
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

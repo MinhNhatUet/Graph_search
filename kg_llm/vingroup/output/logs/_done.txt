@@ -1,0 +1,10 @@
+done vinfast 0
+done vingroup_en 0
+done vingroup 0
+done vinhomes 0
+done landmark_81 0
+done vincom_dong_khoi 0
+done vinhomes_times_city 0
+done vinhomes_ocean_park 0
+done vinuni 1
+done pham_nhat_vuong 1

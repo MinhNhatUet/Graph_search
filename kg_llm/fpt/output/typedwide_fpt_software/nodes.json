@@ -1,0 +1,56 @@
+[
+ {
+  "id": "fpt software",
+  "name": "FPT Software",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt corporation",
+  "name": "FPT Corporation",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hanoi",
+  "name": "Hanoi",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vietnam",
+  "name": "Vietnam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "france",
+  "name": "France",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "germany",
+  "name": "Germany",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "india",
+  "name": "India",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "costa rica",
+  "name": "Costa Rica",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt university",
+  "name": "FPT University",
+  "aliases": [],
+  "attrs": {}
+ }
+]

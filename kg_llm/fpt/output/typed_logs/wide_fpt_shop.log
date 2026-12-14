@@ -1,0 +1,22 @@
+{
+ "raw_relations": 10,
+ "edges": 5,
+ "nodes": 6,
+ "dropped": {
+  "type_signature_violation:Organization-brand_of-Organization": 1,
+  "entities_not_near_evidence": 2,
+  "name_not_in_text": 2
+ },
+ "by_type": {
+  "branch_of": 3,
+  "located_in": 2
+ },
+ "status": {
+  "accepted": 5
+ },
+ "tokens": {
+  "in": 14828,
+  "out": 1786,
+  "calls": 2
+ }
+}

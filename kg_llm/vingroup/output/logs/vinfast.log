@@ -1,0 +1,38 @@
+chunk 4/21 done (5 answers cached)
+chunk 3/21 done (6 answers cached)
+chunk 2/21 done (9 answers cached)
+chunk 1/21 done (11 answers cached)
+chunk 5/21 done (12 answers cached)
+chunk 6/21 done (13 answers cached)
+chunk 7/21 done (16 answers cached)
+chunk 11/21 done (19 answers cached)
+chunk 12/21 done (21 answers cached)
+chunk 8/21 done (22 answers cached)
+chunk 9/21 done (23 answers cached)
+chunk 10/21 done (27 answers cached)
+chunk 13/21 done (29 answers cached)
+chunk 14/21 done (30 answers cached)
+chunk 15/21 done (31 answers cached)
+Traceback (most recent call last):
+  File "/home/tts/Projects/Graph/build_graph_kggen_runnable/test_kg_gen_vingroup/typed_extract.py", line 248, in <module>
+  File "/home/tts/Projects/Graph/build_graph_kggen_runnable/test_kg_gen_vingroup/typed_extract.py", line 179, in main
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tts/Projects/Graph/build_graph_kggen_runnable/test_kg_gen_vingroup/typed_extract.py", line 173, in ask
+  File "/home/tts/Projects/Graph/build_graph_kggen_runnable/test_kg_gen_vingroup/typed_extract.py", line 47, in cached
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/tts/Projects/Graph/build_graph_kggen_runnable/test_kg_gen_vingroup/output/.llm_cache_vinfast.jsonl'

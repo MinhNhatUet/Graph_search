@@ -1,0 +1,22 @@
+{
+ "kg_38": "wrong_subject_or_relation",
+ "kg_39": "wrong_subject_or_relation",
+ "kg_46": "wrong_subject_or_relation",
+ "kg_75": "wrong_subject_or_relation",
+ "kg_77": "wrong_subject_or_relation",
+ "kg_18": "wrong_subject_or_relation",
+ "kg_8": "wrong_entity_type_or_level",
+ "kg_80": "wrong_entity_type_or_level",
+ "kg_81": "wrong_entity_type_or_level",
+ "kg_82": "wrong_entity_type_or_level",
+ "kg_83": "wrong_entity_type_or_level",
+ "kg_85": "wrong_entity_type_or_level",
+ "kg_57": "wrong_entity_type_or_level",
+ "kg_11": "duplicate_or_missing_former",
+ "kg_61": "linked_to_wrong_base_node",
+ "kg_62": "linked_to_wrong_base_node",
+ "kg_73": "duplicate_after_merge",
+ "kg_67": "duplicate_after_merge",
+ "kg_69": "duplicate_after_merge",
+ "kg_74": "duplicate_after_merge"
+}

@@ -1,0 +1,162 @@
+[
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trường do Tập đoàn FPT đầu tư 100% vốn, trở thành trường đại học đầu tiên do doanh nghiệp thành lập tại Việt Nam.",
+   "share_pct": "100%"
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "partner_of",
+  "end": "giáo dục sengsavanh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2018, Trường Đại học FPT hợp tác với Tập đoàn Giáo dục Sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử.",
+   "since": "2018",
+   "scope": "triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử"
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Từ ngày 15 tháng 9 năm 2015, đây là trụ sở chính của trường Đại học FPT."
+  }
+ },
+ {
+  "start": "phân hiệu trường đại học fpt tại thành phố đà nẵng",
+  "type": "branch_of",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng"
+  }
+ },
+ {
+  "start": "phân hiệu trường đại học fpt tại tỉnh gia lai",
+  "type": "branch_of",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai"
+  }
+ },
+ {
+  "start": "phân hiệu trường đại học fpt tại thành phố hồ chí minh",
+  "type": "branch_of",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh"
+  }
+ },
+ {
+  "start": "phân hiệu trường đại học fpt tại thành phố cần thơ",
+  "type": "branch_of",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ"
+  }
+ },
+ {
+  "start": "cơ sở viện quản trị và công nghệ fsb đà nẵng",
+  "type": "branch_of",
+  "end": "viện quản trị và công nghệ fsb",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đường D1 Khu công nghiệp An Đồn, Quận Sơn trà, TP Đà Nẵng (cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng)."
+  }
+ },
+ {
+  "start": "cơ sở viện quản trị và công nghệ fsb đà nẵng",
+  "type": "located_in",
+  "end": "đà nẵng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đường D1 Khu công nghiệp An Đồn, Quận Sơn trà, TP Đà Nẵng (cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng)."
+  }
+ },
+ {
+  "start": "cơ sở viện quản trị và công nghệ fsb tp hcm",
+  "type": "branch_of",
+  "end": "viện quản trị và công nghệ fsb",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Số 5 Nguyễn Gia Thiều, phường Võ Thị Sáu, Quận 3, TP Hồ Chí Mình (cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM)."
+  }
+ },
+ {
+  "start": "viện quản trị và công nghệ fsb",
+  "type": "subsidiary_of",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Viện quản trị và Công nghệ FSB, đơn vị Đào tạo Sau Đại học của Trường Đại học FPT được tổ chức Eduniversal xếp hạng TOP#2 trường đào tạo Quản trị kinh doanh hàng đầu Việt Nam liên tiếp nhiều năm liền từ năm 2012 đến nay."
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt edu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA)."
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "member_of",
+  "end": "mạng lưới các trường đại học đông nam á",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA).",
+   "role": "thành viên liên kết (Associate Member)",
+   "since": "25/03/2018"
+  }
+ },
+ {
+  "start": "viện đào tạo quốc tế fpt tp hcm",
+  "type": "invests_in",
+  "end": "trung tâm đào tạo và nghiên cứu công nghệ đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Theo hồ sơ quản lý, SHTP chỉ cấp chứng nhận đăng ký đầu tư cho dự án \"Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT\", với tư cách pháp nhân nhà đầu tư được điều chỉnh sang Viện Đào tạo Quốc tế FPT TP.HCM vào năm 2015.",
+   "date": "2015"
+  }
+ }
+]

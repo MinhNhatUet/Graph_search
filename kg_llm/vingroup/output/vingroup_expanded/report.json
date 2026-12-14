@@ -1,0 +1,56 @@
+{
+ "base": [
+  1178,
+  1946
+ ],
+ "base_relation_names_changed": {},
+ "base_relation_names_left": {},
+ "added_nodes": 178,
+ "added_edges": 248,
+ "kg_nodes": {
+  "matched_base": 49,
+  "new_node": 193,
+  "location_matched_base": 7,
+  "company_linked_to_brand": 2
+ },
+ "dropped": {
+  "type_signature_violation:Street-founded_by-Person": 1,
+  "type_signature_violation:Street-located_in-Location": 2,
+  "type_signature_violation:Brand-owns-Organization": 4,
+  "type_signature_violation:Brand-brand_of-Brand": 1,
+  "type_signature_violation:Brand-subsidiary_of-Organization": 1,
+  "type_signature_violation:Person-owns-Brand": 1,
+  "located_in_is_presence_not_headquarters": 10,
+  "type_signature_violation:Facility-branch_of-Brand": 1,
+  "type_signature_violation:Facility-branch_of-Organization": 1,
+  "type_signature_violation:Organization-develops-Location": 1
+ },
+ "added_by_type": {
+  "part_of": 22,
+  "subsidiary_of": 8,
+  "holds_position": 21,
+  "founded_by": 21,
+  "related_to": 2,
+  "works_for": 4,
+  "acquired": 10,
+  "owns": 19,
+  "member_of": 3,
+  "invests_in": 7,
+  "located_in": 72,
+  "partner_of": 24,
+  "develops": 9,
+  "branch_of": 1,
+  "produces": 7,
+  "organizes": 4,
+  "participates_in": 3,
+  "supplies": 2,
+  "brand_of": 4,
+  "hosts": 1,
+  "operates": 2,
+  "belong_to": 2
+ },
+ "added_by_status": {
+  "candidate": 94,
+  "accepted": 154
+ }
+}

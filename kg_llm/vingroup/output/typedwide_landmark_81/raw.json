@@ -1,0 +1,116 @@
+[
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "làm chủ đầu tư"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Vincom Landmark 81, hay đơn giản là Landmark 81 hoặc còn được gọi là The Landmark 81, là tòa nhà chọc trời siêu cao ở Thành phố Hồ Chí Minh thuộc tổ hợp dự án Vinhomes Central Park trị giá 1,4 tỷ USD do Công ty Cổ phần Đầu tư xây dựng Tân Liên Phát thuộc Vingroup làm chủ đầu tư.",
+  "object": "Vinhomes Central Park",
+  "object_kind": "Project",
+  "predicate": "part_of",
+  "subject": "Vincom Landmark 81",
+  "subject_kind": "Project",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Landmark 81, hay đơn giản là Landmark 81 hoặc còn được gọi là The Landmark 81, là tòa nhà chọc trời siêu cao ở Thành phố Hồ Chí Minh thuộc tổ hợp dự án Vinhomes Central Park trị giá 1,4 tỷ USD do Công ty Cổ phần Đầu tư xây dựng Tân Liên Phát thuộc Vingroup làm chủ đầu tư.",
+  "object": "Thành phố Hồ Chí Minh",
+  "object_kind": "Organization",
+  "predicate": "located_in",
+  "subject": "Vincom Landmark 81",
+  "subject_kind": "Project",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vincom Landmark 81, hay đơn giản là Landmark 81 hoặc còn được gọi là The Landmark 81, là tòa nhà chọc trời siêu cao ở Thành phố Hồ Chí Minh thuộc tổ hợp dự án Vinhomes Central Park trị giá 1,4 tỷ USD do Công ty Cổ phần Đầu tư xây dựng Tân Liên Phát thuộc Vingroup làm chủ đầu tư.",
+  "object": "Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Công ty Cổ phần Đầu tư xây dựng Tân Liên Phát",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Tòa tháp được xây dựng tại trung tâm khu đô thị phức hợp cao cấp Vinhomes Central Park trị giá 1,5 tỷ USD.",
+  "object": "Vinhomes Central Park",
+  "object_kind": "Project",
+  "predicate": "part_of",
+  "subject": "Landmark 81",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Vào tháng 10 năm 2017, tòa nhà đã xây dựng đến tầng 69 và có chiều cao 270 mét (890 ft), vượt qua Tháp Tài chính Bitexco để trở thành tòa nhà cao nhất Thành phố Hồ Chí Minh.",
+  "object": "Thành phố Hồ Chí Minh",
+  "object_kind": "Organization",
+  "predicate": "located_in",
+  "subject": "Landmark 81",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Sau 1.461 ngày thi công, vào ngày 26/07/2018, Landmark 81 chính thức được khánh thành và hoạt động hạng mục đầu tiên (TTTM Vincom Center Landmark 81).",
+  "object": "Vincom Center Landmark 81",
+  "object_kind": "Project",
+  "predicate": "part_of",
+  "subject": "Landmark 81",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "ngày 28/04/2019"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Đến ngày 28/04/2019, tòa tháp Landmark 81 đã tiếp tục khánh thành đài quan sát Skyview cao nhất Việt Nam và Đông Nam Á thời điểm đó.",
+  "object": "Skyview",
+  "object_kind": "Organization",
+  "predicate": "part_of",
+  "subject": "Landmark 81",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "ngày 21 tháng 9 năm 2022"
+   }
+  ],
+  "certainty": "low",
+  "evidence": "Vào ngày 21 tháng 9 năm 2022, khách sạn Autograph Collection đã khai trương tại Landmark 81.",
+  "object": "Landmark 81",
+  "object_kind": "Organization",
+  "predicate": "located_in",
+  "subject": "Autograph Collection",
+  "subject_kind": "Person",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "low",
+  "evidence": "Vincom là tên viết tắt của Vingroup và Commerce, Vingroup là nhà phát triển và nhà đầu tư chính của tòa nhà. Tòa nhà The Landmark 81 có độ cao 461,2m, có 81 tầng được xây dựng tại vị trí trung tâm của khu đô thị Vinhomes Central Park, ngay bên bờ sông Sài Gòn.",
+  "object": "The Landmark 81",
+  "object_kind": "Organization",
+  "predicate": "invests_in",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 1
+ }
+]

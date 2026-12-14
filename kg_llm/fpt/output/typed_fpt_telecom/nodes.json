@@ -1,0 +1,74 @@
+[
+ {
+  "id": "fpt telecom",
+  "name": "FPT Telecom",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt",
+  "name": "Công ty Cổ phần FPT (FPT Corporation)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trí tuệ việt nam",
+  "name": "Trí tuệ Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tp hcm",
+  "name": "TP.HCM",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đà nẵng",
+  "name": "Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cần thơ",
+  "name": "Cần Thơ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "monomax",
+  "name": "Monomax",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "asia america gateway",
+  "name": "Asia-America Gateway (AAG)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "opennet",
+  "name": "OpenNet",
+  "aliases": [],
+  "attrs": {}
+ }
+]

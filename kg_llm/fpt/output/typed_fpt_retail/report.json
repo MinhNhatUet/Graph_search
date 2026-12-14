@@ -1,0 +1,20 @@
+{
+ "raw_relations": 9,
+ "edges": 7,
+ "nodes": 7,
+ "dropped": {},
+ "by_type": {
+  "subsidiary_of": 3,
+  "owns": 3,
+  "located_in": 1
+ },
+ "status": {
+  "candidate": 6,
+  "accepted": 1
+ },
+ "tokens": {
+  "in": 82819,
+  "out": 5949,
+  "calls": 5
+ }
+}

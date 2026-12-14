@@ -1,0 +1,27 @@
+{
+ "raw_relations": 19,
+ "edges": 7,
+ "nodes": 9,
+ "dropped": {
+  "evidence_not_verbatim": 7,
+  "entities_not_near_evidence": 2,
+  "name_not_in_text": 1,
+  "type_signature_violation:Organization-located_in-Organization": 2
+ },
+ "by_type": {
+  "subsidiary_of": 2,
+  "located_in": 1,
+  "produces": 1,
+  "participates_in": 1,
+  "partner_of": 2
+ },
+ "status": {
+  "candidate": 2,
+  "accepted": 5
+ },
+ "tokens": {
+  "in": 22837,
+  "out": 5360,
+  "calls": 3
+ }
+}

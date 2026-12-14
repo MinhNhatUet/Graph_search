@@ -1,0 +1,44 @@
+[
+ {
+  "id": "fpt retail",
+  "name": "FPT Retail",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt",
+  "name": "Tập đoàn FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt shop",
+  "name": "FPT Shop",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt pharma",
+  "name": "FPT Pharma",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc long châu",
+  "name": "Nhà thuốc Long Châu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dược phẩm fpt long châu",
+  "name": "Dược phẩm FPT Long Châu",
+  "aliases": [],
+  "attrs": {}
+ }
+]

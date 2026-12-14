@@ -1,0 +1,472 @@
+[
+ {
+  "id": "fpt",
+  "name": "FPT",
+  "aliases": [
+   "Công ty Cổ phần FPT (FPT Corporation)",
+   "Tập đoàn FPT"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lê trường tùng",
+  "name": "Lê Trường Tùng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương gia bình",
+  "name": "Trương Gia Bình",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "texas pacific group",
+  "name": "Texas Pacific Group (TPG)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "intel capital",
+  "name": "Intel Capital",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tpg ventures",
+  "name": "TPG Ventures",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn thành nam",
+  "name": "Nguyễn Thành Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phần mềm fpt",
+  "name": "Công ty Phần mềm FPT (FSOFT)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bùi quang ngọc",
+  "name": "Bùi Quang Ngọc",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bán lẻ fpt",
+  "name": "Công ty TNHH Bán lẻ FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "bán lẻ kỹ thuật số fpt",
+  "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+  "aliases": [
+   "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "synnex",
+  "name": "Tập đoàn Synnex",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thương mại fpt",
+  "name": "Công ty Cổ phần Thương mại FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt retail",
+  "name": "FPT Retail",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn văn khoa",
+  "name": "Nguyễn Văn Khoa",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hệ thống thông tin fpt",
+  "name": "Công ty TNHH Hệ thống Thông tin FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mila",
+  "name": "Mila",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt software",
+  "name": "FPT Software",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt automotive",
+  "name": "FPT Automotive",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt is",
+  "name": "FPT IS",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt smart cloud",
+  "name": "FPT Smart Cloud",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt digital",
+  "name": "FPT Digital",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đỗ cao bảo",
+  "name": "Đỗ Cao Bảo",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trương đình anh",
+  "name": "Trương Đình Anh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt telecom",
+  "name": "FPT Telecom",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hoàng nam tiến",
+  "name": "Hoàng Nam Tiến",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đinh tiến dũng",
+  "name": "Đinh Tiến Dũng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mai thu huyền",
+  "name": "Mai Thu Huyền",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn ngọc kiều duy",
+  "name": "Nguyễn Ngọc Kiều Duy",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt media",
+  "name": "FPT Media",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học fpt",
+  "name": "Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tổ chức giáo dục fpt",
+  "name": "Tổ chức Giáo dục FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học greenwich",
+  "name": "Đại học Greenwich",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường phổ thông liên cấp fpt vinh",
+  "name": "Trường phổ thông liên cấp FPT Vinh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nghệ an",
+  "name": "Nghệ An",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cdio",
+  "name": "CDIO",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hiệp hội cdio thế giới",
+  "name": "Hiệp hội CDIO thế giới",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc long châu",
+  "name": "Nhà thuốc Long Châu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "dược phẩm fpt long châu",
+  "name": "Công ty Cổ phần Dược phẩm FPT Long Châu (FPT Pharma)",
+  "aliases": [
+   "Công ty Cổ phần Dược phẩm FPT Long Châu",
+   "Dược phẩm FPT Long Châu"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "creador",
+  "name": "Creador",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nguyễn bạch điệp",
+  "name": "Nguyễn Bạch Điệp",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hoàng trung kiên",
+  "name": "Hoàng Trung Kiên",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc long châu 673",
+  "name": "Nhà thuốc Long Châu 673",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đắk lắk",
+  "name": "Đắk Lắk",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc long châu 629",
+  "name": "Nhà thuốc Long Châu 629",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lâm đồng",
+  "name": "Lâm Đồng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc long châu 396",
+  "name": "Nhà thuốc Long Châu 396",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc số 870",
+  "name": "Nhà thuốc số 870",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "sơn la",
+  "name": "Sơn La",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nhà thuốc long châu 632",
+  "name": "Nhà thuốc Long Châu 632",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "khánh hòa",
+  "name": "Khánh Hòa",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "viễn thông fpt",
+  "name": "Công ty Cổ phần Viễn thông FPT (FPT Telecom)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt play",
+  "name": "FPT Play",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tiktok",
+  "name": "TikTok",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vpf",
+  "name": "VPF",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "name": "Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tcl",
+  "name": "TCL",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt shop",
+  "name": "FPT Shop",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt pharma",
+  "name": "FPT Pharma",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt corporation",
+  "name": "FPT Corporation",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt university",
+  "name": "FPT University",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trí tuệ việt nam",
+  "name": "Trí tuệ Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tp hcm",
+  "name": "TP.HCM",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đà nẵng",
+  "name": "Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cần thơ",
+  "name": "Cần Thơ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "monomax",
+  "name": "Monomax",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "asia america gateway",
+  "name": "Asia-America Gateway (AAG)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "opennet",
+  "name": "OpenNet",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục sengsavanh",
+  "name": "Tập đoàn Giáo dục Sengsavanh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại tỉnh gia lai",
+  "name": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "gia lai",
+  "name": "Gia Lai",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt edu",
+  "name": "FPT Edu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mạng lưới các trường đại học đông nam á",
+  "name": "Mạng lưới các trường Đại học Đông Nam Á",
+  "aliases": [],
+  "attrs": {}
+ }
+]

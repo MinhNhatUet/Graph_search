@@ -1,0 +1,119 @@
+[
+ {
+  "start": "viễn thông fpt",
+  "type": "owns",
+  "end": "fpt play",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển."
+  }
+ },
+ {
+  "start": "viễn thông fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển."
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "owns",
+  "end": "giải bóng đá ngoại hạng anh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Play còn được biết đến là đơn vị sở hữu bản quyền nhiều giải thể thao quan trọng, như các giải đấu cấp câu lạc bộ của UEFA từ 2021–2024, các giải bóng đá chuyên nghiệp Việt Nam từ năm 2023–2027 và giải bóng đá Ngoại hạng Anh từ nửa cuối mùa giải 2025–26 đến năm 2031.",
+   "since": "nửa cuối mùa giải 2025–26",
+   "until": "năm 2031"
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "tiktok",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 5 tháng 7, FPT Play chính thức ký kết biên bản ghi nhớ đối tác chiến lược cùng TikTok, đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam.",
+   "scope": "đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam",
+   "unverified_attrs": [
+    "since"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "vpf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Cuối năm, FPT Play và VPF phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League.",
+   "scope": "phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League",
+   "unverified_attrs": [
+    "since"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 10 tháng 7, FPT Play ký biên bản hợp tác chiến lược với Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH) nhằm đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục.",
+   "scope": "đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục",
+   "unverified_attrs": [
+    "since"
+   ]
+  }
+ },
+ {
+  "start": "vietnam airlines",
+  "type": "partner_of",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Từ ngày 20 tháng 12 năm 2019, Vietnam Airlines và FPT Telecom ký kết hợp tác triển khai ứng dụng FPT Play trên các chuyến bay nội địa do Vietnam Airlines khai thác.",
+   "since": "Từ ngày 20 tháng 12 năm 2019",
+   "scope": "triển khai ứng dụng FPT Play trên các chuyến bay nội địa do Vietnam Airlines khai thác"
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "produces",
+  "end": "fpt play iq",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "\"FPT Play IQ\" là gameshow tương tác trực tuyến trên TV và điện thoại thông minh do FPT Play sản xuất."
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "tcl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Từ năm 2019, FPT Play phối hợp cùng TCL đồng thực hiện chương trình \"Rạp phim trường em\" hướng đến đối tượng học sinh vùng sâu, vùng xa khu vực miền Trung Việt Nam.",
+   "scope": "chương trình \"Rạp phim trường em\"",
+   "since": "2019"
+  }
+ }
+]

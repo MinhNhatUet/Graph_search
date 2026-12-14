@@ -1,0 +1,1000 @@
+[
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt",
+  "name": "FPT",
+  "aliases": [
+   "Công ty Cổ phần FPT (FPT Corporation)",
+   "Tập đoàn FPT"
+  ],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "lê trường tùng",
+  "name": "Lê Trường Tùng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "trương gia bình",
+  "name": "Trương Gia Bình",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "texas pacific group",
+  "name": "Texas Pacific Group",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "intel capital",
+  "name": "Intel Capital",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "tpg ventures",
+  "name": "TPG Ventures",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "bán lẻ fpt",
+  "name": "Công ty TNHH Bán lẻ FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "nguyễn thành nam",
+  "name": "Nguyễn Thành Nam",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "phần mềm fpt",
+  "name": "Công ty Phần mềm FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "trương đình anh",
+  "name": "Trương Đình Anh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "bùi quang ngọc",
+  "name": "Bùi Quang Ngọc",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "rwe it slovakia",
+  "name": "RWE IT Slovakia",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "rwe",
+  "name": "Tập đoàn RWE",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "bán lẻ kỹ thuật số fpt",
+  "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT",
+  "aliases": [
+   "Công ty Bán lẻ Kỹ thuật số FPT",
+   "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail)",
+   "Công ty Cổ phần Bán lẻ kỹ thuật số FPT"
+  ],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "synnex",
+  "name": "Tập đoàn Synnex",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "thương mại fpt",
+  "name": "Công ty Cổ phần Thương mại FPT (FPT Trading)",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt retail",
+  "name": "FPT Retail",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "intellinet consulting",
+  "name": "Intellinet Consulting",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "mỹ",
+  "name": "Mỹ",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "nguyễn văn khoa",
+  "name": "Nguyễn Văn Khoa",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "hệ thống thông tin fpt",
+  "name": "Công ty TNHH Hệ thống Thông tin FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "mila",
+  "name": "Mila",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "base vn",
+  "name": "Base.vn",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "intertec international",
+  "name": "Intertec International",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "châu mỹ latinh",
+  "name": "châu Mỹ Latinh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "tổ hợp giáo dục fpt unischool hà nam",
+  "name": "Tổ hợp giáo dục FPT UniSchool Hà Nam",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Project"
+ },
+ {
+  "id": "hà nam",
+  "name": "Hà Nam",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "new york",
+  "name": "New York",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "copenhagen",
+  "name": "Copenhagen",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "đan mạch",
+  "name": "Đan Mạch",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "fpt software",
+  "name": "FPT Software",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "lts inc",
+  "name": "LTS, Inc.",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "cardinal peak",
+  "name": "Cardinal Peak",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "aosis",
+  "name": "AOSIS",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "landing ai",
+  "name": "Landing AI",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "silvaco",
+  "name": "Silvaco",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "tresemi",
+  "name": "TreSemi",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt automotive",
+  "name": "FPT Automotive",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "fpt is",
+  "name": "FPT IS",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt online",
+  "name": "FPT Online",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "giáo dục fpt",
+  "name": "Công ty TNHH Giáo dục FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt investment",
+  "name": "FPT Investment",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt smart cloud",
+  "name": "FPT Smart Cloud",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt digital",
+  "name": "FPT Digital",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt school",
+  "name": "FPT School",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt university",
+  "name": "FPT University",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "nhà thuốc long châu",
+  "name": "Nhà thuốc Long Châu",
+  "aliases": [
+   "Nhà thuốc Long Châu (244 phố Minh Khai, phường Minh Khai, quân Hai Bà Trưng, Hà Nội)"
+  ],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt shop",
+  "name": "FPT Shop",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "đỗ cao bảo",
+  "name": "Đỗ Cao Bảo",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "fpt telecom",
+  "name": "FPT Telecom",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "hoàng nam tiến",
+  "name": "Hoàng Nam Tiến",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "đinh tiến dũng",
+  "name": "Đinh Tiến Dũng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "hội đồng sáng lập",
+  "name": "hội đồng sáng lập",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "trương quý hải",
+  "name": "Trương Quý Hải",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "mai thu huyền",
+  "name": "Mai Thu Huyền",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "fpt media",
+  "name": "FPT Media",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "nguyễn ngọc kiều duy",
+  "name": "Nguyễn Ngọc Kiều Duy",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "đại học fpt",
+  "name": "Đại học FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "tổ chức giáo dục fpt",
+  "name": "Tổ chức Giáo dục FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "đại học công nghệ swinburne",
+  "name": "Đại học Công nghệ Swinburne",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "australia",
+  "name": "Australia",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "fpt education",
+  "name": "FPT Education",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "trường cao đẳng công nghệ hà nội",
+  "name": "Trường Cao đẳng Công nghệ Hà Nội (HITECH)",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "cao đẳng fpt polytechnic",
+  "name": "Cao đẳng FPT Polytechnic",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "trường thpt fpt cần thơ",
+  "name": "Trường THPT FPT Cần Thơ",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "cần thơ",
+  "name": "Cần Thơ",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "trường tiểu học thcs thpt fpt đà nẵng",
+  "name": "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "đà nẵng",
+  "name": "Đà Nẵng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "trường thpt fpt quy nhơn",
+  "name": "Trường THPT FPT Quy Nhơn",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "quy nhơn",
+  "name": "Quy Nhơn",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "trường phổ thông liên cấp fpt vinh",
+  "name": "Trường phổ thông liên cấp FPT Vinh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "nghệ an",
+  "name": "Nghệ An",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "dược phẩm fpt long châu",
+  "name": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "aliases": [
+   "Dược phẩm FPT Long Châu"
+  ],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "tiêm chủng long châu",
+  "name": "Tiêm Chủng Long Châu",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Product"
+ },
+ {
+  "id": "creador",
+  "name": "Creador",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "nguyễn bạch điệp",
+  "name": "Nguyễn Bạch Điệp",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "long châu",
+  "name": "Long Châu",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "hoàng trung kiên",
+  "name": "Hoàng Trung Kiên",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Person"
+ },
+ {
+  "id": "nhà thuốc fpt long châu tại thị trấn di linh",
+  "name": "nhà thuốc FPT Long Châu tại thị trấn Di Linh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt long châu",
+  "name": "FPT Long Châu",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "thị trấn di linh",
+  "name": "thị trấn Di Linh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "nhà thuốc long châu 576",
+  "name": "Nhà thuốc Long Châu 576",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "nhà thuốc long châu 673",
+  "name": "Nhà thuốc Long Châu 673",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "đắk lắk",
+  "name": "Đắk Lắk",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "nhà thuốc long châu 629",
+  "name": "Nhà thuốc Long Châu 629",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "lâm đồng",
+  "name": "Lâm Đồng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "nhà thuốc long châu 396",
+  "name": "Nhà thuốc Long Châu 396",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "nhà thuốc số 870",
+  "name": "Nhà thuốc số 870",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "sơn la",
+  "name": "Sơn La",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "nhà thuốc long châu 632",
+  "name": "Nhà thuốc Long Châu 632",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "khánh hòa",
+  "name": "Khánh Hòa",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "quận 11",
+  "name": "Quận 11",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "cục quản lý dược",
+  "name": "Cục Quản lý Dược",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "bộ y tế",
+  "name": "Bộ Y tế",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "viễn thông fpt",
+  "name": "Công ty Cổ phần Viễn thông FPT (FPT Telecom)",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt play",
+  "name": "FPT Play",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "giải bóng đá ngoại hạng anh",
+  "name": "Giải bóng đá Ngoại hạng Anh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "tiktok",
+  "name": "TikTok",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "vpf",
+  "name": "VPF",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "name": "Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH)",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "vietnam airlines",
+  "name": "Vietnam Airlines",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt play iq",
+  "name": "FPT Play IQ",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Product"
+ },
+ {
+  "id": "tcl",
+  "name": "TCL",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "đại hội đồng cổ đông năm 2020",
+  "name": "Đại hội đồng cổ đông năm 2020",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Event"
+ },
+ {
+  "id": "f studio by fpt",
+  "name": "F.Studio By FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Brand"
+ },
+ {
+  "id": "fpt pharma",
+  "name": "FPT Pharma",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "thành phố hồ chí minh",
+  "name": "Thành phố Hồ Chí Minh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "cửa hàng fpt số 20 đông các",
+  "name": "Cửa hàng FPT số 20 Đông Các",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt shop chi nhánh số 8 láng hạ",
+  "name": "FPT Shop chi nhánh số 8 Láng Hạ",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt shop số 1 kim đồng",
+  "name": "FPT Shop - Số 1 Kim Đồng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "cao bằng",
+  "name": "Cao Bằng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "chi nhánh fpt shop tại linh đàm",
+  "name": "Chi nhánh FPT Shop tại Linh Đàm",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt corporation",
+  "name": "FPT Corporation",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "hanoi",
+  "name": "Hanoi",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "vietnam",
+  "name": "Vietnam",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "france",
+  "name": "France",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "germany",
+  "name": "Germany",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "india",
+  "name": "India",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "costa rica",
+  "name": "Costa Rica",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Location"
+ },
+ {
+  "id": "data center",
+  "name": "Data Center",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Facility"
+ },
+ {
+  "id": "speedx",
+  "name": "SpeedX",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Product"
+ },
+ {
+  "id": "lead the speed dẫn đầu tốc độ",
+  "name": "Lead the Speed - Dẫn đầu tốc độ",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Event"
+ },
+ {
+  "id": "jasmine international",
+  "name": "Jasmine International",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "monomax",
+  "name": "Monomax",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "opennet",
+  "name": "OpenNet",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "giáo dục sengsavanh",
+  "name": "Tập đoàn Giáo dục Sengsavanh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại thành phố đà nẵng",
+  "name": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại tỉnh gia lai",
+  "name": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại thành phố hồ chí minh",
+  "name": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "phân hiệu trường đại học fpt tại thành phố cần thơ",
+  "name": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "cơ sở viện quản trị và công nghệ fsb đà nẵng",
+  "name": "cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "viện quản trị và công nghệ fsb",
+  "name": "Viện Quản trị và Công nghệ FSB",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "cơ sở viện quản trị và công nghệ fsb tp hcm",
+  "name": "cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "fpt edu",
+  "name": "FPT Edu",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "mạng lưới các trường đại học đông nam á",
+  "name": "Mạng lưới các trường Đại học Đông Nam Á",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "viện đào tạo quốc tế fpt tp hcm",
+  "name": "Viện Đào tạo Quốc tế FPT TP.HCM",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Organization"
+ },
+ {
+  "id": "trung tâm đào tạo và nghiên cứu công nghệ đại học fpt",
+  "name": "Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT",
+  "aliases": [],
+  "attrs": {},
+  "kind": "Project"
+ }
+]

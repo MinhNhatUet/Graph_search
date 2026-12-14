@@ -1,0 +1,28 @@
+{
+ "base": [
+  7348,
+  14637
+ ],
+ "added_nodes": 26,
+ "added_edges": 38,
+ "kg_nodes": {
+  "new_node": 26,
+  "matched_base": 8
+ },
+ "dropped": {},
+ "added_by_type": {
+  "holds_position": 13,
+  "invests_in": 9,
+  "partner_of": 3,
+  "subsidiary_of": 4,
+  "acquired": 3,
+  "founded_by": 3,
+  "located_in": 1,
+  "works_for": 1,
+  "owns": 1
+ },
+ "added_by_status": {
+  "candidate": 28,
+  "accepted": 10
+ }
+}

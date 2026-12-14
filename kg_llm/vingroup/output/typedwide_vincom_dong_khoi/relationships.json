@@ -1,0 +1,68 @@
+[
+ {
+  "start": "vingroup",
+  "type": "develops",
+  "end": "vincom center đồng khởi",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Center Đồng Khởi, originally known as Vincom Center B, is a mixed-use twin buildings of a same name shopping mall, office space tenant area and apartment on the five upper levels of the building (except the mechanical penthouse) invested and developed by Vingroup."
+  }
+ },
+ {
+  "start": "vincom center đồng khởi",
+  "type": "located_in",
+  "end": "ho chi minh city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "It is located in Ho Chi Minh City central area formerly known as District 1, Ho Chi Minh City, Vietnam."
+  }
+ },
+ {
+  "start": "vincom center đồng khởi",
+  "type": "located_in",
+  "end": "vietnam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "It is located in Ho Chi Minh City central area formerly known as District 1, Ho Chi Minh City, Vietnam."
+  }
+ },
+ {
+  "start": "vipd group",
+  "type": "acquired",
+  "end": "vincom center a",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vincom Center B was secretly renamed as Vincom Center Đồng Khởi after the Vincom Center A was sold for VIPD Group (a business related to Trương Mỹ Lan) and changed as Union Square Saigon, the name was kept until now."
+  }
+ },
+ {
+  "start": "vincom center đồng khởi",
+  "type": "located_in",
+  "end": "chi lăng park",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The location of the Vincom Center Đồng Khởi on the plot of Chi Lăng Park and the Ho Chi Minh City Department of Education & Training has received many criticisms, mainly focusing on the transparency of the land allocation process."
+  }
+ },
+ {
+  "start": "vinfast store",
+  "type": "branch_of",
+  "end": "vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Lobby for both office space and apartment, also VinFast store are located at Level 1."
+  }
+ }
+]

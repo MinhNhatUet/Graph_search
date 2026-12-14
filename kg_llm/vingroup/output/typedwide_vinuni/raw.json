@@ -1,0 +1,366 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trường Đại học VinUni (tên đầy đủ là VinUniversity) là một trường đại học tư thục tại Hà Nội, Việt Nam, trực thuộc Tập đoàn Vingroup.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Trường Đại học VinUni",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trường Đại học VinUni (tên đầy đủ là VinUniversity) là một trường đại học tư thục tại Hà Nội, Việt Nam, trực thuộc Tập đoàn Vingroup.",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Trường Đại học VinUni",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trường Đại học VinUni (tên đầy đủ là VinUniversity) là một trường đại học tư thục tại Hà Nội, Việt Nam, trực thuộc Tập đoàn Vingroup.",
+  "object": "Tập đoàn Vingroup",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Trường Đại học VinUni",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "khảo sát khả năng thành lập một trường đại học tư thục tại Việt Nam"
+   },
+   {
+    "name": "since",
+    "value": "Tháng 11 năm 2017"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 11 năm 2017, Vingroup bắt đầu hợp tác với Trường Kinh doanh Cornell SC Johnson thuộc Đại học Cornell để khảo sát khả năng thành lập một trường đại học tư thục tại Việt Nam.",
+  "object": "Trường Kinh doanh Cornell SC Johnson",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Tập đoàn Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Tháng 11 năm 2017, Vingroup bắt đầu hợp tác với Trường Kinh doanh Cornell SC Johnson thuộc Đại học Cornell để khảo sát khả năng thành lập một trường đại học tư thục tại Việt Nam.",
+  "object": "Đại học Cornell",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Trường Kinh doanh Cornell SC Johnson",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Khi thành lập, Trường Đại học VinUni hợp tác với hai trường là Đại học Cornell và Đại học Pennsylvania trong các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng.",
+  "object": "Đại học Cornell",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Trường Đại học VinUni",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Khi thành lập, Trường Đại học VinUni hợp tác với hai trường là Đại học Cornell và Đại học Pennsylvania trong các lĩnh vực quản trị, phát triển chương trình đào tạo, tuyển dụng và kiểm định chất lượng.",
+  "object": "Đại học Pennsylvania",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Trường Đại học VinUni",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "thỏa thuận hợp tác"
+   },
+   {
+    "name": "since",
+    "value": "Tháng 4 năm 2018"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 4 năm 2018, Vingroup ký kết thỏa thuận hợp tác với Đại học Cornell và Đại học Pennsylvania, trong đó Đại học Pennsylvania tham gia phát triển các chương trình đào tạo y khoa.",
+  "object": "Đại học Cornell",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Tập đoàn Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "thỏa thuận hợp tác; Đại học Pennsylvania tham gia phát triển các chương trình đào tạo y khoa"
+   },
+   {
+    "name": "since",
+    "value": "Tháng 4 năm 2018"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 4 năm 2018, Vingroup ký kết thỏa thuận hợp tác với Đại học Cornell và Đại học Pennsylvania, trong đó Đại học Pennsylvania tham gia phát triển các chương trình đào tạo y khoa.",
+  "object": "Đại học Pennsylvania",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "Tập đoàn Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "hiệu trưởng đầu tiên"
+   },
+   {
+    "name": "since",
+    "value": "Tháng 4 năm 2019"
+   },
+   {
+    "name": "until",
+    "value": "2023"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 4 năm 2019, Giáo Sư Rohit Verma được bổ nhiệm làm hiệu trưởng đầu tiên của VinUni.",
+  "object": "Trường Đại học VinUni",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Rohit Verma",
+  "subject_kind": "Person",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Viện trưởng"
+   },
+   {
+    "name": "since",
+    "value": "Tháng 7 năm 2023"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 7 năm 2023, GS. Verma kết thúc nhiệm kỳ 4 năm và trở về Mỹ để đảm nhiệm vị trí Viện trưởng Trường Kinh doanh Darla Moore, Đại học South Carolina.",
+  "object": "Trường Kinh doanh Darla Moore",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "GS. Verma",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Viện trưởng Trường Kinh doanh Darla Moore"
+   },
+   {
+    "name": "since",
+    "value": "Tháng 7 năm 2023"
+   }
+  ],
+  "certainty": "low",
+  "evidence": "Tháng 7 năm 2023, GS. Verma kết thúc nhiệm kỳ 4 năm và trở về Mỹ để đảm nhiệm vị trí Viện trưởng Trường Kinh doanh Darla Moore, Đại học South Carolina.",
+  "object": "Đại học South Carolina",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "GS. Verma",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Giám đốc"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Từ năm học 2023–2024, GS-BS David Bangsberg, nguyên Giám đốc Trung tâm Sức khỏe Toàn cầu tại Bệnh viện Massachusetts General bắt đầu đảm nhiệm vai trò Hiệu trưởng kiêm Viện trưởng Viện Khoa học Sức khỏe.",
+  "object": "Trung tâm Sức khỏe Toàn cầu",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "David Bangsberg",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Hiệu trưởng"
+   },
+   {
+    "name": "since",
+    "value": "Từ năm học 2023–2024"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Từ năm học 2023–2024, GS-BS David Bangsberg, nguyên Giám đốc Trung tâm Sức khỏe Toàn cầu tại Bệnh viện Massachusetts General bắt đầu đảm nhiệm vai trò Hiệu trưởng kiêm Viện trưởng Viện Khoa học Sức khỏe.",
+  "object": "VinUni",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "David Bangsberg",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Viện trưởng"
+   },
+   {
+    "name": "since",
+    "value": "Từ năm học 2023–2024"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Từ năm học 2023–2024, GS-BS David Bangsberg, nguyên Giám đốc Trung tâm Sức khỏe Toàn cầu tại Bệnh viện Massachusetts General bắt đầu đảm nhiệm vai trò Hiệu trưởng kiêm Viện trưởng Viện Khoa học Sức khỏe.",
+  "object": "Viện Khoa học Sức khỏe",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "David Bangsberg",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Theo bảng xếp hạng SARAP Ranking, trường đứng đầu về chỉ số hiệu suất công bố khoa học trong số các cơ sở giáo dục đại học tại Việt Nam được khảo sát với chỉ số hiệu suất E=3,16 ở nửa đầu năm và E=4,15 cho cả năm 2024.",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinUni",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "nguyên Quyền Hiệu trưởng Trường Kỹ thuật"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Yap-Peng Tan, nguyên Quyền Hiệu trưởng Trường Kỹ thuật, Đại học Công nghệ Nanyang (NTU), Singapore.",
+  "object": "Đại học Công nghệ Nanyang",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Yap-Peng Tan",
+  "subject_kind": "Person",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Yap-Peng Tan, nguyên Quyền Hiệu trưởng Trường Kỹ thuật, Đại học Công nghệ Nanyang (NTU), Singapore.",
+  "object": "Singapore",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Đại học Công nghệ Nanyang",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "nguyên Tổng Hiệu trưởng"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Đồng thời, GS. Ling San, nguyên Tổng Hiệu trưởng NTU sẽ đảm nhận cương vị Phó Chủ tịch Thường trực Hội đồng trường.",
+  "object": "Đại học Công nghệ Nanyang",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Ling San",
+  "subject_kind": "Person",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Phó Chủ tịch Thường trực Hội đồng trường"
+   }
+  ],
+  "certainty": "low",
+  "evidence": "Đồng thời, GS. Ling San, nguyên Tổng Hiệu trưởng NTU sẽ đảm nhận cương vị Phó Chủ tịch Thường trực Hội đồng trường.",
+  "object": "VinUni",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Ling San",
+  "subject_kind": "Person",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "amount",
+    "value": "9.300 tỷ đồng"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Cùng thời gian, VinUni triển khai chương trình tuyển dụng học thuật với quy mô lớn và tăng mức đầu tư của Vingroup lên 9.300 tỷ đồng.",
+  "object": "VinUni",
+  "object_kind": "Organization",
+  "predicate": "invests_in",
+  "subject": "Vingroup",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Khuôn viên VinUni tọa lạc trong khu đô thị Vinhomes Ocean Park, Gia Lâm, Hà Nội.",
+  "object": "Gia Lâm",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinUni",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Khuôn viên VinUni tọa lạc trong khu đô thị Vinhomes Ocean Park, Gia Lâm, Hà Nội.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "VinUni",
+  "subject_kind": "Organization",
+  "chunk": 2
+ }
+]

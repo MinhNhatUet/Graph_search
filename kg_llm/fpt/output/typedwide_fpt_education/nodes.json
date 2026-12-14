@@ -1,0 +1,104 @@
+[
+ {
+  "id": "tổ chức giáo dục fpt",
+  "name": "Tổ chức Giáo dục FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt",
+  "name": "Tập đoàn FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học công nghệ swinburne",
+  "name": "Đại học Công nghệ Swinburne",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "australia",
+  "name": "Australia",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt education",
+  "name": "FPT Education",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường cao đẳng công nghệ hà nội",
+  "name": "Trường Cao đẳng Công nghệ Hà Nội (HITECH)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cao đẳng fpt polytechnic",
+  "name": "Cao đẳng FPT Polytechnic",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường thpt fpt cần thơ",
+  "name": "Trường THPT FPT Cần Thơ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cần thơ",
+  "name": "Cần Thơ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường tiểu học thcs thpt fpt đà nẵng",
+  "name": "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đà nẵng",
+  "name": "Đà Nẵng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường thpt fpt quy nhơn",
+  "name": "Trường THPT FPT Quy Nhơn",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "quy nhơn",
+  "name": "Quy Nhơn",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường phổ thông liên cấp fpt vinh",
+  "name": "Trường phổ thông liên cấp FPT Vinh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nghệ an",
+  "name": "Nghệ An",
+  "aliases": [],
+  "attrs": {}
+ }
+]

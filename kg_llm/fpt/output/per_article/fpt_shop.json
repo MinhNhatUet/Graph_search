@@ -1,0 +1,463 @@
+{
+  "entities": [
+    "Chi nhánh FPT Shop tại Linh Đàm",
+    "Vietnam Report",
+    "Quảng cáo khuyến mãi gây hiểu nhầm",
+    "21/9/2022",
+    "FPT Shop",
+    "Top 500 doanh nghiệp có lợi nhuận tốt nhất năm 2019",
+    "Top 10 Nhà bán lẻ uy tín năm 2019",
+    "Top 100 công ty đại chúng lớn nhất năm 2019",
+    "2015",
+    "2017",
+    "một khách hàng",
+    "quận Hoàng Mai",
+    "2013",
+    "Top 50 công ty niêm yết tốt nhất năm 2019",
+    "FPT Shop số 1 Kim Đồng",
+    "dịch vụ bảo hành",
+    "FPT Retail",
+    "Tạp chí Nhịp cầu đầu tư",
+    "Thời báo Kinh tế Việt Nam",
+    "Apple",
+    "Máy tính bảng",
+    "Cửa hàng FPT số 20 Đông Các",
+    "Top 500 doanh nghiệp lớn nhất Việt Nam năm 2019",
+    "Gia dụng",
+    "ISO 9001:2000",
+    "Kim Đồng",
+    "Linh Đàm",
+    "Công ty Cổ phần FPT",
+    "Retail Asia",
+    "Top 50 công ty kinh doanh hiệu quả nhất Việt Nam 2019",
+    "Đông Các",
+    "2016",
+    "Apple corner",
+    "Bộ Công Thương",
+    "2014",
+    "Top 4 nhà bán lẻ hàng đầu Việt Nam năm 2017",
+    "phường Hoàng Liệt",
+    "16/5/2016",
+    "Top 500 nhà bán lẻ hàng đầu Châu Á – Thái Bình Dương năm 2018",
+    "Vi phạm quảng cáo ngoài trời",
+    "Phụ kiện điện tử",
+    "Việt Nam",
+    "FRT",
+    "Top 3 công ty uy tín ngành bán lẻ 2019",
+    "Top 10 sản phẩm – dịch vụ Tin và Dùng năm 2019",
+    "Nhà bán lẻ được yêu thích nhất 2016",
+    "31/10/2022",
+    "Forbes Vietnam",
+    "Tháng 8/2007",
+    "Thời báo Kinh tế VN",
+    "2019",
+    "Đống Đa",
+    "Láng Hạ",
+    "https://fptshop.com.vn/",
+    "Công ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT",
+    "Điện thoại di động",
+    "chăm sóc khách hàng",
+    "iPhone",
+    "Điện máy",
+    "Thương hiệu mạnh Việt Nam",
+    "Euromonitor",
+    "Đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính",
+    "Cao Bằng",
+    "Máy tính xách tay",
+    "08/2024",
+    "Chi nhánh FPT Shop số 8 Láng Hạ",
+    "Sở VH-TT Hà Nội",
+    "UBND Thành phố Cao Bằng",
+    "Hà Nội",
+    "Vietnamnet"
+  ],
+  "edges": [
+    "được vinh danh",
+    "phản ánh vào năm",
+    "được thông tin bởi",
+    "được công nhận bởi",
+    "được khai trương vào",
+    "được thành lập vào",
+    "trở thành nhà nhập khẩu trực tiếp vào",
+    "bị xử phạt vì",
+    "có website chính thức",
+    "thuộc",
+    "đứng thứ 2 về thị phần",
+    "xảy ra sự việc",
+    "bị tố có",
+    "khai trương các cửa hàng điện máy vào",
+    "nằm tại",
+    "được cấp cho FPT Shop tại",
+    "bị xử phạt bởi",
+    "có mã chứng khoán",
+    "bị xử phạt vào",
+    "vi phạm",
+    "gọi tắt là",
+    "đạt danh hiệu",
+    "được công bố bởi",
+    "có doanh thu online tăng gấp đôi vào",
+    "khai trương",
+    "đạt mức tăng trưởng nhanh nhất vào",
+    "phản ánh về",
+    "bị phản ánh bán hàng sai nội dung quảng cáo vào",
+    "là chi nhánh của",
+    "được cấp chứng chỉ",
+    "được khảo sát bởi",
+    "được bình chọn bởi",
+    "đạt mốc 100 cửa hàng vào",
+    "được cung cấp tại",
+    "xảy ra vào",
+    "ở",
+    "nhập khẩu trực tiếp",
+    "được bình chọn là",
+    "có quốc gia",
+    "được tổ chức bởi",
+    "mở rộng lĩnh vực kinh doanh sang",
+    "kinh doanh"
+  ],
+  "relations": [
+    [
+      "Top 500 doanh nghiệp có lợi nhuận tốt nhất năm 2019",
+      "được khảo sát bởi",
+      "Vietnam Report"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 10 sản phẩm – dịch vụ Tin và Dùng năm 2019"
+    ],
+    [
+      "FPT Shop",
+      "có website chính thức",
+      "https://fptshop.com.vn/"
+    ],
+    [
+      "FPT Shop",
+      "mở rộng lĩnh vực kinh doanh sang",
+      "Điện máy"
+    ],
+    [
+      "FPT Shop số 1 Kim Đồng",
+      "bị xử phạt vì",
+      "Vi phạm quảng cáo ngoài trời"
+    ],
+    [
+      "FPT Shop số 1 Kim Đồng",
+      "bị xử phạt vào",
+      "31/10/2022"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 500 doanh nghiệp lớn nhất Việt Nam năm 2019"
+    ],
+    [
+      "Top 10 Nhà bán lẻ uy tín năm 2019",
+      "được khảo sát bởi",
+      "Vietnam Report"
+    ],
+    [
+      "FPT Shop",
+      "kinh doanh",
+      "Phụ kiện điện tử"
+    ],
+    [
+      "ISO 9001:2000",
+      "được cấp cho FPT Shop tại",
+      "Việt Nam"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 4 nhà bán lẻ hàng đầu Việt Nam năm 2017"
+    ],
+    [
+      "một khách hàng",
+      "phản ánh vào năm",
+      "2019"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 50 công ty kinh doanh hiệu quả nhất Việt Nam 2019"
+    ],
+    [
+      "FPT Shop",
+      "khai trương các cửa hàng điện máy vào",
+      "08/2024"
+    ],
+    [
+      "FPT Shop",
+      "được thành lập vào",
+      "Tháng 8/2007"
+    ],
+    [
+      "Nhà bán lẻ được yêu thích nhất 2016",
+      "được bình chọn bởi",
+      "Thời báo Kinh tế VN"
+    ],
+    [
+      "Apple corner",
+      "được khai trương vào",
+      "2016"
+    ],
+    [
+      "FPT Shop",
+      "nhập khẩu trực tiếp",
+      "iPhone"
+    ],
+    [
+      "FPT Shop",
+      "khai trương",
+      "Apple corner"
+    ],
+    [
+      "dịch vụ bảo hành",
+      "được cung cấp tại",
+      "FPT Shop"
+    ],
+    [
+      "FPT Shop",
+      "kinh doanh",
+      "Máy tính xách tay"
+    ],
+    [
+      "FPT Shop",
+      "được vinh danh",
+      "Thương hiệu mạnh Việt Nam"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 100 công ty đại chúng lớn nhất năm 2019"
+    ],
+    [
+      "Linh Đàm",
+      "thuộc",
+      "phường Hoàng Liệt"
+    ],
+    [
+      "FPT Shop",
+      "đứng thứ 2 về thị phần",
+      "Điện thoại di động"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 50 công ty niêm yết tốt nhất năm 2019"
+    ],
+    [
+      "FPT Shop",
+      "có quốc gia",
+      "Việt Nam"
+    ],
+    [
+      "FPT Shop",
+      "bị tố có",
+      "Quảng cáo khuyến mãi gây hiểu nhầm"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 500 nhà bán lẻ hàng đầu Châu Á – Thái Bình Dương năm 2018"
+    ],
+    [
+      "Đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính",
+      "xảy ra vào",
+      "21/9/2022"
+    ],
+    [
+      "FPT Shop",
+      "trở thành nhà nhập khẩu trực tiếp vào",
+      "2014"
+    ],
+    [
+      "một khách hàng",
+      "ở",
+      "phường Hoàng Liệt"
+    ],
+    [
+      "FPT Shop",
+      "thuộc",
+      "Công ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT"
+    ],
+    [
+      "FPT Shop số 1 Kim Đồng",
+      "bị xử phạt bởi",
+      "UBND Thành phố Cao Bằng"
+    ],
+    [
+      "Chi nhánh FPT Shop tại Linh Đàm",
+      "nằm tại",
+      "Linh Đàm"
+    ],
+    [
+      "Cửa hàng FPT số 20 Đông Các",
+      "bị phản ánh bán hàng sai nội dung quảng cáo vào",
+      "16/5/2016"
+    ],
+    [
+      "Công ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT",
+      "gọi tắt là",
+      "FPT Retail"
+    ],
+    [
+      "Top 50 công ty kinh doanh hiệu quả nhất Việt Nam 2019",
+      "được công bố bởi",
+      "Tạp chí Nhịp cầu đầu tư"
+    ],
+    [
+      "FPT Shop",
+      "vi phạm",
+      "Vi phạm quảng cáo ngoài trời"
+    ],
+    [
+      "FPT Shop",
+      "mở rộng lĩnh vực kinh doanh sang",
+      "Gia dụng"
+    ],
+    [
+      "Top 4 nhà bán lẻ hàng đầu Việt Nam năm 2017",
+      "được công nhận bởi",
+      "Bộ Công Thương"
+    ],
+    [
+      "Top 500 doanh nghiệp có lợi nhuận tốt nhất năm 2019",
+      "được khảo sát bởi",
+      "Vietnamnet"
+    ],
+    [
+      "một khách hàng",
+      "phản ánh về",
+      "dịch vụ bảo hành"
+    ],
+    [
+      "FPT Retail",
+      "có mã chứng khoán",
+      "FRT"
+    ],
+    [
+      "chăm sóc khách hàng",
+      "được cung cấp tại",
+      "FPT Shop"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 10 Nhà bán lẻ uy tín năm 2019"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 3 công ty uy tín ngành bán lẻ 2019"
+    ],
+    [
+      "FPT Shop",
+      "được bình chọn là",
+      "Nhà bán lẻ được yêu thích nhất 2016"
+    ],
+    [
+      "Top 3 công ty uy tín ngành bán lẻ 2019",
+      "được công bố bởi",
+      "Vietnam Report"
+    ],
+    [
+      "FPT Shop",
+      "kinh doanh",
+      "Máy tính bảng"
+    ],
+    [
+      "Top 10 Nhà bán lẻ uy tín năm 2019",
+      "được khảo sát bởi",
+      "Vietnamnet"
+    ],
+    [
+      "FPT Shop",
+      "đứng thứ 2 về thị phần",
+      "Máy tính xách tay"
+    ],
+    [
+      "FPT Shop",
+      "đạt danh hiệu",
+      "Top 500 doanh nghiệp có lợi nhuận tốt nhất năm 2019"
+    ],
+    [
+      "FPT Shop",
+      "được cấp chứng chỉ",
+      "ISO 9001:2000"
+    ],
+    [
+      "Thương hiệu mạnh Việt Nam",
+      "được tổ chức bởi",
+      "Thời báo Kinh tế Việt Nam"
+    ],
+    [
+      "Vi phạm quảng cáo ngoài trời",
+      "được thông tin bởi",
+      "Sở VH-TT Hà Nội"
+    ],
+    [
+      "FPT Shop",
+      "đạt mốc 100 cửa hàng vào",
+      "2013"
+    ],
+    [
+      "FPT Shop",
+      "đạt mức tăng trưởng nhanh nhất vào",
+      "2015"
+    ],
+    [
+      "Top 100 công ty đại chúng lớn nhất năm 2019",
+      "được bình chọn bởi",
+      "Forbes Vietnam"
+    ],
+    [
+      "Top 50 công ty niêm yết tốt nhất năm 2019",
+      "được bình chọn bởi",
+      "Forbes Vietnam"
+    ],
+    [
+      "Quảng cáo khuyến mãi gây hiểu nhầm",
+      "xảy ra vào",
+      "2019"
+    ],
+    [
+      "một khách hàng",
+      "phản ánh về",
+      "chăm sóc khách hàng"
+    ],
+    [
+      "FPT Shop",
+      "có doanh thu online tăng gấp đôi vào",
+      "2016"
+    ],
+    [
+      "quận Hoàng Mai",
+      "thuộc",
+      "Hà Nội"
+    ],
+    [
+      "Chi nhánh FPT Shop tại Linh Đàm",
+      "là chi nhánh của",
+      "FPT Shop"
+    ],
+    [
+      "FPT Shop",
+      "kinh doanh",
+      "Điện thoại di động"
+    ],
+    [
+      "phường Hoàng Liệt",
+      "thuộc",
+      "quận Hoàng Mai"
+    ],
+    [
+      "Chi nhánh FPT Shop số 8 Láng Hạ",
+      "xảy ra sự việc",
+      "Đánh cắp thông tin nhạy cảm trong quá trình sửa chữa, bảo hành máy tính"
+    ]
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

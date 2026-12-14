@@ -1,0 +1,1286 @@
+{
+  "all_consistency_checks_passed": true,
+  "integrity_checks": {
+    "invalid_nodes": 0,
+    "dangling_edges": 0,
+    "duplicate_triples": 0,
+    "ontology_schema_violations": 0,
+    "cardinality_violations": {
+      "branch_of": 0,
+      "held_in": 0,
+      "located_in": 0,
+      "part_of_region": 0,
+      "has_address": 0,
+      "on_street": 0,
+      "subcategory_of": 0
+    },
+    "cycles_detected_in_dags": {
+      "subsidiary_of": false,
+      "branch_of": false,
+      "brand_of": false,
+      "acquired": false,
+      "part_of": false,
+      "part_of_region": false,
+      "merged_into": false,
+      "subcategory_of": false
+    }
+  },
+  "spatial_coverage_by_label": {
+    "Organization": {
+      "count": 230556,
+      "spatial_attached_pct": 77.26
+    },
+    "Project": {
+      "count": 1307,
+      "spatial_attached_pct": 39.25
+    },
+    "Facility": {
+      "count": 4590,
+      "spatial_attached_pct": 50.65
+    },
+    "Event": {
+      "count": 131,
+      "spatial_attached_pct": 19.85
+    },
+    "Product": {
+      "count": 233,
+      "spatial_attached_pct": 26.61
+    },
+    "ProductionArea": {
+      "count": 500,
+      "spatial_attached_pct": 100.0
+    }
+  },
+  "organization_enrichment": {
+    "organizations_total": 230556,
+    "with_branch_of": 28617,
+    "with_street_address": 21019,
+    "with_tax_code_mst": 1354,
+    "with_gps_coordinates": 22210,
+    "with_phone": 20361,
+    "with_website": 8297
+  },
+  "stratified_edge_samples": {
+    "acquired": [
+      {
+        "start_name": "Nvidia",
+        "type": "acquired",
+        "end_name": "VinBrain",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "NVIDIA đã mua lại "
+      },
+      {
+        "start_name": "Nvidia",
+        "type": "acquired",
+        "end_name": "VinBrain (startup AI y tế của Vingroup, Nvidia mua lại 12/2024)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Nvidia mua lại 12/2024"
+      },
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "acquired",
+        "end_name": "Intellinet Consulting",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Tháng 7 năm 2018, FPT mua 90% cổ phần của Intellinet Consulting (Intellinet), một trong những công ty tư vấn công nghệ có tốc độ tăng trưởng nhanh nhất tại Mỹ."
+      },
+      {
+        "start_name": "Masan Group",
+        "type": "acquired",
+        "end_name": "Công ty CP Dịch vụ Thương mại Tổng hợp WinCommerce (WinMart+)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Tập đoàn Masan mua lại "
+      },
+      {
+        "start_name": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+        "type": "acquired",
+        "end_name": "Nhà thuốc Long Châu",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Năm 2017, Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail) mua lại chuỗi Long Châu khi hệ thống có 4 nhà thuốc tại Thành phố Hồ Chí Minh."
+      }
+    ],
+    "branch_of": [
+      {
+        "start_name": "Cộng Cà Phê (concept bao cấp)",
+        "type": "branch_of",
+        "end_name": "Cộng Cà Phê",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:Cộng Cà Phê"
+      },
+      {
+        "start_name": "Long Châu - 223B Cống Quỳnh, P. Cầu Ông Lãnh, TP. Hồ Chí Minh",
+        "type": "branch_of",
+        "end_name": "FPT Long Châu",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:FPT Long Châu"
+      },
+      {
+        "start_name": "Ding Tea - Ngọc Lâm",
+        "type": "branch_of",
+        "end_name": "Ding Tea",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:Ding Tea"
+      },
+      {
+        "start_name": "Điểm BĐVHX Long Thới (Huyện Tiểu Cần, Trà Vinh)",
+        "type": "branch_of",
+        "end_name": "VNPost",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:VNPost"
+      },
+      {
+        "start_name": "The Alley - Trà Sữa Đài Loan - Nguyễn Thị Thập (Quận 7, TP. Hồ Chí Minh)",
+        "type": "branch_of",
+        "end_name": "The Alley",
+        "source": "gazetteer",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "gazetteer:The Alley"
+      }
+    ],
+    "brand_of": [
+      {
+        "start_name": "Điện Máy Xanh",
+        "type": "brand_of",
+        "end_name": "Công ty CP Đầu tư Thế Giới Di Động",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "GoGi House",
+        "type": "brand_of",
+        "end_name": "Golden Gate Group",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "Vietcombank",
+        "type": "brand_of",
+        "end_name": "Ngân hàng TMCP Ngoại thương Việt Nam",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "TH true mart",
+        "type": "brand_of",
+        "end_name": "Tập đoàn TH",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      },
+      {
+        "start_name": "VNVC",
+        "type": "brand_of",
+        "end_name": "Công ty CP Vacxin Việt Nam",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "data/gazetteer/brands.csv"
+      }
+    ],
+    "develops": [
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Times City",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Khu đô thị Vinhomes Times City do Vinhomes phát triển và vận hành"
+      },
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "develops",
+        "end_name": "Tổ hợp giáo dục FPT UniSchool Hà Nam",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Tháng 5 năm 2022, FPT tổ chức khởi công xây dựng Tổ hợp giáo dục FPT UniSchool Hà Nam - cơ sở tập trung đào tạo các cấp học từ phổ thông đến cao đẳng với quy mô đào tạo 10.000 người theo học, nâng tổng số cơ sở đào tạo tại 14 tỉnh, thành phố."
+      },
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Vinhomes Central Park",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Khu đô thị Vinhomes Central Park do Vinhomes phát triển tại TP.HCM"
+      },
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Vinhomes Smart City",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Đại đô thị Vinhomes Smart City do Vinhomes phát triển"
+      },
+      {
+        "start_name": "Vinhomes",
+        "type": "develops",
+        "end_name": "Vinhomes Ocean Park",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Đại đô thị Vinhomes Ocean Park do Vinhomes phát triển"
+      }
+    ],
+    "endorses": [
+      {
+        "start_name": "Trấn Thành",
+        "type": "endorses",
+        "end_name": "Tiki",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Erik",
+        "type": "endorses",
+        "end_name": "Tiki",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Đông Nhi",
+        "type": "endorses",
+        "end_name": "Heineken",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Tăng Thanh Hà",
+        "type": "endorses",
+        "end_name": "Knorr",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      },
+      {
+        "start_name": "Ngô Thanh Vân",
+        "type": "endorses",
+        "end_name": "Estée Lauder VN",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Brand)', advertising taxonomy"
+      }
+    ],
+    "founded_by": [
+      {
+        "start_name": "Vina Giày",
+        "type": "founded_by",
+        "end_name": "Vũ Chầm",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do ông Vũ Chầm sáng lập"
+      },
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "founded_by",
+        "end_name": "Nguyễn Thành Nam",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Ông Nam là thành viên sáng lập Công ty FPT, Chủ tịch HĐQT của Công ty Phần mềm FPT (FSOFT)."
+      },
+      {
+        "start_name": "FPT Automotive",
+        "type": "founded_by",
+        "end_name": "Tập đoàn FPT",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Tháng 12 năm 2023, FPT thành lập FPT Automotive – Công ty chuyên về dịch vụ và sản phẩm phần mềm cho ngành công nghiệp ô tô."
+      },
+      {
+        "start_name": "Xanh SM (GSM, taxi điện)",
+        "type": "founded_by",
+        "end_name": "Vingroup Phạm Nhật Vượng",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Chủ tịch Vingroup Phạm Nhật Vượng sáng lập"
+      },
+      {
+        "start_name": "PhinDeli",
+        "type": "founded_by",
+        "end_name": "Phạm Đình Nguyên",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do doanh nhân Phạm Đình Nguyên sáng lập"
+      }
+    ],
+    "has_address": [
+      {
+        "start_name": "Blue garden homestay (Ninh Bình)",
+        "type": "has_address",
+        "end_name": "6 Nguyễn Văn Cừ",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "Long Châu - 12B/3 Nguyễn Văn Côn, P. Long Thuận, Tỉnh Đồng Tháp",
+        "type": "has_address",
+        "end_name": "12B/3 Nguyễn Văn Côn",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "Cơm Niêu Cổ Truyền",
+        "type": "has_address",
+        "end_name": "79 Phùng Hưng",
+        "source": "poi_enrichment",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "Cask Bar (Vũng Tàu)",
+        "type": "has_address",
+        "end_name": "12 Quang Trung",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      },
+      {
+        "start_name": "Vincom Center Phạm Ngọc Thạch",
+        "type": "has_address",
+        "end_name": "2 Phạm Ngọc Thạch",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "address:house"
+      }
+    ],
+    "held_in": [
+      {
+        "start_name": "Giải Thưởng Foody - Huế (Tp. Huế, Huế)",
+        "type": "held_in",
+        "end_name": "Thành phố Huế",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Lễ Hội Bia Đức - Danang Beer Fest 2019 (Quận Sơn Trà)",
+        "type": "held_in",
+        "end_name": "Quận Sơn Trà",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Ngày hội Muối Sa Huỳnh (Quảng Ngãi)",
+        "type": "held_in",
+        "end_name": "Quảng Ngãi",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:province"
+      },
+      {
+        "start_name": "Lễ trao giải Khoa học Công nghệ Toàn cầu VinFuture",
+        "type": "held_in",
+        "end_name": "Hà Nội",
+        "source": "seed_verified",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "verified_seed"
+      },
+      {
+        "start_name": "Lễ hội Ánh sáng Vinhomes Ocean Park",
+        "type": "held_in",
+        "end_name": "Hà Nội",
+        "source": "seed_verified",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "verified_seed"
+      }
+    ],
+    "holds_position": [
+      {
+        "start_name": "Phan Đình Việt",
+        "type": "holds_position",
+        "end_name": "Văn Phòng Công Chứng Phan Đình Việt",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng công chứng <Họ Tên>'"
+      },
+      {
+        "start_name": "Nguyễn Thanh Tâm",
+        "type": "holds_position",
+        "end_name": "Văn phòng Luật sư Nguyễn Thanh Tâm (Cần Thơ)",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng luật sư <Họ Tên>'"
+      },
+      {
+        "start_name": "Hà Thị Hoàn",
+        "type": "holds_position",
+        "end_name": "Văn Phòng Công Chứng Hà Thị Hoàn",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng công chứng <Họ Tên>'"
+      },
+      {
+        "start_name": "Hoàng Nam Tiến",
+        "type": "holds_position",
+        "end_name": "FPT Software (xuất khẩu phần mềm)",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Hoàng Nam Tiến, thành viên hội đồng sáng lập, nguyên Ủy viên HĐQT FPT, nguyên Chủ tịch FPT Software, nguyên Chủ tịch FPT Telecom"
+      },
+      {
+        "start_name": "Hoàng Thị Thanh Thủy",
+        "type": "holds_position",
+        "end_name": "Văn Phòng Công Chứng Hoàng Thị Thanh Thủy",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Trưởng văn phòng công chứng <Họ Tên>'"
+      }
+    ],
+    "hosts": [
+      {
+        "start_name": "Vinhomes Ocean Park",
+        "type": "hosts",
+        "end_name": "Lễ hội Ánh sáng Vinhomes Ocean Park",
+        "source": "seed_verified",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Sự kiện lễ hội cộng đồng tổ chức tại Vinhomes Ocean Park"
+      },
+      {
+        "start_name": "Times City",
+        "type": "hosts",
+        "end_name": "Hội chợ Xuân Times City",
+        "source": "seed_verified",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "Hoạt động hội chợ lễ hội thương mại tổ chức tại quảng trường & TTTM Times City"
+      },
+      {
+        "start_name": "Times City",
+        "type": "hosts",
+        "end_name": "Nhạc nước Times City",
+        "source": "seed_verified",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Quảng trường nhạc nước trung tâm thuộc Khu đô thị Times City"
+      }
+    ],
+    "in_category": [
+      {
+        "start_name": "Tuệ Lâm Spa",
+        "type": "in_category",
+        "end_name": "Spa y tế & wellness có giấy phép (cơ sở chăm sóc-thư giãn-trị liệu không phẫu thuật có phép dịch vụ y tế: day spa, wellness, chăm sóc da không xâm lấn)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Nhà Hàng MỴ Bp - Ẩm Thực Việt (Thị xã Đồng Xoài, Bình Phước)",
+        "type": "in_category",
+        "end_name": "Nhà hàng & quán ăn (cơ sở ăn uống có địa điểm — mọi loại hình ẩm thực)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Công ty Điện lực Cần Thơ",
+        "type": "in_category",
+        "end_name": "Lưới điện & truyền tải",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Bánh mì Lagu Nguyễn Huệ",
+        "type": "in_category",
+        "end_name": "Nhà hàng & quán ăn (cơ sở ăn uống có địa điểm — mọi loại hình ẩm thực)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Tiệm Chú Thái - Cafe & Trà Sữa (Thành Phố Vị Thanh, Hậu Giang)",
+        "type": "in_category",
+        "end_name": "Cà phê & quán đồ uống (coffee shop, trà sữa, quán nước có địa điểm)",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      }
+    ],
+    "invests_in": [
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Meliá Vinpearl Waterpark Hà Tĩnh",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Công viên Vinpearl Safari Phú Quốc",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Tập đoàn Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "VinUniversity (Đại học VinUni)",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Tập đoàn Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Melia Vinpearl Hai Phong Rivera",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "invests_in",
+        "end_name": "Melia Vinpearl Hà Tĩnh",
+        "source": "desc_rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "do Vingroup đầu tư"
+      }
+    ],
+    "located_in": [
+      {
+        "start_name": "512 Hùng Vương",
+        "type": "located_in",
+        "end_name": "Phường Móng Cái 3",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "address_admin_attachment"
+      },
+      {
+        "start_name": "AQ Cafe (Quận Hải Châu, Đà Nẵng)",
+        "type": "located_in",
+        "end_name": "Quận Hải Châu",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Bếp Nhà Hương - Chân Gà Sốt Thái (Quận 6, TP.HCM)",
+        "type": "located_in",
+        "end_name": "Quận 6",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Bún Cá - Đằng Lâm (Quận Hải An)",
+        "type": "located_in",
+        "end_name": "Quận Hải An",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      },
+      {
+        "start_name": "Phong Lan Quán - Bún Cá Rô Đồng (Quận 10, TP.HCM)",
+        "type": "located_in",
+        "end_name": "Quận 10",
+        "source": "rule",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "paren:district"
+      }
+    ],
+    "member_of": [
+      {
+        "start_name": "Trường Cao đẳng Công nghệ Hà Nội (HITECH)",
+        "type": "member_of",
+        "end_name": "Trường Cao đẳng FPT Polytechnic",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Cũng trong năm 2019, lần lượt chương trình đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Công nghệ Swinburne (Australia) cấp (thông qua việc liên kết và thành lập Đại học Công nghệ Swinburne tại Việt Nam) và sự gia nhập của Trường Cao đẳng Công nghệ Hà Nội (HITECH) (hòa nhập vào mạng lưới trường Cao đẳng FPT Polytechnic vào năm 2020)."
+      },
+      {
+        "start_name": "Nguyễn Ngọc Kiều Duy",
+        "type": "member_of",
+        "end_name": "Trường Đại học FPT",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Nguyễn Ngọc Kiều Duy, Hoa hậu quốc gia Việt Nam 2024, sinh viên Đại học FPT"
+      },
+      {
+        "start_name": "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+        "type": "member_of",
+        "end_name": "FPT Education",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+      },
+      {
+        "start_name": "Trường Đại học FPT",
+        "type": "member_of",
+        "end_name": "Mạng lưới các trường Đại học Đông Nam Á",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA)."
+      },
+      {
+        "start_name": "Trường THPT FPT Cần Thơ",
+        "type": "member_of",
+        "end_name": "FPT Education",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Năm 2019 và 2020, FPT Education liên tiếp mở rộng mạng lưới giáo dục phổ thông đến Cần Thơ (Trường THPT FPT Cần Thơ), Đà Nẵng (Trường Tiểu học - THCS - THPT FPT Đà Nẵng), Quy Nhơn (Trường THPT FPT Quy Nhơn)."
+      }
+    ],
+    "merged_into": [
+      {
+        "start_name": "Xã Nà Hẩu",
+        "type": "merged_into",
+        "end_name": "Xã Tân Hợp",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Tân Thành",
+        "type": "merged_into",
+        "end_name": "Xã Mộc Hoá",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Quảng Thạch",
+        "type": "merged_into",
+        "end_name": "Xã Tiên Trang",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Tân Tây",
+        "type": "merged_into",
+        "end_name": "Xã Tân Tây",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      },
+      {
+        "start_name": "Xã Đắk Búk So",
+        "type": "merged_into",
+        "end_name": "Xã Tuy Đức",
+        "source": "gazetteer",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "2025_ward_merger_notes"
+      }
+    ],
+    "on_street": [
+      {
+        "start_name": "18-20 Phạm Phú Thứ",
+        "type": "on_street",
+        "end_name": "Phạm Phú Thứ",
+        "source": "rule",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "street:house"
+      },
+      {
+        "start_name": "Five Star Vietnam - Quốc Lộ 30 (Huyện Cao Lãnh, Đồng Tháp)",
+        "type": "on_street",
+        "end_name": "Quốc Lộ 30",
+        "source": "rule",
+        "confidence": 0.82,
+        "status": "accepted",
+        "evidence": "street_only:prefixed"
+      },
+      {
+        "start_name": "Út Trang Bánh Tráng Siêu Cay - Võ Văn Ngân (Tp. Thủ Đức, TP. HCM)",
+        "type": "on_street",
+        "end_name": "Võ Văn Ngân",
+        "source": "rule",
+        "confidence": 0.82,
+        "status": "accepted",
+        "evidence": "street_only:lexicon"
+      },
+      {
+        "start_name": "Bún Bò Huế - Hùng Vương (Hải Phòng)",
+        "type": "on_street",
+        "end_name": "Hùng Vương",
+        "source": "rule",
+        "confidence": 0.82,
+        "status": "accepted",
+        "evidence": "street_only:lexicon"
+      },
+      {
+        "start_name": "128 Phạm Văn Đồng",
+        "type": "on_street",
+        "end_name": "Phạm Văn Đồng",
+        "source": "poi_enrichment",
+        "confidence": 0.9,
+        "status": "accepted",
+        "evidence": "street:house"
+      }
+    ],
+    "operates": [
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Cộng Hòa",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Đà Nẵng (Ngô Quyền)",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Nha Trang",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Cao Lãnh",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc hệ thống Vincom Retail"
+      },
+      {
+        "start_name": "Vincom Retail",
+        "type": "operates",
+        "end_name": "Vincom Plaza Cà Mau",
+        "source": "desc_rule",
+        "confidence": 0.94,
+        "status": "accepted",
+        "evidence": "thuộc dòng Vincom Plaza của Vincom Retail"
+      }
+    ],
+    "operates_in": [
+      {
+        "start_name": "Gà Rán Atlas - Gà Rán - VIncom Ocean Park (Quận Hà Đông, Hà Nội)",
+        "type": "operates_in",
+        "end_name": "VIncom Ocean Park",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      },
+      {
+        "start_name": "Takoyaki - Chợ Đêm Sơn Trà (Quận Sơn Trà)",
+        "type": "operates_in",
+        "end_name": "Chợ Đêm Sơn Trà",
+        "source": "rule",
+        "confidence": 0.84,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Facility'"
+      },
+      {
+        "start_name": "Bột Chiên - Chung Cư Nguyễn Thiện Thuật (Quận 3, TP.HCM)",
+        "type": "operates_in",
+        "end_name": "Chung Cư Nguyễn Thiện Thuật",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      },
+      {
+        "start_name": "Cơm Gà Kho 3 - Khu Công Nghiệp Vân Trung (Huyện Yên Dũng, Bắc Giang)",
+        "type": "operates_in",
+        "end_name": "Khu Công Nghiệp Vân Trung",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      },
+      {
+        "start_name": "Phúc Long - Vincom Ocean City (Huyện Văn Giang, Hưng Yên)",
+        "type": "operates_in",
+        "end_name": "Vincom Ocean City",
+        "source": "rule",
+        "confidence": 0.86,
+        "status": "accepted",
+        "evidence": "pattern 'Tenant - Project'"
+      }
+    ],
+    "organizes": [
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "organizes",
+        "end_name": "Diễn đàn Công nghệ FPT Techday",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Diễn đàn công nghệ thường niên do Tập đoàn FPT tổ chức"
+      },
+      {
+        "start_name": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+        "type": "organizes",
+        "end_name": "Đại hội đồng cổ đông năm 2020",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Ngày 28/5/2020, Công ty Bán lẻ Kỹ thuật số FPT tổ chức họp Đại hội đồng cổ đông năm 2020."
+      }
+    ],
+    "owns": [
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "owns",
+        "end_name": "Công ty CP VinBigData",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Vingroup góp 99%"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "owns",
+        "end_name": "Công ty CP VinAI (Long Biên, Hà Nội)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Vingroup góp 99,8%"
+      },
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "owns",
+        "end_name": "Trường Đại học FPT",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Trường do Tập đoàn FPT đầu tư 100% vốn, trở thành trường đại học đầu tiên do doanh nghiệp thành lập tại Việt Nam."
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "owns",
+        "end_name": "Công ty CP VinBigData (Long Biên, Hà Nội)",
+        "source": "desc_rule",
+        "confidence": 0.92,
+        "status": "accepted",
+        "evidence": "Vingroup góp 99%"
+      },
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "owns",
+        "end_name": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Tháng 8 năm 2017, FPT chuyển nhượng 30% vốn tại Công ty Cổ phần Bán lẻ kỹ thuật số FPT (FPT Retail) cho Vina Capital và Dragon Capital, giảm tỷ lệ sở hữu của Công ty tại FPT Retail xuống còn 55%."
+      }
+    ],
+    "part_of": [
+      {
+        "start_name": "Tuyến đường mỏ apatit Lào Cai về nhà máy tuyển",
+        "type": "part_of",
+        "end_name": "nhà máy tuyển",
+        "source": "rule",
+        "confidence": 0.84,
+        "status": "accepted",
+        "evidence": "pattern 'Sub-unit of parent facility'"
+      },
+      {
+        "start_name": "Trạm biến áp 110kV nhà máy điện gió",
+        "type": "part_of",
+        "end_name": "nhà máy điện gió",
+        "source": "rule",
+        "confidence": 0.84,
+        "status": "accepted",
+        "evidence": "pattern 'Sub-unit of parent facility'"
+      },
+      {
+        "start_name": "Vincom Mega Mall Times City",
+        "type": "part_of",
+        "end_name": "Times City",
+        "source": "seed_verified",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "TTTM Vincom Mega Mall Times City nằm trong quần thể Khu đô thị Times City (458 Minh Khai)"
+      }
+    ],
+    "part_of_region": [
+      {
+        "start_name": "Xã Tân Phước Hưng",
+        "type": "part_of_region",
+        "end_name": "Cần Thơ",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      },
+      {
+        "start_name": "Xã Nhơn Hoà",
+        "type": "part_of_region",
+        "end_name": "Huyện Tân Thạnh",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      },
+      {
+        "start_name": "Phường Phước Thắng",
+        "type": "part_of_region",
+        "end_name": "TP.HCM",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      },
+      {
+        "start_name": "Phường Phú Thượng",
+        "type": "part_of_region",
+        "end_name": "Hà Nội",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      },
+      {
+        "start_name": "Phường Hoằng Quang",
+        "type": "part_of_region",
+        "end_name": "Thành phố Thanh Hóa",
+        "source": "gazetteer",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "vn_admin_official"
+      }
+    ],
+    "participates_in": [
+      {
+        "start_name": "Phạm Nhật Vượng",
+        "type": "participates_in",
+        "end_name": "Lễ trao giải Khoa học Công nghệ Toàn cầu VinFuture",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Ông Phạm Nhật Vượng đồng sáng lập và tham dự Lễ trao giải VinFuture"
+      },
+      {
+        "start_name": "FPT Telecom",
+        "type": "participates_in",
+        "end_name": "Lead the Speed - Dẫn đầu tốc độ",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Tháng 8/2025: FPT Telecom ra mắt giải pháp Internet SpeedX tại sự kiện \"Lead the Speed - Dẫn đầu tốc độ\" ngày 22/8/2025, tích hợp công nghệ XGS-PON (tốc độ đối xứng 10Gbps) và chuẩn WiFi 7 (IEEE 802.11be)."
+      }
+    ],
+    "partner_of": [
+      {
+        "start_name": "FPT Play",
+        "type": "partner_of",
+        "end_name": "TikTok",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Ngày 5 tháng 7, FPT Play chính thức ký kết biên bản ghi nhớ đối tác chiến lược cùng TikTok, đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam."
+      },
+      {
+        "start_name": "FPT Play",
+        "type": "partner_of",
+        "end_name": "Đội xe container Vận tải Tân Cảng (TCL)",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Từ năm 2019, FPT Play phối hợp cùng TCL đồng thực hiện chương trình \"Rạp phim trường em\" hướng đến đối tượng học sinh vùng sâu, vùng xa khu vực miền Trung Việt Nam."
+      },
+      {
+        "start_name": "FPT Play",
+        "type": "partner_of",
+        "end_name": "VPF",
+        "source": "llm",
+        "confidence": 0.5,
+        "status": "candidate",
+        "evidence": "Cuối năm, FPT Play và VPF phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League."
+      },
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "partner_of",
+        "end_name": "Mila",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Tháng 6 năm 2020, FPT ký kết thỏa thuận hợp tác chiến lược với Viện nghiên cứu trí tuệ nhân tạo hàng đầu thế giới Mila, mở ra cơ hội cọ xát, nâng cao năng lực công nghệ cho cộng đồng công nghệ trẻ của Việt Nam."
+      },
+      {
+        "start_name": "Tập đoàn FPT",
+        "type": "partner_of",
+        "end_name": "TreSemi",
+        "source": "llm",
+        "confidence": 0.7,
+        "status": "accepted",
+        "evidence": "Khai mở loạt cơ hội hợp tác quốc tế trong ngành bán dẫn với các tập đoàn công nghệ lớn của Mỹ: Silvaco và TreSemi, đồng thời nhận đơn đặt hàng 70 triệu đơn vị chíp bán dẫn."
+      }
+    ],
+    "produces": [
+      {
+        "start_name": "Vùng thanh long Hàm Thuận Nam",
+        "type": "produces",
+        "end_name": "Nhãn hiệu thanh long Bình Thuận",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'thanh long' and place"
+      },
+      {
+        "start_name": "Vùng sầu riêng Đắk Lắk (Krông Pắc)",
+        "type": "produces",
+        "end_name": "Chỉ dẫn địa lý sầu riêng Krông Pắc",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'sầu riêng' and place"
+      },
+      {
+        "start_name": "Vùng dừa Bến Tre",
+        "type": "produces",
+        "end_name": "Nhãn hiệu dừa Bến Tre",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'dừa' and place"
+      },
+      {
+        "start_name": "Vùng dừa Bến Tre (chổi dừa)",
+        "type": "produces",
+        "end_name": "Nhãn hiệu dừa Bến Tre",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'dừa' and place"
+      },
+      {
+        "start_name": "Vùng thanh long Hàm Tân Bình Thuận",
+        "type": "produces",
+        "end_name": "Chỉ dẫn địa lý thanh long Bình Thuận",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "same crop 'thanh long' and place"
+      }
+    ],
+    "sponsors": [
+      {
+        "start_name": "Tập đoàn Trung Nguyên Legend",
+        "type": "sponsors",
+        "end_name": "Lễ hội Cà phê Buôn Ma Thuột",
+        "source": "seed_verified",
+        "confidence": 0.95,
+        "status": "accepted",
+        "evidence": "Trung Nguyên Legend đồng hành và tài trợ Lễ hội Cà phê Buôn Ma Thuột"
+      },
+      {
+        "start_name": "Tập đoàn Vingroup",
+        "type": "sponsors",
+        "end_name": "Lễ trao giải Khoa học Công nghệ Toàn cầu VinFuture",
+        "source": "seed_verified",
+        "confidence": 0.98,
+        "status": "accepted",
+        "evidence": "Quỹ VinFuture do ông Phạm Nhật Vượng và Tập đoàn Vingroup sáng lập tài trợ"
+      }
+    ],
+    "subcategory_of": [
+      {
+        "start_name": "Thương hiệu giày dép & túi xách / phụ kiện da nội địa",
+        "type": "subcategory_of",
+        "end_name": "Thương hiệu thời trang nội địa",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Lắp dựng kết cấu thép",
+        "type": "subcategory_of",
+        "end_name": "Xây dựng & Thi công",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Trung tâm tin học & kỹ năng số (đào tạo tin học văn phòng, lập trình-coding, thiết kế đồ hoạ, kỹ năng số; gồm trung tâm có chứng chỉ & học viện IT tư nhân)",
+        "type": "subcategory_of",
+        "end_name": "Trung tâm tin học & kỹ năng số",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Công ty môi trường đô thị (pháp nhân vận hành)",
+        "type": "subcategory_of",
+        "end_name": "Dịch vụ môi trường & công ích đô thị",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      },
+      {
+        "start_name": "Vận tải hàng hóa đường sắt tư nhân",
+        "type": "subcategory_of",
+        "end_name": "Vận tải, logistics & bưu chính tư nhân",
+        "source": "taxonomy",
+        "confidence": 1.0,
+        "status": "accepted",
+        "evidence": "attrs.path"
+      }
+    ],
+    "subsidiary_of": [
+      {
+        "start_name": "Nhà hàng Anăn Saigon (Michelin star)",
+        "type": "subsidiary_of",
+        "end_name": "Bếp Gia Restaurant Hà Nội (Michelin Star)",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(Michelin star)'"
+      },
+      {
+        "start_name": "Homestay Mạch Thông (Pác Ngòi, Ba Bể)",
+        "type": "subsidiary_of",
+        "end_name": "Hoành Tứ Homestay (Pác Ngòi, Ba Bể)",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(Pác Ngòi)'"
+      },
+      {
+        "start_name": "PTN trọng điểm về Vật liệu và Linh kiện Điện tử (Viện Khoa học Vật liệu)",
+        "type": "subsidiary_of",
+        "end_name": "Viện Khoa học Vật liệu",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(Viện Khoa học Vật liệu)'"
+      },
+      {
+        "start_name": "Tập đoàn Than - Khoáng sản (TKV)",
+        "type": "subsidiary_of",
+        "end_name": "Công ty Than Cọc Sáu (TKV)",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(TKV)'"
+      },
+      {
+        "start_name": "Công ty TNHH New Apparel Far Eastern (Việt Nam)",
+        "type": "subsidiary_of",
+        "end_name": "Công ty Cơ khí Z179 (Việt Nam)",
+        "source": "rule",
+        "confidence": 0.88,
+        "status": "accepted",
+        "evidence": "parenthetical group '(Việt Nam)'"
+      }
+    ],
+    "supplies": [
+      {
+        "start_name": "VinFast",
+        "type": "supplies",
+        "end_name": "Xanh SM / Green SM (ứng dụng gọi xe điện của GSM — công ty của nhà sáng lập Vingroup, không phải công ty con Vingroup)",
+        "source": "seed_verified",
+        "confidence": 0.96,
+        "status": "accepted",
+        "evidence": "Mô tả bản ghi Xanh SM trong branch_E.jsonl: sử dụng 100% xe điện VinFast"
+      }
+    ],
+    "works_for": [
+      {
+        "start_name": "Hoàng Văn Ngọc",
+        "type": "works_for",
+        "end_name": "Công ty TNHH Phần mềm Tinh Vân (Tinhvan)",
+        "source": "rule",
+        "confidence": 0.8,
+        "status": "accepted",
+        "evidence": "pattern 'Name (Org)', non-advertising taxonomy"
+      }
+    ]
+  }
+}

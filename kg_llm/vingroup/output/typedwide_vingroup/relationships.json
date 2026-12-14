@@ -1,0 +1,1576 @@
+[
+ {
+  "start": "vingroup",
+  "type": "founded_by",
+  "end": "một nhóm các du học sinh người việt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vingroup (tên đầy đủ: Tập đoàn Vingroup - Công ty CP) là một tập đoàn đa ngành của Việt Nam được thành lập vào ngày 8 tháng 8 năm 1993 bởi một nhóm các du học sinh người Việt với tiền thân là công ty Technocom chuyên về sản xuất mì ăn liền tại Ukraina.",
+   "date": "8 tháng 8 năm 1993"
+  }
+ },
+ {
+  "start": "technocom",
+  "type": "located_in",
+  "end": "ukraina",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vingroup (tên đầy đủ: Tập đoàn Vingroup - Công ty CP) là một tập đoàn đa ngành của Việt Nam được thành lập vào ngày 8 tháng 8 năm 1993 bởi một nhóm các du học sinh người Việt với tiền thân là công ty Technocom chuyên về sản xuất mì ăn liền tại Ukraina."
+  }
+ },
+ {
+  "start": "vinpearl",
+  "type": "located_in",
+  "end": "nha trang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vinpearl: tên đầy đủ là Công ty Cổ phần Vinpearl, tiền thân là Công ty TNHH Đầu tư Phát triển Du lịch, Thương mại và Dịch vụ Hòn Tre, được thành lập ngày 25 tháng 7 năm 2001 tại Nha Trang."
+  }
+ },
+ {
+  "start": "vincom center bà triệu",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2004, khai trương Vincom Center Bà Triệu, trung tâm thương mại (TTTM) hiện đại đầu tiên tại Hà Nội."
+  }
+ },
+ {
+  "start": "vinpearl land",
+  "type": "located_in",
+  "end": "hòn tre",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2006, khai trương khu vui chơi giải trí Vinpearl Land, biển đảo Hòn Tre, Nha Trang, Khánh Hòa."
+  }
+ },
+ {
+  "start": "vinpearl land",
+  "type": "located_in",
+  "end": "nha trang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2006, khai trương khu vui chơi giải trí Vinpearl Land, biển đảo Hòn Tre, Nha Trang, Khánh Hòa."
+  }
+ },
+ {
+  "start": "vinpearl land",
+  "type": "located_in",
+  "end": "khánh hòa",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2006, khai trương khu vui chơi giải trí Vinpearl Land, biển đảo Hòn Tre, Nha Trang, Khánh Hòa."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 9 năm 2009, Tập đoàn Technocom tại Việt Nam đổi tên thành Tập đoàn Vingroup, chuyển trụ sở từ Kharkov (Ukraina) về Hà Nội."
+  }
+ },
+ {
+  "start": "vincom center đồng khởi",
+  "type": "located_in",
+  "end": "thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2010, khai trương dự án Vincom Center Đồng Khởi tại Thành phố Hồ Chí Minh."
+  }
+ },
+ {
+  "start": "bệnh viện đa khoa quốc tế vinmec",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 7/1/2012: Khánh thành Bệnh viện Đa khoa Quốc tế Vinmec, là bệnh viện theo mô hình bệnh viện khách sạn, tại Vinhomes Times City Hà Nội."
+  }
+ },
+ {
+  "start": "vinhomes times city",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 7/1/2012: Khánh thành Bệnh viện Đa khoa Quốc tế Vinmec, là bệnh viện theo mô hình bệnh viện khách sạn, tại Vinhomes Times City Hà Nội."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "member_of",
+  "end": "diễn đàn kinh tế thế giới",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 1/2013: Vingroup trở thành thành viên sáng lập của Diễn đàn Kinh tế Thế giới.",
+   "role": "thành viên sáng lập"
+  }
+ },
+ {
+  "start": "warburg pincus",
+  "type": "invests_in",
+  "end": "vincom retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 5/2013: Hợp tác đầu tư với Warburg Pincus - Quỹ đầu tư hàng đầu thế giới, thu hút 200 triệu USD vào Công ty cổ phần Vincom Retail.",
+   "amount": "200 triệu USD"
+  }
+ },
+ {
+  "start": "vinhomes central park",
+  "type": "located_in",
+  "end": "thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2014, khởi công dự án phức hợp Vinhomes Central Park tại thành phố Hồ Chí Minh."
+  }
+ },
+ {
+  "start": "vinsmart",
+  "type": "partner_of",
+  "end": "bq",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Thành lập công ty VinSmart trong lĩnh vực sản xuất điện thoại với việc hợp tác với hãng BQ - Tây Ban Nha.",
+   "scope": "hợp tác trong lĩnh vực sản xuất điện thoại"
+  }
+ },
+ {
+  "start": "vccorp",
+  "type": "partner_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 16/09/2019, mạng xã hội dành cho người Việt LOTUS sẽ được chính thức ra mắt bản beta, đây là dự án kế thừa dự án mạng xã hội Viva Việt Nam trước đó, Lotus được Công ty CP VCCorp hợp tác góp vốn cùng Vingroup.",
+   "scope": "góp vốn vào dự án LOTUS"
+  }
+ },
+ {
+  "start": "vccorp",
+  "type": "invests_in",
+  "end": "lotus",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 16/09/2019, mạng xã hội dành cho người Việt LOTUS sẽ được chính thức ra mắt bản beta, đây là dự án kế thừa dự án mạng xã hội Viva Việt Nam trước đó, Lotus được Công ty CP VCCorp hợp tác góp vốn cùng Vingroup."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "invests_in",
+  "end": "lotus",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 16/09/2019, mạng xã hội dành cho người Việt LOTUS sẽ được chính thức ra mắt bản beta, đây là dự án kế thừa dự án mạng xã hội Viva Việt Nam trước đó, Lotus được Công ty CP VCCorp hợp tác góp vốn cùng Vingroup."
+  }
+ },
+ {
+  "start": "vinpearl air",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 7, năm 2019: thành lập hãng hàng không Vinpearl Air tại khu đô thị sinh thái Vinhomes Riverside, Long Biên, Hà Nội, với tiền thân là Công ty CP Phát triển du lịch VinAsia."
+  }
+ },
+ {
+  "start": "vinsmart",
+  "type": "produces",
+  "end": "điện thoại vsmart",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 12 năm 2019, Vinsmart (đơn vị sản xuất điện thoại Vsmart) ra mắt 4 mẫu TV Vinsmart sử dụng tấm nền LED 4K HDR của LG, sản xuất tại nhà máy Vsmart thứ 2.",
+   "since": "Tháng 12 năm 2019"
+  }
+ },
+ {
+  "start": "vinsmart",
+  "type": "produces",
+  "end": "tv vinsmart",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 12 năm 2019, Vinsmart (đơn vị sản xuất điện thoại Vsmart) ra mắt 4 mẫu TV Vinsmart sử dụng tấm nền LED 4K HDR của LG, sản xuất tại nhà máy Vsmart thứ 2.",
+   "since": "Tháng 12 năm 2019"
+  }
+ },
+ {
+  "start": "lg",
+  "type": "supplies",
+  "end": "vinsmart",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 12 năm 2019, Vinsmart (đơn vị sản xuất điện thoại Vsmart) ra mắt 4 mẫu TV Vinsmart sử dụng tấm nền LED 4K HDR của LG, sản xuất tại nhà máy Vsmart thứ 2.",
+   "product": "tấm nền LED 4K HDR",
+   "since": "Tháng 12 năm 2019"
+  }
+ },
+ {
+  "start": "nhà máy vsmart thứ 2",
+  "type": "produces",
+  "end": "tv vinsmart",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 12 năm 2019, Vinsmart (đơn vị sản xuất điện thoại Vsmart) ra mắt 4 mẫu TV Vinsmart sử dụng tấm nền LED 4K HDR của LG, sản xuất tại nhà máy Vsmart thứ 2.",
+   "since": "Tháng 12 năm 2019"
+  }
+ },
+ {
+  "start": "giáo dục văn lang",
+  "type": "owns",
+  "end": "trung tâm bóng đá trẻ pvf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 02 tháng 02 năm 2021, trao tặng trung tâm bóng đá trẻ PVF cho Tập đoàn giáo dục Văn Lang."
+  }
+ },
+ {
+  "start": "vinbus",
+  "type": "operates",
+  "end": "tuyến xe buýt điện đầu tiên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 8 tháng 4 năm 2021, VinBus đưa vào vận hành tuyến xe buýt điện đầu tiên, chạy trong nội khu đô thị Vinhomes Ocean Park (Gia Lâm, Hà Nội).",
+   "since": "Ngày 8 tháng 4 năm 2021"
+  }
+ },
+ {
+  "start": "tuyến xe buýt điện đầu tiên",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 8 tháng 4 năm 2021, VinBus đưa vào vận hành tuyến xe buýt điện đầu tiên, chạy trong nội khu đô thị Vinhomes Ocean Park (Gia Lâm, Hà Nội)."
+  }
+ },
+ {
+  "start": "vinhomes ocean park",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 8 tháng 4 năm 2021, VinBus đưa vào vận hành tuyến xe buýt điện đầu tiên, chạy trong nội khu đô thị Vinhomes Ocean Park (Gia Lâm, Hà Nội)."
+  }
+ },
+ {
+  "start": "phú quốc united center",
+  "type": "located_in",
+  "end": "phú quốc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 21 tháng 4 năm 2021, khai trương Phú Quốc United Center, quần thể nghỉ dưỡng, vui chơi, giải trí rộng hơn 1.000 ha ở phía bắc đảo Phú Quốc."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "participates_in",
+  "end": "ces 2022",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 1 năm 2022, tại triển lãm CES 2022, VinFast công bố sẽ dừng sản xuất ô tô chạy xăng từ cuối năm 2022 để chuyển hẳn sang xe điện.",
+   "date": "Tháng 1 năm 2022"
+  }
+ },
+ {
+  "start": "vinspeed",
+  "type": "invests_in",
+  "end": "dự án đường sắt tốc độ cao bắc nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 14 tháng 5, VinSpeed đăng ký đầu tư dự án đường sắt tốc độ cao Bắc – Nam với tổng vốn khoảng 61,35 tỷ USD, trong đó đề xuất vay vốn Nhà nước không tính lãi cho 80% tổng vốn.",
+   "amount": "khoảng 61,35 tỷ USD",
+   "date": "Ngày 14 tháng 5"
+  }
+ },
+ {
+  "start": "vinspeed",
+  "type": "develops",
+  "end": "tuyến đường sắt tốc độ cao hà nội quảng ninh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 12 tháng 4 năm 2026, khởi công tuyến đường sắt tốc độ cao Hà Nội – Quảng Ninh dài 120,2 km, tốc độ thiết kế tối đa 350 km/h, tổng vốn hơn 147.000 tỷ đồng, do VinSpeed làm chủ đầu tư."
+  }
+ },
+ {
+  "start": "tuyến đường sắt tốc độ cao hà nội quảng ninh",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 12 tháng 4 năm 2026, khởi công tuyến đường sắt tốc độ cao Hà Nội – Quảng Ninh dài 120,2 km, tốc độ thiết kế tối đa 350 km/h, tổng vốn hơn 147.000 tỷ đồng, do VinSpeed làm chủ đầu tư."
+  }
+ },
+ {
+  "start": "tuyến đường sắt tốc độ cao hà nội quảng ninh",
+  "type": "located_in",
+  "end": "quảng ninh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 12 tháng 4 năm 2026, khởi công tuyến đường sắt tốc độ cao Hà Nội – Quảng Ninh dài 120,2 km, tốc độ thiết kế tối đa 350 km/h, tổng vốn hơn 147.000 tỷ đồng, do VinSpeed làm chủ đầu tư."
+  }
+ },
+ {
+  "start": "vinpearl",
+  "type": "owns",
+  "end": "vinpearl nha trang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinpearl (Du lịch – giải trí): Vinpearl đang sở hữu những tổ hợp và dự án du lịch Việt Nam như Vinpearl Nha Trang, Vinpearl Đà Nẵng và hàng loạt dự án khác như Vinpearl Làng Vân, Vinpearl Hải Giang..."
+  }
+ },
+ {
+  "start": "vinpearl",
+  "type": "owns",
+  "end": "vinpearl đà nẵng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinpearl (Du lịch – giải trí): Vinpearl đang sở hữu những tổ hợp và dự án du lịch Việt Nam như Vinpearl Nha Trang, Vinpearl Đà Nẵng và hàng loạt dự án khác như Vinpearl Làng Vân, Vinpearl Hải Giang..."
+  }
+ },
+ {
+  "start": "vinpearl",
+  "type": "owns",
+  "end": "vinpearl làng vân",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinpearl (Du lịch – giải trí): Vinpearl đang sở hữu những tổ hợp và dự án du lịch Việt Nam như Vinpearl Nha Trang, Vinpearl Đà Nẵng và hàng loạt dự án khác như Vinpearl Làng Vân, Vinpearl Hải Giang..."
+  }
+ },
+ {
+  "start": "vinpearl",
+  "type": "owns",
+  "end": "vinpearl hải giang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vinpearl (Du lịch – giải trí): Vinpearl đang sở hữu những tổ hợp và dự án du lịch Việt Nam như Vinpearl Nha Trang, Vinpearl Đà Nẵng và hàng loạt dự án khác như Vinpearl Làng Vân, Vinpearl Hải Giang..."
+  }
+ },
+ {
+  "start": "bệnh viện đa khoa quốc tế vinmec",
+  "type": "branch_of",
+  "end": "vinmec",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "VinMec (Dịch vụ y tế): Gồm Bệnh viện Đa khoa Quốc tế VinMec tại Khu đô thị Times City Hà Nội, phòng khám Đa khoa Quốc tế Vinmec Royal City,v.v."
+  }
+ },
+ {
+  "start": "phòng khám đa khoa quốc tế vinmec royal city",
+  "type": "branch_of",
+  "end": "vinmec",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "VinMec (Dịch vụ y tế): Gồm Bệnh viện Đa khoa Quốc tế VinMec tại Khu đô thị Times City Hà Nội, phòng khám Đa khoa Quốc tế Vinmec Royal City,v.v."
+  }
+ },
+ {
+  "start": "bệnh viện đa khoa quốc tế vinmec",
+  "type": "located_in",
+  "end": "khu đô thị times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "VinMec (Dịch vụ y tế): Gồm Bệnh viện Đa khoa Quốc tế VinMec tại Khu đô thị Times City Hà Nội, phòng khám Đa khoa Quốc tế Vinmec Royal City,v.v."
+  }
+ },
+ {
+  "start": "vinschool",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiện tại hệ thống đang có 27 cơ sở tại Hà Nội và TP Hồ Chí Minh với 23.000 học sinh."
+  }
+ },
+ {
+  "start": "trường đại học y vinmec",
+  "type": "subsidiary_of",
+  "end": "vinuni",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinUni: Giáo dục đại học: Trường Đại học Y Vinmec và Trường Đại học Quốc tế VinUni."
+  }
+ },
+ {
+  "start": "trường đại học quốc tế vinuni",
+  "type": "subsidiary_of",
+  "end": "vinuni",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinUni: Giáo dục đại học: Trường Đại học Y Vinmec và Trường Đại học Quốc tế VinUni."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "đại học cornell",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tập đoàn Vingroup đã chính thức ký thỏa thuận hợp tác chiến lược với hai trường thuộc Top 20 Đại học tốt nhất thế giới là Đại học Cornell và Đại học Pennsylvania (\"Penn\"), Hoa Kỳ, thuộc nhóm Đại học Ivy League.",
+   "scope": "hợp tác chiến lược"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "đại học pennsylvania",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tập đoàn Vingroup đã chính thức ký thỏa thuận hợp tác chiến lược với hai trường thuộc Top 20 Đại học tốt nhất thế giới là Đại học Cornell và Đại học Pennsylvania (\"Penn\"), Hoa Kỳ, thuộc nhóm Đại học Ivy League.",
+   "scope": "hợp tác chiến lược"
+  }
+ },
+ {
+  "start": "đại học cornell",
+  "type": "located_in",
+  "end": "hoa kỳ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tập đoàn Vingroup đã chính thức ký thỏa thuận hợp tác chiến lược với hai trường thuộc Top 20 Đại học tốt nhất thế giới là Đại học Cornell và Đại học Pennsylvania (\"Penn\"), Hoa Kỳ, thuộc nhóm Đại học Ivy League."
+  }
+ },
+ {
+  "start": "đại học pennsylvania",
+  "type": "located_in",
+  "end": "hoa kỳ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tập đoàn Vingroup đã chính thức ký thỏa thuận hợp tác chiến lược với hai trường thuộc Top 20 Đại học tốt nhất thế giới là Đại học Cornell và Đại học Pennsylvania (\"Penn\"), Hoa Kỳ, thuộc nhóm Đại học Ivy League."
+  }
+ },
+ {
+  "start": "đại học cornell",
+  "type": "member_of",
+  "end": "ivy league",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tập đoàn Vingroup đã chính thức ký thỏa thuận hợp tác chiến lược với hai trường thuộc Top 20 Đại học tốt nhất thế giới là Đại học Cornell và Đại học Pennsylvania (\"Penn\"), Hoa Kỳ, thuộc nhóm Đại học Ivy League."
+  }
+ },
+ {
+  "start": "đại học pennsylvania",
+  "type": "member_of",
+  "end": "ivy league",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tập đoàn Vingroup đã chính thức ký thỏa thuận hợp tác chiến lược với hai trường thuộc Top 20 Đại học tốt nhất thế giới là Đại học Cornell và Đại học Pennsylvania (\"Penn\"), Hoa Kỳ, thuộc nhóm Đại học Ivy League."
+  }
+ },
+ {
+  "start": "vinpro",
+  "type": "acquired",
+  "end": "viễn thông a",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Sáp nhập mua lại chuỗi của hàng công nghệ Viễn thông A."
+  }
+ },
+ {
+  "start": "vinmart",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tính đến ngày 30 tháng 09 năm 2018, đã có 99 siêu thị VinMart* và 1.375 cửa hàng tiện ích VinMart+ hoạt động tại Hà Nội, Thành phố Hồ Chí Minh và nhiều tỉnh thành khác"
+  }
+ },
+ {
+  "start": "vinmart",
+  "type": "located_in",
+  "end": "thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tính đến ngày 30 tháng 09 năm 2018, đã có 99 siêu thị VinMart* và 1.375 cửa hàng tiện ích VinMart+ hoạt động tại Hà Nội, Thành phố Hồ Chí Minh và nhiều tỉnh thành khác"
+  }
+ },
+ {
+  "start": "masan",
+  "type": "owns",
+  "end": "vineco",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinEco: sản xuất nông nghiệp, đã nhượng lại cho tập đoàn Masan."
+  }
+ },
+ {
+  "start": "vsmart",
+  "type": "partner_of",
+  "end": "bq",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 6 năm 2018, Tập đoàn Vingroup công bố triển khai kế hoạch sản xuất các thiết bị điện tử, khởi điểm là điện thoại thông minh thương hiệu Vsmart, hợp tác với hãng BQ - Tây Ban Nha."
+  }
+ },
+ {
+  "start": "nhà máy vsmart",
+  "type": "located_in",
+  "end": "khu kinh tế đình vũ cát hải",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhà máy Vsmart được đầu tư xây dựng tại Tổ hợp sản xuất ô tô VinFast ở khu kinh tế Đình Vũ – Cát Hải (Hải Phòng)."
+  }
+ },
+ {
+  "start": "nhà máy vsmart",
+  "type": "located_in",
+  "end": "hải phòng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nhà máy Vsmart được đầu tư xây dựng tại Tổ hợp sản xuất ô tô VinFast ở khu kinh tế Đình Vũ – Cát Hải (Hải Phòng)."
+  }
+ },
+ {
+  "start": "nguyễn việt quang",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Cuối năm 2018, CEO Vingroup Nguyễn Việt Quang từng xác nhận Vsmart sẽ sản xuất các sản phẩm điện tử thông minh như smarthome, TV, điều hòa, tủ lạnh thông minh,...",
+   "title": "CEO"
+  }
+ },
+ {
+  "start": "lê thị thu thủy",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào tháng 5, một lần nữa, Phó chủ tịch Tập đoàn Vingroup Lê Thị Thu Thủy xác nhận Vsmart đang nghiên cứu sản xuất các thiết bị điện tử như điều hòa, TV, tủ lạnh.",
+   "title": "Phó chủ tịch"
+  }
+ },
+ {
+  "start": "nhà máy công nghệ cao hòa lạc",
+  "type": "located_in",
+  "end": "thạch thất",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào tháng 6, Vingroup cho khởi công nhà máy công nghệ cao Hòa Lạc (Thạch Thất, Hà Nội), có diện tích 15,2 ha."
+  }
+ },
+ {
+  "start": "nhà máy công nghệ cao hòa lạc",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào tháng 6, Vingroup cho khởi công nhà máy công nghệ cao Hòa Lạc (Thạch Thất, Hà Nội), có diện tích 15,2 ha."
+  }
+ },
+ {
+  "start": "bộ công an",
+  "type": "acquired",
+  "end": "pvf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "PVF: Trung tâm đào tạo bóng đá trẻ, đã nhượng lại cho Bộ Công an vào tháng 6 năm 2022.",
+   "date": "tháng 6 năm 2022"
+  }
+ },
+ {
+  "start": "vietnam grand prix",
+  "type": "held_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vietnam Grand Prix: tài trợ và tổ chức giải đua Công thức một vào ngày 5/4/2020 tại Hà Nội.",
+   "date": "5/4/2020"
+  }
+ },
+ {
+  "start": "vin ai",
+  "type": "located_in",
+  "end": "hàn quốc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinTech: dự án thành phố công nghệ VinTech City, viện nghiên cứu trí tuệ nhân tạo Vin AI, với các cơ sở ở Hàn Quốc, Nhật Bản, Mỹ."
+  }
+ },
+ {
+  "start": "vin ai",
+  "type": "located_in",
+  "end": "nhật bản",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinTech: dự án thành phố công nghệ VinTech City, viện nghiên cứu trí tuệ nhân tạo Vin AI, với các cơ sở ở Hàn Quốc, Nhật Bản, Mỹ."
+  }
+ },
+ {
+  "start": "vin ai",
+  "type": "located_in",
+  "end": "mỹ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinTech: dự án thành phố công nghệ VinTech City, viện nghiên cứu trí tuệ nhân tạo Vin AI, với các cơ sở ở Hàn Quốc, Nhật Bản, Mỹ."
+  }
+ },
+ {
+  "start": "lotus",
+  "type": "partner_of",
+  "end": "vccorp",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "LOTUS: Mạng xã hội của người Việt (tiền thân là dự án Viva Việt Nam) hợp tác cùng VCCorp."
+  }
+ },
+ {
+  "start": "almaz",
+  "type": "located_in",
+  "end": "long biên",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "ALMAZ: trung tâm hội nghị quốc tế Almaz tại Vinhomes Riverside Long Biên, Hà Nội."
+  }
+ },
+ {
+  "start": "almaz",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "ALMAZ: trung tâm hội nghị quốc tế Almaz tại Vinhomes Riverside Long Biên, Hà Nội."
+  }
+ },
+ {
+  "start": "upffinity gaming management",
+  "type": "operates",
+  "end": "casino corona phú quốc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Casino Corona Phú Quốc: sòng bạc tiêu chuẩn quốc tế (đơn vị quản lý Upffinity Gaming Management, Hà Lan)."
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Phạm Nhật Vượng sở hữu 10% cổ phần tại tập đoàn này.",
+   "share_pct": "27,45%"
+  }
+ },
+ {
+  "start": "sk group",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "SK Group (Hàn Quốc): sở hữu 205,7 triệu cổ phiếu VIC, hay 6,15% vốn điều lệ.",
+   "share_pct": "6,15%"
+  }
+ },
+ {
+  "start": "phạm thu hương",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phạm Thu Hương (vợ ông Vượng): nắm giữ 151 triệu cổ phiếu VIC, tương đương 4,7% cổ phần Vingroup.",
+   "share_pct": "4,7%"
+  }
+ },
+ {
+  "start": "vinpearl",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty Cổ phần Vinpearl: nắm giữ 3,4% cổ phần Vingroup.",
+   "share_pct": "3,4%"
+  }
+ },
+ {
+  "start": "phạm thúy hằng",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phạm Thúy Hằng (em gái bà Phạm Thu Hương): sở hữu 100,8 triệu cổ phiếu VIC, tương đương 3,16% cổ phần Vingroup.",
+   "share_pct": "3,16%"
+  }
+ },
+ {
+  "start": "đầu tư và phát triển địa ốc thành phố hoàng gia",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty cổ phần đầu tư và phát triển địa ốc Thành phố Hoàng Gia (Royal City JSC): sở hữu 2,4% cổ phần Vingroup.",
+   "share_pct": "2,4%"
+  }
+ },
+ {
+  "start": "phạm hồng linh",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phạm Hồng Linh (chị bà Phạm Thu Hương): sở hữu 83,4 triệu cổ phiếu VIC."
+  }
+ },
+ {
+  "start": "phạm thúy hằng",
+  "type": "related_to",
+  "end": "phạm thu hương",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phạm Thúy Hằng (em gái bà Phạm Thu Hương): sở hữu 100,8 triệu cổ phiếu VIC, tương đương 3,16% cổ phần Vingroup.",
+   "kind": "em gái"
+  }
+ },
+ {
+  "start": "phạm hồng linh",
+  "type": "related_to",
+  "end": "phạm thu hương",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phạm Hồng Linh (chị bà Phạm Thu Hương): sở hữu 83,4 triệu cổ phiếu VIC.",
+   "kind": "chị gái"
+  }
+ },
+ {
+  "start": "nguyễn quốc thành",
+  "type": "related_to",
+  "end": "phạm thúy hằng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Quốc Thành (chồng bà Phạm Thúy Hằng): sở hữu 9 triệu cổ phiếu VIC.",
+   "kind": "chồng"
+  }
+ },
+ {
+  "start": "bq",
+  "type": "brand_of",
+  "end": "mundo reader s l",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Mundo Reader S.L (công ty sở hữu thương hiệu điện thoại BQ - Tây Ban Nha)."
+  }
+ },
+ {
+  "start": "nguyễn thị dịu",
+  "type": "holds_position",
+  "end": "vinid",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Thị Dịu (phó tổng giám đốc kiêm tổng giám đốc VinID, thành viên HĐQT Vincom Retail)",
+   "title": "tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn thị dịu",
+  "type": "member_of",
+  "end": "vincom retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Thị Dịu (phó tổng giám đốc kiêm tổng giám đốc VinID, thành viên HĐQT Vincom Retail)",
+   "role": "thành viên HĐQT"
+  }
+ },
+ {
+  "start": "trương lý hoàng phi",
+  "type": "holds_position",
+  "end": "vintech city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trương Lý Hoàng Phi (hay Shark Phi): tổng giám đốc VinTech City.",
+   "title": "tổng giám đốc"
+  }
+ },
+ {
+  "start": "thái vân linh",
+  "type": "holds_position",
+  "end": "vingroup ventures",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Thái Vân Linh (hay Shark Linh): CEO công ty hỗ trợ khởi nghiệp Vingroup Ventures.",
+   "title": "CEO"
+  }
+ },
+ {
+  "start": "lê thúy an",
+  "type": "holds_position",
+  "end": "vinmec",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Lê Thúy An: Tổng giám đốc VinMec.",
+   "title": "Tổng giám đốc"
+  }
+ },
+ {
+  "start": "trần mai hoa",
+  "type": "holds_position",
+  "end": "vincom retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trần Mai Hoa: tổng giám đốc Vincom Retail.",
+   "title": "tổng giám đốc"
+  }
+ },
+ {
+  "start": "vũ tuyết hằng",
+  "type": "holds_position",
+  "end": "vineco",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vũ Tuyết Hằng: tổng giám đốc VinEco.",
+   "title": "tổng giám đốc"
+  }
+ },
+ {
+  "start": "phan hà thủy",
+  "type": "holds_position",
+  "end": "vinschool",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phan Hà Thủy: tổng giám đốc Vinschool.",
+   "title": "tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn thục hiền",
+  "type": "works_for",
+  "end": "vinsoftware",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Thục Hiền: đại diện pháp luật Vinsoftware, Cty TNHH MTV Thương mai đầu tư phát triển Thời Đại,...",
+   "role": "đại diện pháp luật"
+  }
+ },
+ {
+  "start": "nguyễn mai hoa",
+  "type": "works_for",
+  "end": "adayroi com",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Mai Hoa: đại diện pháp luật Adayroi.com, GM Motors Vietnam, Vinfast Escooter, Vinconnect.",
+   "role": "đại diện pháp luật"
+  }
+ },
+ {
+  "start": "nguyễn mai hoa",
+  "type": "works_for",
+  "end": "gm motors vietnam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Mai Hoa: đại diện pháp luật Adayroi.com, GM Motors Vietnam, Vinfast Escooter, Vinconnect.",
+   "role": "đại diện pháp luật"
+  }
+ },
+ {
+  "start": "nguyễn mai hoa",
+  "type": "works_for",
+  "end": "vinfast escooter",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Mai Hoa: đại diện pháp luật Adayroi.com, GM Motors Vietnam, Vinfast Escooter, Vinconnect.",
+   "role": "đại diện pháp luật"
+  }
+ },
+ {
+  "start": "nguyễn mai hoa",
+  "type": "works_for",
+  "end": "vinconnect",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Nguyễn Mai Hoa: đại diện pháp luật Adayroi.com, GM Motors Vietnam, Vinfast Escooter, Vinconnect.",
+   "role": "đại diện pháp luật"
+  }
+ },
+ {
+  "start": "đặng thanh thủy",
+  "type": "works_for",
+  "end": "vinpearl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đặng Thanh Thủy: đại diện pháp luật và giám đốc công ty cổ phần Vinpearl, Vinpearl Land Phú Quốc,...",
+   "role": "đại diện pháp luật"
+  }
+ },
+ {
+  "start": "đặng thanh thủy",
+  "type": "holds_position",
+  "end": "vinpearl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đặng Thanh Thủy: đại diện pháp luật và giám đốc công ty cổ phần Vinpearl, Vinpearl Land Phú Quốc,...",
+   "title": "giám đốc"
+  }
+ },
+ {
+  "start": "đặng thanh thủy",
+  "type": "works_for",
+  "end": "vinpearl land phú quốc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đặng Thanh Thủy: đại diện pháp luật và giám đốc công ty cổ phần Vinpearl, Vinpearl Land Phú Quốc,...",
+   "role": "đại diện pháp luật"
+  }
+ },
+ {
+  "start": "đặng thanh thủy",
+  "type": "holds_position",
+  "end": "vinpearl land phú quốc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đặng Thanh Thủy: đại diện pháp luật và giám đốc công ty cổ phần Vinpearl, Vinpearl Land Phú Quốc,...",
+   "title": "giám đốc"
+  }
+ },
+ {
+  "start": "vincommerce",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Theo nội dung thỏa thuận, Công ty cổ phần Dịch vụ thương mại Tổng hợp VinCommerce của Vingroup (bán lẻ), VinEco (nông nghiệp), Công ty cổ phần Hàng tiêu dùng Masan - Masan Consumer Holding (tiêu dùng) sẽ sáp nhập để thành lập Tập đoàn Hàng tiêu dùng - bán lẻ hàng đầu Việt Nam."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vincommerce",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Theo đó, Vingroup sẽ hoán đổi toàn bộ cổ phần trong VinCommerce thành cổ phần của công ty mới sau sáp nhập.",
+   "share_pct": "toàn bộ"
+  }
+ },
+ {
+  "start": "vincommerce",
+  "type": "founded_by",
+  "end": "hàng tiêu dùng bán lẻ hàng đầu việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Theo nội dung thỏa thuận, Công ty cổ phần Dịch vụ thương mại Tổng hợp VinCommerce của Vingroup (bán lẻ), VinEco (nông nghiệp), Công ty cổ phần Hàng tiêu dùng Masan - Masan Consumer Holding (tiêu dùng) sẽ sáp nhập để thành lập Tập đoàn Hàng tiêu dùng - bán lẻ hàng đầu Việt Nam."
+  }
+ },
+ {
+  "start": "vineco",
+  "type": "founded_by",
+  "end": "hàng tiêu dùng bán lẻ hàng đầu việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Theo nội dung thỏa thuận, Công ty cổ phần Dịch vụ thương mại Tổng hợp VinCommerce của Vingroup (bán lẻ), VinEco (nông nghiệp), Công ty cổ phần Hàng tiêu dùng Masan - Masan Consumer Holding (tiêu dùng) sẽ sáp nhập để thành lập Tập đoàn Hàng tiêu dùng - bán lẻ hàng đầu Việt Nam."
+  }
+ },
+ {
+  "start": "masan consumer holding",
+  "type": "founded_by",
+  "end": "hàng tiêu dùng bán lẻ hàng đầu việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Theo nội dung thỏa thuận, Công ty cổ phần Dịch vụ thương mại Tổng hợp VinCommerce của Vingroup (bán lẻ), VinEco (nông nghiệp), Công ty cổ phần Hàng tiêu dùng Masan - Masan Consumer Holding (tiêu dùng) sẽ sáp nhập để thành lập Tập đoàn Hàng tiêu dùng - bán lẻ hàng đầu Việt Nam."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vcm",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hồi tháng 8-2019, trong công cuộc tái cơ cấu sở hữu nội bộ, Vingroup đã không còn sở hữu trực tiếp cổ phần trong VinCommerce mà sở hữu gián tiếp thông qua công ty con là VCM, một công ty mới thành lập, ban đầu có vốn điều lệ 1 tỉ đồng do Vingroup góp vốn 64,3%;",
+   "share_pct": "64,3%"
+  }
+ },
+ {
+  "start": "vcm",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hồi tháng 8-2019, trong công cuộc tái cơ cấu sở hữu nội bộ, Vingroup đã không còn sở hữu trực tiếp cổ phần trong VinCommerce mà sở hữu gián tiếp thông qua công ty con là VCM, một công ty mới thành lập, ban đầu có vốn điều lệ 1 tỉ đồng do Vingroup góp vốn 64,3%;"
+  }
+ },
+ {
+  "start": "mai hương nội",
+  "type": "holds_position",
+  "end": "vcm",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "hoạt động chính trong lĩnh vực tư vấn quản lý, Chủ tịch của VCM là bà Mai Hương Nội - Phó Tổng giám đốc Vingroup.",
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "mai hương nội",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "hoạt động chính trong lĩnh vực tư vấn quản lý, Chủ tịch của VCM là bà Mai Hương Nội - Phó Tổng giám đốc Vingroup.",
+   "title": "Phó Tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn việt quang",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Về nguyên nhân rút khỏi lĩnh vực smartphone, ông Nguyễn Việt Quang, phó chủ tịch kiêm tổng giám đốc Tập đoàn Vingroup nói: \"Việc sản xuất điện thoại hoặc tivi thông minh đã không còn mang lại khả năng đột phá, tạo ra giá trị khác biệt cho người dùng\".",
+   "title": "phó chủ tịch"
+  }
+ },
+ {
+  "start": "nguyễn việt quang",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Về nguyên nhân rút khỏi lĩnh vực smartphone, ông Nguyễn Việt Quang, phó chủ tịch kiêm tổng giám đốc Tập đoàn Vingroup nói: \"Việc sản xuất điện thoại hoặc tivi thông minh đã không còn mang lại khả năng đột phá, tạo ra giá trị khác biệt cho người dùng\".",
+   "title": "tổng giám đốc"
+  }
+ },
+ {
+  "start": "masan",
+  "type": "operates",
+  "end": "hệ thống 14 nông trường công nghệ cao vineco",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "hệ thống 14 nông trường công nghệ cao VinEco sẽ do Masan quản lý, vận hành."
+  }
+ },
+ {
+  "start": "quỹ thiện tâm",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Quỹ Thiện Tâm, một tổ chức phi lợi nhuận, có mục đích từ thiện được Tập đoàn Vingroup thành lập năm 2006 và tài trợ toàn bộ chi phí hoạt động.",
+   "date": "2006"
+  }
+ },
+ {
+  "start": "quỹ đầu tư và phát triển tài năng bóng đá việt nam pvf",
+  "type": "founded_by",
+  "end": "quỹ thiện tâm",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Quỹ Thiện tâm cùng với 2 thành viên khác của Vingroup (Công ty CP Đầu tư và Thương mại PFV - 10% và Công ty TNHH MTV Vinpearl - 10%) thành lập Quỹ Đầu tư và Phát triển Tài năng Bóng đá Việt Nam PVF."
+  }
+ },
+ {
+  "start": "đầu tư và thương mại pfv",
+  "type": "owns",
+  "end": "quỹ đầu tư và phát triển tài năng bóng đá việt nam pvf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Quỹ Thiện tâm cùng với 2 thành viên khác của Vingroup (Công ty CP Đầu tư và Thương mại PFV - 10% và Công ty TNHH MTV Vinpearl - 10%) thành lập Quỹ Đầu tư và Phát triển Tài năng Bóng đá Việt Nam PVF.",
+   "share_pct": "10%"
+  }
+ },
+ {
+  "start": "mtv vinpearl",
+  "type": "owns",
+  "end": "quỹ đầu tư và phát triển tài năng bóng đá việt nam pvf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Quỹ Thiện tâm cùng với 2 thành viên khác của Vingroup (Công ty CP Đầu tư và Thương mại PFV - 10% và Công ty TNHH MTV Vinpearl - 10%) thành lập Quỹ Đầu tư và Phát triển Tài năng Bóng đá Việt Nam PVF.",
+   "share_pct": "10%"
+  }
+ },
+ {
+  "start": "quỹ đầu tư và phát triển tài năng bóng đá việt nam pvf",
+  "type": "founded_by",
+  "end": "đầu tư và thương mại pfv",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Quỹ Thiện tâm cùng với 2 thành viên khác của Vingroup (Công ty CP Đầu tư và Thương mại PFV - 10% và Công ty TNHH MTV Vinpearl - 10%) thành lập Quỹ Đầu tư và Phát triển Tài năng Bóng đá Việt Nam PVF."
+  }
+ },
+ {
+  "start": "quỹ đầu tư và phát triển tài năng bóng đá việt nam pvf",
+  "type": "founded_by",
+  "end": "mtv vinpearl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Quỹ Thiện tâm cùng với 2 thành viên khác của Vingroup (Công ty CP Đầu tư và Thương mại PFV - 10% và Công ty TNHH MTV Vinpearl - 10%) thành lập Quỹ Đầu tư và Phát triển Tài năng Bóng đá Việt Nam PVF."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "participates_in",
+  "end": "giải bóng chuyền nữ vtv cup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vingroup cũng tham gia giải bóng chuyền nữ VTV Cup."
+  }
+ },
+ {
+  "start": "trương minh tuấn",
+  "type": "owns",
+  "end": "những căn biệt thư triệu đô của vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Theo RFA trong danh sách khách hàng cư dân hiện sở hữu những căn biệt thư triệu đô của Vingroup có Bộ trưởng Thông tin và truyền thông Trương Minh Tuấn, Tổng giám đốc Đài truyền hình quốc gia Trần Bình Minh, Chánh toà án nhân dân tối cao Nguyễn Hoà Bình cũng như nhiều quan chức cấp cao của nhiều bộ ngành tại Việt Nam."
+  }
+ },
+ {
+  "start": "trần bình minh",
+  "type": "owns",
+  "end": "những căn biệt thư triệu đô của vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Theo RFA trong danh sách khách hàng cư dân hiện sở hữu những căn biệt thư triệu đô của Vingroup có Bộ trưởng Thông tin và truyền thông Trương Minh Tuấn, Tổng giám đốc Đài truyền hình quốc gia Trần Bình Minh, Chánh toà án nhân dân tối cao Nguyễn Hoà Bình cũng như nhiều quan chức cấp cao của nhiều bộ ngành tại Việt Nam."
+  }
+ },
+ {
+  "start": "trương minh tuấn",
+  "type": "holds_position",
+  "end": "thông tin và truyền thông",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Theo RFA trong danh sách khách hàng cư dân hiện sở hữu những căn biệt thư triệu đô của Vingroup có Bộ trưởng Thông tin và truyền thông Trương Minh Tuấn, Tổng giám đốc Đài truyền hình quốc gia Trần Bình Minh, Chánh toà án nhân dân tối cao Nguyễn Hoà Bình cũng như nhiều quan chức cấp cao của nhiều bộ ngành tại Việt Nam.",
+   "title": "Bộ trưởng Thông tin và truyền thông"
+  }
+ },
+ {
+  "start": "trần bình minh",
+  "type": "holds_position",
+  "end": "đài truyền hình quốc gia",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Theo RFA trong danh sách khách hàng cư dân hiện sở hữu những căn biệt thư triệu đô của Vingroup có Bộ trưởng Thông tin và truyền thông Trương Minh Tuấn, Tổng giám đốc Đài truyền hình quốc gia Trần Bình Minh, Chánh toà án nhân dân tối cao Nguyễn Hoà Bình cũng như nhiều quan chức cấp cao của nhiều bộ ngành tại Việt Nam.",
+   "title": "Tổng giám đốc Đài truyền hình quốc gia"
+  }
+ },
+ {
+  "start": "mai hương nội",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Văn bản do bà Mai Hương Nội - chánh văn phòng Chủ tịch Tập đoàn Vingroup ký ban hành ghi rằng tỷ lệ cán bộ, nhân viên đăng ký mua hoặc thuê xe Vinfast của các phòng, ban thuộc tập đoàn này \"nếu dưới 90% thì bị trừ thưởng 100%, còn dưới 95% thì bị trừ 50%\".",
+   "title": "chánh văn phòng Chủ tịch Tập đoàn Vingroup"
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Chủ tịch Vingroup Phạm Nhật Vượng đặt hạn chót là ngày 01/12/2019 để toàn bộ nhân viên cũng tập đoàn sẽ sử dụng điện thoại Vsmart, vốn được công ty ra mắt vào cuối năm ngoái.",
+   "title": "Chủ tịch Vingroup"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "toà cao ốc ở giảng võ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Thậm chí lời nói của Thủ tướng yêu cầu sau khi xây toà cao ốc ở Giảng Võ của Tập đoàn Vingroup, khi ông Nguyễn Xuân Phúc vừa lên Thủ tướng có nói \"Quy hoạch thủ đô ai cho xây toà nhà cao tầng ở chỗ đó?\"."
+  }
+ },
+ {
+  "start": "toà cao ốc ở giảng võ",
+  "type": "located_in",
+  "end": "giảng võ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Thậm chí lời nói của Thủ tướng yêu cầu sau khi xây toà cao ốc ở Giảng Võ của Tập đoàn Vingroup, khi ông Nguyễn Xuân Phúc vừa lên Thủ tướng có nói \"Quy hoạch thủ đô ai cho xây toà nhà cao tầng ở chỗ đó?\"."
+  }
+ },
+ {
+  "start": "cục chống phản động và khủng bố",
+  "type": "subsidiary_of",
+  "end": "bộ công an",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 25 tháng 5 năm 2018, blogger Nguyễn Anh Tuấn đã bị A67, Cục Chống Phản động và Khủng bố thuộc Bộ Công an chi nhánh phía Nam giữ lại tại sân bay Tân Sơn Nhất để yêu cầu xóa các bài viết về Tập đoàn Vingroup lấy các khu đất vàng Hà Nội mà không qua đấu thầu."
+  }
+ },
+ {
+  "start": "khu đô thị skylake",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trong vụ mâu thuẫn liên quan đến khu đô thị Skylake tại Hà Nội, công an đã đến nhà và gọi điện thoại cảnh báo những người mua căn hộ Skylake, mà đã đi biểu tình vào tháng 3/2019 để phản đối Vingroup, không được nói chuyện với phóng viên hay đăng bài trên Facebook."
+  }
+ },
+ {
+  "start": "woochan kim",
+  "type": "works_for",
+  "end": "đại học korea",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Woochan Kim, một giáo sư dạy ngành kinh doanh của Đại học Korea, nói \"Nếu Vingroup hay các doanh nghiệp khác chiếm một phần đáng kể việc sản xuất hay nguồn việc làm của Việt Nam, chính phủ sẽ không có lựa chọn nào ngoài việc phải dựa dẫm vào các doanh nghiệp lớn đó để điều chỉnh chính sách kinh tế.",
+   "role": "giáo sư dạy ngành kinh doanh"
+  }
+ },
+ {
+  "start": "john reed",
+  "type": "holds_position",
+  "end": "financial times",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Theo John Reed, Trưởng văn phòng Đông Nam Á của báo Financial Times, kể khi ông tham dự buổi ra mắt điện thoại VSmart ở Thành phố Hồ Chí Minh vào tháng 12/ 2018, ông được tặng 2 triệu đồng (85 USD) trong phong bì cho phóng viên.",
+   "title": "Trưởng văn phòng Đông Nam Á"
+  }
+ },
+ {
+  "start": "thành phố hồ chí minh",
+  "type": "hosts",
+  "end": "buổi ra mắt điện thoại vsmart",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Theo John Reed, Trưởng văn phòng Đông Nam Á của báo Financial Times, kể khi ông tham dự buổi ra mắt điện thoại VSmart ở Thành phố Hồ Chí Minh vào tháng 12/ 2018, ông được tặng 2 triệu đồng (85 USD) trong phong bì cho phóng viên.",
+   "date": "tháng 12/ 2018"
+  }
+ },
+ {
+  "start": "bmw",
+  "type": "partner_of",
+  "end": "vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khi John Reed, Trưởng văn phòng Đông Nam Á của báo Financial Times lần đầu viết bài về VinFast cho Financial Times năm 2018, Vingroup đã liên lạc với Reed chỉ vài phút sau khi bài báo được đăng lên mạng và yêu cầu báo này xóa bỏ một câu trong bài nói về mối quan hệ giữa Vingroup với hãng BMW vốn đang hỗ trợ chuyên môn kỹ thuật cho VinFast, nhưng Vingroup không hề nói rằng câu đó sai sự thật."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khi John Reed, Trưởng văn phòng Đông Nam Á của báo Financial Times lần đầu viết bài về VinFast cho Financial Times năm 2018, Vingroup đã liên lạc với Reed chỉ vài phút sau khi bài báo được đăng lên mạng và yêu cầu báo này xóa bỏ một câu trong bài nói về mối quan hệ giữa Vingroup với hãng BMW vốn đang hỗ trợ chuyên môn kỹ thuật cho VinFast, nhưng Vingroup không hề nói rằng câu đó sai sự thật."
+  }
+ },
+ {
+  "start": "nguyễn minh việt",
+  "type": "holds_position",
+  "end": "viện nghiên cứu thiết bị di động",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Nguyễn Minh Việt, Viện trưởng Viện Nghiên cứu Thiết bị di động, công ty VinSmart, cho biết: \"Trong quá trình sản xuất điện thoại, VinSmart hợp tác với nhiều hãng ODM (Original Designed Manufacturer – Công ty thiết kế sản phẩm gốc) hàng đầu.",
+   "title": "Viện trưởng"
+  }
+ },
+ {
+  "start": "vinsmart",
+  "type": "produces",
+  "end": "vsmart live",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào tháng 8/2019, trong một video đăng trên YouTube, smartphone mới ra mắt của VinSmart - VSmart Live có hình thức giống hệt Meizu 16XS bán ở Trung Quốc, kể cả thành phần bên trong."
+  }
+ },
+ {
+  "start": "lê thị thu thủy",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bà Lê Thị Thu Thủy, phó chủ tịch tập đoàn, miêu tả Vingroup như một nhà cung ứng hàng hóa và dịch vụ cho người dân \"từ lúc ra đời đến lúc chết\" trong bối cảnh một quốc gia đang trong giai đoạn chuyển dịch.",
+   "title": "phó chủ tịch tập đoàn"
+  }
+ },
+ {
+  "start": "đặng hoàng giang",
+  "type": "holds_position",
+  "end": "cecodes",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông Đặng Hoàng Giang, Phó Giám đốc Trung tâm Nghiên cứu phát triển và Hỗ trợ cộng đồng (CECODES), cho rằng: \"Một phần công luận ngưỡng mộ Vingroup vì đã xây các tòa nhà cao tầng, khu nghỉ dưỡng.",
+   "title": "Phó Giám đốc Trung tâm Nghiên cứu phát triển và Hỗ trợ cộng đồng"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "member_of",
+  "end": "hiệp hội các phát triển toàn cầu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trên trường quốc tế, Tập đoàn Vingroup được Diễn đàn Kinh tế Thế giới WEF \"thăng hạng\" lên cấp Thành viên sáng lập Hiệp hội các Công ty Phát triển toàn cầu (GGC) - danh vị cấp cao dành cho 1.000 doanh nghiệp xuất sắc trên toàn cầu, có vai trò kích thích sự phát triển nền kinh tế trong nước, đồng thời có khả năng phát triển mạnh ra quốc tế.",
+   "role": "Thành viên sáng lập"
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "participates_in",
+  "end": "paris mondial show 2018",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Paris Mondial Show 2018: VinFast tham dự triển lãm với 2 mẫu xe SUV (Sport utility vehicle) và Sedan.",
+   "date": "2018"
+  }
+ }
+]

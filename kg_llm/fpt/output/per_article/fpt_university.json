@@ -1,0 +1,677 @@
+{
+  "entities": [
+    "vi phạm hành chính",
+    "Phường Quy Nhơn Đông",
+    "FSB",
+    "công nhận tín chỉ",
+    "Quận Liên Chiểu",
+    "Đại học FPT",
+    "Tập đoàn Giáo dục Sengsavanh",
+    "Tổ chức Giáo dục FPT",
+    "Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT",
+    "Trách nhiệm xã hội",
+    "công tác tuyển sinh năm 2022",
+    "Số 600 Nguyễn Văn Cừ nối dài",
+    "Mỹ Đình 1",
+    "SHTP",
+    "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+    "Quận Sơn Trà",
+    "Ngày 15 tháng 9 năm 2015",
+    "Viện Quản trị và Công nghệ FSB",
+    "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+    "Khu đô thị mới An Phú Thịnh",
+    "phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+    "Quận 3",
+    "Khu công nghiệp An Đồn",
+    "Từ Liêm",
+    "Khu đô thị công nghệ FPT Đà Nẵng",
+    "Phường Võ Thị Sáu",
+    "Phường Ngũ Hành Sơn",
+    "Phường Hòa Minh",
+    "Chủ tịch Hội đồng trường",
+    "Tuổi Trẻ Online",
+    "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+    "Khối Phát triển sinh viên quốc tế",
+    "ACBSP",
+    "AUN–QA",
+    "FPT Edu",
+    "Kỹ thuật phần mềm",
+    "tháng 6 năm 2024",
+    "sáp nhập Viện Đào tạo quốc tế FPT",
+    "Viện Đào tạo Quốc tế FPT TP.HCM",
+    "Viện Đào tạo quốc tế FPT",
+    "Năm 2015",
+    "trình độ đại học",
+    "Việc làm",
+    "Thanh tra Bộ Giáo dục và Đào tạo",
+    "Khu Công nghệ cao TP.HCM",
+    "ngày 25/03/2018",
+    "Tháng 6 năm 2025",
+    "Năm 2012",
+    "đào tạo bậc đại học",
+    "Lào",
+    "đề án tuyển sinh",
+    "Khối Đào tạo liên kết quốc tế",
+    "Ban Quản lý Khu Công nghệ cao TP.HCM",
+    "Lê Trường Tùng",
+    "Đông Nam Á",
+    "Tòa nhà Việt-Úc",
+    "Thành phố Đà Nẵng",
+    "Nhà C",
+    "TS. Lê Trường Tùng",
+    "Chứng nhận thành viên liên kết AUN - QA",
+    "Thương mại điện tử",
+    "Lô E2a-7",
+    "Viện Quản trị và Công nghệ FSB - Tp HCM",
+    "Giảng dạy",
+    "Thành phố Cần Thơ",
+    "quy chế tuyển sinh",
+    "Phường An Bình",
+    "Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+    "Năm 2018",
+    "Quản trị kinh doanh",
+    "thành viên liên kết",
+    "Mạng lưới các trường Đại học Đông Nam Á",
+    "Khu Công nghệ cao",
+    "FPT University",
+    "Thành phố Hồ Chí Minh",
+    "Tòa nhà Detech",
+    "Phường Từ Liêm",
+    "Quyết định số 208/2006/QĐ-TTg",
+    "Hệ Đại học chính quy",
+    "Cơ sở vật chất",
+    "Công ty FTICO",
+    "Khu Công nghệ cao Hoà Lạc",
+    "trình độ thạc sĩ",
+    "Số 5 Nguyễn Gia Thiều",
+    "Trường THPT FPT",
+    "Trường Đại học FPT",
+    "Khu Giáo dục và Đào tạo",
+    "Km29 Đại lộ Thăng Long",
+    "Sai phạm tại cơ sở đào tạo Khu Công nghệ cao TP.HCM",
+    "biên bản vi phạm hành chính",
+    "Tập đoàn FPT",
+    "Bộ Giáo dục và Đào tạo",
+    "Hà Nội",
+    "Eduniversal",
+    "năm 2022",
+    "Tỉnh Gia Lai",
+    "Đường D1",
+    "FPT Campus",
+    "quy hoạch chi tiết 1/2000 của Khu Công nghệ cao",
+    "tiêu chuẩn kiểm định chất lượng AUN–QA",
+    "tuyển sinh vượt chỉ tiêu",
+    "MBA",
+    "Phường Tăng Nhơn Phú",
+    "chương trình đào tạo",
+    "Vi phạm quy chế tuyển sinh năm 2022",
+    "QS Stars",
+    "137 Nguyễn Thị Thập",
+    "Việt Nam",
+    "Số 8 Tôn Thất Thuyết",
+    "https://fsb.edu.vn",
+    "Xã Hoà Lạc",
+    "đào tạo sau đại học",
+    "Thủ tướng Chính phủ",
+    "ngày 21 tháng 6 năm 2024"
+  ],
+  "edges": [
+    "được công nhận là",
+    "được nhiều trường đại học tại",
+    "là trường đại học đầu tiên do doanh nghiệp thành lập tại",
+    "được Eduniversal xếp hạng TOP#2 tại Việt Nam về",
+    "tiến hành lập",
+    "trở thành trụ sở chính của Trường Đại học FPT từ",
+    "nằm trong",
+    "có cơ sở tại",
+    "được ghi nhận ở",
+    "là nơi học tập của",
+    "còn trong quá trình thực hiện",
+    "thuộc",
+    "hợp tác với Trường Đại học FPT triển khai chương trình đào tạo tại",
+    "có tên tiếng Anh",
+    "được nhiều trường đại học tại Việt Nam và trong khu vực hướng tới",
+    "là trụ sở làm việc và đào tạo của",
+    "có địa chỉ tại",
+    "nằm tại",
+    "được điều chỉnh tư cách pháp nhân nhà đầu tư vào",
+    "hợp tác triển khai chương trình trong lĩnh vực",
+    "có cơ sở là",
+    "tiếp tục đạt ba sao tổng thể theo QS Stars vào",
+    "là nơi làm việc của",
+    "do",
+    "tổ chức tuyển sinh không đúng với nội dung trong",
+    "yêu cầu phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh ngưng các hoạt động liên quan tại",
+    "được QS Stars đánh giá tổng thể ba sao vào",
+    "là viện đào tạo sau đại học của",
+    "thuận lợi hơn tại các trường đại học khác trong",
+    "tiếp quản",
+    "xảy ra trong",
+    "có website",
+    "là Hiệu trưởng đầu tiên của",
+    "được kiểm định toàn phần vào",
+    "tự ý ra quyết định sáp nhập, xóa sổ pháp nhân của",
+    "được công nhận là thành viên liên kết vào",
+    "năm 2018 hợp tác với",
+    "yêu cầu nhà trường gỡ bỏ thông tin giới thiệu phân hiệu trên các nền tảng truyền thông",
+    "thực hiện",
+    "thuộc quốc gia",
+    "chuyển giao toàn bộ tài sản, quyền lợi sang cho",
+    "là",
+    "là đơn vị đào tạo sau đại học của",
+    "nằm ở",
+    "không phù hợp với",
+    "là năm Trường Đại học FPT hợp tác với Tập đoàn Giáo dục Sengsavanh",
+    "nằm trên",
+    "xảy ra vào",
+    "có ý nghĩa quan trọng với",
+    "cho biết chưa giải thể",
+    "được thành lập theo",
+    "có cơ hội tăng cường giao lưu, hợp tác, học hỏi và trao đổi về phát triển",
+    "được đầu tư 100% vốn bởi",
+    "phản hồi trên",
+    "của",
+    "đạt năm sao ở hạng mục",
+    "được kiểm định toàn phần bởi",
+    "bị xử phạt vi phạm hành chính bởi",
+    "yêu cầu phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh ngưng",
+    "cấp chứng nhận đăng ký đầu tư cho dự án",
+    "có cơ sở đào tạo tại",
+    "phản hồi vào"
+  ],
+  "relations": [
+    [
+      "Trường Đại học FPT",
+      "năm 2018 hợp tác với",
+      "Tập đoàn Giáo dục Sengsavanh"
+    ],
+    [
+      "Khu đô thị mới An Phú Thịnh",
+      "nằm ở",
+      "Phường Quy Nhơn Đông"
+    ],
+    [
+      "Lê Trường Tùng",
+      "phản hồi trên",
+      "Tuổi Trẻ Online"
+    ],
+    [
+      "FPT Campus",
+      "nằm ở",
+      "Phường Ngũ Hành Sơn"
+    ],
+    [
+      "Trường Đại học FPT",
+      "được đầu tư 100% vốn bởi",
+      "Tập đoàn FPT"
+    ],
+    [
+      "Ban Quản lý Khu Công nghệ cao TP.HCM",
+      "yêu cầu phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh ngưng",
+      "đào tạo bậc đại học"
+    ],
+    [
+      "SHTP",
+      "cấp chứng nhận đăng ký đầu tư cho dự án",
+      "Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT"
+    ],
+    [
+      "Lê Trường Tùng",
+      "phản hồi vào",
+      "ngày 21 tháng 6 năm 2024"
+    ],
+    [
+      "Khu Giáo dục và Đào tạo",
+      "có địa chỉ tại",
+      "Km29 Đại lộ Thăng Long"
+    ],
+    [
+      "phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+      "có địa chỉ tại",
+      "Lô E2a-7"
+    ],
+    [
+      "Nhà C",
+      "là trụ sở làm việc và đào tạo của",
+      "Viện Quản trị và Công nghệ FSB"
+    ],
+    [
+      "Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+      "có địa chỉ tại",
+      "Đường D1"
+    ],
+    [
+      "tuyển sinh vượt chỉ tiêu",
+      "được ghi nhận ở",
+      "trình độ đại học"
+    ],
+    [
+      "tiêu chuẩn kiểm định chất lượng AUN–QA",
+      "được nhiều trường đại học tại",
+      "Việt Nam"
+    ],
+    [
+      "Tòa nhà Detech",
+      "là nơi làm việc của",
+      "Công ty FTICO"
+    ],
+    [
+      "FPT Campus",
+      "nằm tại",
+      "Khu đô thị công nghệ FPT Đà Nẵng"
+    ],
+    [
+      "Lê Trường Tùng",
+      "là",
+      "Chủ tịch Hội đồng trường"
+    ],
+    [
+      "Năm 2018",
+      "là năm Trường Đại học FPT hợp tác với Tập đoàn Giáo dục Sengsavanh",
+      "Tập đoàn Giáo dục Sengsavanh"
+    ],
+    [
+      "Khu công nghiệp An Đồn",
+      "nằm tại",
+      "Quận Sơn Trà"
+    ],
+    [
+      "Tập đoàn Giáo dục Sengsavanh",
+      "hợp tác với Trường Đại học FPT triển khai chương trình đào tạo tại",
+      "Lào"
+    ],
+    [
+      "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+      "có địa chỉ tại",
+      "Khu đô thị mới An Phú Thịnh"
+    ],
+    [
+      "Tòa nhà Detech",
+      "là nơi làm việc của",
+      "Khối Đào tạo liên kết quốc tế"
+    ],
+    [
+      "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+      "nằm tại",
+      "Thành phố Cần Thơ"
+    ],
+    [
+      "Trường Đại học FPT",
+      "hợp tác triển khai chương trình trong lĩnh vực",
+      "Thương mại điện tử"
+    ],
+    [
+      "Đường D1",
+      "nằm trong",
+      "Khu công nghiệp An Đồn"
+    ],
+    [
+      "MBA",
+      "được kiểm định toàn phần vào",
+      "Tháng 6 năm 2025"
+    ],
+    [
+      "Lô E2a-7",
+      "nằm trong",
+      "Khu Công nghệ cao"
+    ],
+    [
+      "Vi phạm quy chế tuyển sinh năm 2022",
+      "xảy ra trong",
+      "công tác tuyển sinh năm 2022"
+    ],
+    [
+      "Trường Đại học FPT",
+      "là trường đại học đầu tiên do doanh nghiệp thành lập tại",
+      "Việt Nam"
+    ],
+    [
+      "Quyết định số 208/2006/QĐ-TTg",
+      "do",
+      "Thủ tướng Chính phủ"
+    ],
+    [
+      "Viện Quản trị và Công nghệ FSB",
+      "có website",
+      "https://fsb.edu.vn"
+    ],
+    [
+      "Khu Giáo dục và Đào tạo",
+      "nằm tại",
+      "Khu Công nghệ cao Hoà Lạc"
+    ],
+    [
+      "Lê Trường Tùng",
+      "cho biết chưa giải thể",
+      "Viện Đào tạo quốc tế FPT"
+    ],
+    [
+      "FPT Edu",
+      "có cơ hội tăng cường giao lưu, hợp tác, học hỏi và trao đổi về phát triển",
+      "chương trình đào tạo"
+    ],
+    [
+      "Trường Đại học FPT",
+      "được công nhận là thành viên liên kết vào",
+      "ngày 25/03/2018"
+    ],
+    [
+      "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+      "có địa chỉ tại",
+      "Số 600 Nguyễn Văn Cừ nối dài"
+    ],
+    [
+      "Trường Đại học FPT",
+      "đạt năm sao ở hạng mục",
+      "Việc làm"
+    ],
+    [
+      "MBA",
+      "được kiểm định toàn phần bởi",
+      "ACBSP"
+    ],
+    [
+      "Trường Đại học FPT",
+      "đạt năm sao ở hạng mục",
+      "Trách nhiệm xã hội"
+    ],
+    [
+      "Trường Đại học FPT",
+      "thuộc",
+      "FPT Edu"
+    ],
+    [
+      "Tòa nhà Detech",
+      "nằm ở",
+      "Từ Liêm"
+    ],
+    [
+      "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+      "có cơ sở là",
+      "FPT Campus"
+    ],
+    [
+      "Lô E2a-7",
+      "nằm trên",
+      "Đường D1"
+    ],
+    [
+      "Trường Đại học FPT",
+      "được QS Stars đánh giá tổng thể ba sao vào",
+      "Năm 2012"
+    ],
+    [
+      "Tòa nhà Detech",
+      "có địa chỉ tại",
+      "Số 8 Tôn Thất Thuyết"
+    ],
+    [
+      "thành viên liên kết",
+      "của",
+      "AUN–QA"
+    ],
+    [
+      "Nhà C",
+      "nằm ở",
+      "Phường Từ Liêm"
+    ],
+    [
+      "Sai phạm tại cơ sở đào tạo Khu Công nghệ cao TP.HCM",
+      "xảy ra vào",
+      "tháng 6 năm 2024"
+    ],
+    [
+      "Trường Đại học FPT",
+      "thuộc quốc gia",
+      "Việt Nam"
+    ],
+    [
+      "Trường Đại học FPT",
+      "đạt năm sao ở hạng mục",
+      "Cơ sở vật chất"
+    ],
+    [
+      "Trường Đại học FPT",
+      "tiếp tục đạt ba sao tổng thể theo QS Stars vào",
+      "Năm 2015"
+    ],
+    [
+      "Trường Đại học FPT",
+      "có cơ sở đào tạo tại",
+      "Hà Nội"
+    ],
+    [
+      "Số 5 Nguyễn Gia Thiều",
+      "thuộc",
+      "Quận 3"
+    ],
+    [
+      "Viện Quản trị và Công nghệ FSB",
+      "là viện đào tạo sau đại học của",
+      "Trường Đại học FPT"
+    ],
+    [
+      "Viện Đào tạo Quốc tế FPT TP.HCM",
+      "được điều chỉnh tư cách pháp nhân nhà đầu tư vào",
+      "Năm 2015"
+    ],
+    [
+      "Khu Giáo dục và Đào tạo",
+      "là nơi học tập của",
+      "Khối Phát triển sinh viên quốc tế"
+    ],
+    [
+      "TS. Lê Trường Tùng",
+      "là Hiệu trưởng đầu tiên của",
+      "Trường Đại học FPT"
+    ],
+    [
+      "Trường Đại học FPT",
+      "bị xử phạt vi phạm hành chính bởi",
+      "Thanh tra Bộ Giáo dục và Đào tạo"
+    ],
+    [
+      "Nhà C",
+      "thuộc",
+      "Tòa nhà Việt-Úc"
+    ],
+    [
+      "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+      "nằm tại",
+      "Tỉnh Gia Lai"
+    ],
+    [
+      "Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT",
+      "được điều chỉnh tư cách pháp nhân nhà đầu tư vào",
+      "Viện Đào tạo Quốc tế FPT TP.HCM"
+    ],
+    [
+      "Khu Giáo dục và Đào tạo",
+      "nằm ở",
+      "Xã Hoà Lạc"
+    ],
+    [
+      "Trường Đại học FPT",
+      "được thành lập theo",
+      "Quyết định số 208/2006/QĐ-TTg"
+    ],
+    [
+      "Nhà C",
+      "nằm tại",
+      "Mỹ Đình 1"
+    ],
+    [
+      "Viện Quản trị và Công nghệ FSB",
+      "là đơn vị đào tạo sau đại học của",
+      "Trường Đại học FPT"
+    ],
+    [
+      "Trường Đại học FPT",
+      "có tên tiếng Anh",
+      "FPT University"
+    ],
+    [
+      "Ban Quản lý Khu Công nghệ cao TP.HCM",
+      "yêu cầu nhà trường gỡ bỏ thông tin giới thiệu phân hiệu trên các nền tảng truyền thông",
+      "phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh"
+    ],
+    [
+      "phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+      "tiếp quản",
+      "tài sản, quyền lợi của Viện Đào tạo Quốc tế FPT TP.HCM"
+    ],
+    [
+      "tuyển sinh vượt chỉ tiêu",
+      "được ghi nhận ở",
+      "trình độ thạc sĩ"
+    ],
+    [
+      "việc Đại học FPT trở thành thành viên liên kết AUN–QA",
+      "có ý nghĩa quan trọng với",
+      "Tổ chức Giáo dục FPT"
+    ],
+    [
+      "137 Nguyễn Thị Thập",
+      "nằm tại",
+      "Phường Hòa Minh"
+    ],
+    [
+      "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+      "có cơ sở tại",
+      "137 Nguyễn Thị Thập"
+    ],
+    [
+      "Khu Giáo dục và Đào tạo",
+      "là nơi học tập của",
+      "Trường THPT FPT"
+    ],
+    [
+      "Ban Quản lý Khu Công nghệ cao TP.HCM",
+      "tiến hành lập",
+      "biên bản vi phạm hành chính"
+    ],
+    [
+      "137 Nguyễn Thị Thập",
+      "thuộc",
+      "Quận Liên Chiểu"
+    ],
+    [
+      "đào tạo bậc đại học",
+      "không phù hợp với",
+      "quy hoạch chi tiết 1/2000 của Khu Công nghệ cao"
+    ],
+    [
+      "Trường Đại học FPT",
+      "đạt năm sao ở hạng mục",
+      "Giảng dạy"
+    ],
+    [
+      "AUN–QA",
+      "là",
+      "Mạng lưới các trường Đại học Đông Nam Á"
+    ],
+    [
+      "sáp nhập Viện Đào tạo quốc tế FPT",
+      "còn trong quá trình thực hiện",
+      "Trường Đại học FPT"
+    ],
+    [
+      "đào tạo sau đại học",
+      "không phù hợp với",
+      "quy hoạch chi tiết 1/2000 của Khu Công nghệ cao"
+    ],
+    [
+      "Trường Đại học FPT",
+      "thực hiện",
+      "tuyển sinh vượt chỉ tiêu"
+    ],
+    [
+      "Số 5 Nguyễn Gia Thiều",
+      "nằm ở",
+      "Phường Võ Thị Sáu"
+    ],
+    [
+      "Trường Đại học FPT",
+      "được công nhận là",
+      "thành viên liên kết"
+    ],
+    [
+      "công nhận tín chỉ",
+      "thuận lợi hơn tại các trường đại học khác trong",
+      "Mạng lưới các trường Đại học Đông Nam Á"
+    ],
+    [
+      "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+      "nằm tại",
+      "Thành phố Đà Nẵng"
+    ],
+    [
+      "Trường Đại học FPT",
+      "chuyển giao toàn bộ tài sản, quyền lợi sang cho",
+      "phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh"
+    ],
+    [
+      "Ban Quản lý Khu Công nghệ cao TP.HCM",
+      "yêu cầu phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh ngưng các hoạt động liên quan tại",
+      "Khu Công nghệ cao TP.HCM"
+    ],
+    [
+      "Số 600 Nguyễn Văn Cừ nối dài",
+      "nằm ở",
+      "Phường An Bình"
+    ],
+    [
+      "Trường Đại học FPT",
+      "tổ chức tuyển sinh không đúng với nội dung trong",
+      "đề án tuyển sinh"
+    ],
+    [
+      "Khu Giáo dục và Đào tạo",
+      "là nơi học tập của",
+      "Hệ Đại học chính quy"
+    ],
+    [
+      "Trường Đại học FPT",
+      "tự ý ra quyết định sáp nhập, xóa sổ pháp nhân của",
+      "Viện Đào tạo Quốc tế FPT TP.HCM"
+    ],
+    [
+      "Trường Đại học FPT",
+      "hợp tác triển khai chương trình trong lĩnh vực",
+      "Kỹ thuật phần mềm"
+    ],
+    [
+      "Lô E2a-7",
+      "nằm ở",
+      "Phường Tăng Nhơn Phú"
+    ],
+    [
+      "Viện Quản trị và Công nghệ FSB",
+      "được Eduniversal xếp hạng TOP#2 tại Việt Nam về",
+      "Quản trị kinh doanh"
+    ],
+    [
+      "Viện Quản trị và Công nghệ FSB - Tp HCM",
+      "có địa chỉ tại",
+      "Số 5 Nguyễn Gia Thiều"
+    ],
+    [
+      "tiêu chuẩn kiểm định chất lượng AUN–QA",
+      "được nhiều trường đại học tại Việt Nam và trong khu vực hướng tới",
+      "Đông Nam Á"
+    ],
+    [
+      "Khu Giáo dục và Đào tạo",
+      "trở thành trụ sở chính của Trường Đại học FPT từ",
+      "Ngày 15 tháng 9 năm 2015"
+    ],
+    [
+      "phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+      "nằm tại",
+      "Thành phố Hồ Chí Minh"
+    ]
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

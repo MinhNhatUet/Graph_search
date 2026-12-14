@@ -1,0 +1,25 @@
+{
+ "raw_relations": 23,
+ "edges": 17,
+ "nodes": 15,
+ "dropped": {
+  "entities_not_near_evidence": 2,
+  "evidence_not_verbatim": 4
+ },
+ "by_type": {
+  "located_in": 6,
+  "subsidiary_of": 2,
+  "partner_of": 5,
+  "holds_position": 3,
+  "invests_in": 1
+ },
+ "status": {
+  "accepted": 14,
+  "candidate": 3
+ },
+ "tokens": {
+  "in": 22556,
+  "out": 4997,
+  "calls": 3
+ }
+}

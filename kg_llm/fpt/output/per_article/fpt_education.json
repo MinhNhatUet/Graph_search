@@ -1,0 +1,619 @@
+{
+  "entities": [
+    "2018",
+    "FSB",
+    "Trung tâm trao đổi & phát triển sinh viên quốc tế",
+    "châu Á - Thái Bình Dương",
+    "Đại học FPT",
+    "Chương trình đào tạo Lập trình viên quốc tế FPT Aptech",
+    "2020",
+    "2012",
+    "Tổ chức Giáo dục FPT",
+    "CDIO",
+    "2015",
+    "Trường Cao đẳng Công nghệ Hà Nội",
+    "2013",
+    "FPT Skillking",
+    "FPT Jetking",
+    "khóa học MBA",
+    "AUN-QA",
+    "Digital Marketing",
+    "Viện Quản trị và Công nghệ FSB",
+    "FPT Aptech",
+    "Nghệ An",
+    "2019",
+    "FPT Vinh",
+    "FPT Education",
+    "Viện đào tạo quốc tế FPT",
+    "ACBSP",
+    "Công ty TNHH Giáo dục FPT",
+    "QS 3 sao",
+    "Chương trình Phổ thông Cao đẳng",
+    "Internet of Things",
+    "Melbourne Polytechnic Việt Nam",
+    "Australia",
+    "FUNiX",
+    "giải Trường đại học xuất sắc trong lĩnh vực giáo dục",
+    "1999",
+    "Anh Quốc",
+    "Nghiên cứu viên",
+    "Greenwich Việt Nam",
+    "Tổ chức Công nghiệp Điện toán châu Á Thái Bình Dương",
+    "2011",
+    "Bằng sáng chế",
+    "Trường THPT FPT Quy Nhơn",
+    "40 quốc gia",
+    "ASOCIO",
+    "Hiệp hội CDIO thế giới",
+    "ICT Education Award",
+    "Cần Thơ",
+    "2025",
+    "bài báo ISI/SCOPUS",
+    "2004",
+    "Hệ thống Phổ thông FPT",
+    "HITECH",
+    "Trường đào tạo kinh doanh tốt nhất Việt Nam",
+    "Hòa Lạc",
+    "thành viên liên kết",
+    "Swinburne Việt Nam",
+    "Trường Cao đẳng FPT Polytechnic",
+    "The Brand Laureate",
+    "Cao đẳng Anh Quốc BTEC FPT",
+    "2010",
+    "2016",
+    "Quy Nhơn",
+    "giải Tổ chức Giáo dục xuất sắc",
+    "Trường Trung học phổ thông FPT tại Hòa Lạc",
+    "thế giới",
+    "Nghiên cứu khoa học",
+    "Trường Tiểu học và Trung học cơ sở FPT Cầu Giấy",
+    "Ngành Quản trị kinh doanh",
+    "Trường Đại học FPT",
+    "Tập đoàn FPT",
+    "FPT Coking",
+    "tổ chức AUN-QA",
+    "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+    "Hà Nội",
+    "150.000 học sinh, sinh viên",
+    "Eduniversal",
+    "giải Tổ chức Giáo dục và Trường Đại học có tầm ảnh hưởng khu vực châu Á - Thái Bình Dương",
+    "FPT Greenwich",
+    "Trường THPT FPT Cần Thơ",
+    "2015 - 2018",
+    "2017",
+    "Top 200 khóa học MBA tốt nhất thế giới",
+    "kiểm định toàn phần ACBSP",
+    "FPT Arena",
+    "MBA",
+    "Chương trình đào tạo Mỹ thuật Đa phương tiện FPT Arena",
+    "2006",
+    "Phổ thông Cao đẳng FPT",
+    "2009",
+    "QS Stars",
+    "Việt Nam",
+    "Cầu Giấy",
+    "Đại học Công nghệ Swinburne tại Việt Nam",
+    "Đà Nẵng",
+    "Đại học Công nghệ Swinburne",
+    "2026",
+    "Cao đẳng FPT Polytechnic",
+    "180 đối tác quốc tế",
+    "Xếp hạng quốc tế",
+    "Đại học Greenwich",
+    "19 tỉnh, thành phố",
+    "Báo cáo thường niên năm 2025 của Tập đoàn FPT"
+  ],
+  "edges": [
+    "mở chương trình đào tạo",
+    "được báo cáo trong",
+    "hòa nhập vào mạng lưới vào năm",
+    "thành lập",
+    "có đối tác quốc tế",
+    "hoạt động trong giai đoạn",
+    "là đơn vị thành viên của",
+    "được FPT khánh thành vào năm",
+    "thuộc",
+    "hoạt động trong lĩnh vực giáo dục tại",
+    "đặt tại",
+    "tổ chức",
+    "có tên tiếng Anh là",
+    "tham gia đào tạo chuyên sâu trong giai đoạn",
+    "là tổ chức",
+    "đạt đánh giá",
+    "đào tạo và cấp bằng do",
+    "mở rộng mạng lưới giáo dục phổ thông đến",
+    "nay là",
+    "hòa nhập vào mạng lưới của",
+    "đạt danh hiệu",
+    "hiện diện tại",
+    "được tái kiểm định và giữ vững đánh giá",
+    "hoạt động đến năm",
+    "liên kết với",
+    "có",
+    "liên kết và thành lập",
+    "giành",
+    "đào tạo Internet of Things với",
+    "được trao bởi",
+    "gia nhập vào năm",
+    "là",
+    "mở chương trình",
+    "đào tạo Digital Marketing với",
+    "bắt đầu thành lập các đơn vị đào tạo và liên kết với các trường đại học quốc tế từ năm",
+    "đạt",
+    "gia nhập mạng lưới của",
+    "trở thành thành viên liên kết của",
+    "là thành viên chính thức của",
+    "có tên đầy đủ là",
+    "được đánh giá",
+    "còn được gọi là",
+    "hợp tác đào tạo với",
+    "là đơn vị thành viên trực thuộc",
+    "được kiểm định bởi",
+    "được xếp vào",
+    "liên quan đến",
+    "đào tạo",
+    "được thành lập vào năm",
+    "có số lượng",
+    "trao danh hiệu cho"
+  ],
+  "relations": [
+    [
+      "Tổ chức Giáo dục FPT",
+      "tổ chức",
+      "Chương trình Phổ thông Cao đẳng"
+    ],
+    [
+      "FPT Greenwich",
+      "đào tạo và cấp bằng do",
+      "Đại học Greenwich"
+    ],
+    [
+      "Đại học FPT",
+      "được tái kiểm định và giữ vững đánh giá",
+      "QS 3 sao"
+    ],
+    [
+      "FPT Vinh",
+      "đặt tại",
+      "Nghệ An"
+    ],
+    [
+      "CDIO",
+      "liên quan đến",
+      "Hiệp hội CDIO thế giới"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "thành lập",
+      "Viện Quản trị và Công nghệ FSB"
+    ],
+    [
+      "FSB",
+      "là",
+      "Trường đào tạo kinh doanh tốt nhất Việt Nam"
+    ],
+    [
+      "Tập đoàn FPT",
+      "thành lập",
+      "Chương trình đào tạo Mỹ thuật Đa phương tiện FPT Arena"
+    ],
+    [
+      "FSB",
+      "đạt danh hiệu",
+      "Top 200 khóa học MBA tốt nhất thế giới"
+    ],
+    [
+      "FPT Greenwich",
+      "nay là",
+      "Greenwich Việt Nam"
+    ],
+    [
+      "Viện Quản trị và Công nghệ FSB",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "thành lập",
+      "FPT Jetking"
+    ],
+    [
+      "Nghiên cứu khoa học",
+      "có số lượng",
+      "Nghiên cứu viên"
+    ],
+    [
+      "Trường Cao đẳng Công nghệ Hà Nội",
+      "hòa nhập vào mạng lưới của",
+      "Trường Cao đẳng FPT Polytechnic"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "có",
+      "Trung tâm trao đổi & phát triển sinh viên quốc tế"
+    ],
+    [
+      "FPT Education",
+      "giành",
+      "giải Tổ chức Giáo dục và Trường Đại học có tầm ảnh hưởng khu vực châu Á - Thái Bình Dương"
+    ],
+    [
+      "Nghiên cứu khoa học",
+      "có số lượng",
+      "Bằng sáng chế"
+    ],
+    [
+      "Trường Cao đẳng Công nghệ Hà Nội",
+      "gia nhập vào năm",
+      "2019"
+    ],
+    [
+      "Trường Cao đẳng Công nghệ Hà Nội",
+      "còn được gọi là",
+      "HITECH"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "đào tạo Digital Marketing với",
+      "FPT Skillking"
+    ],
+    [
+      "Trường Trung học phổ thông FPT tại Hòa Lạc",
+      "đặt tại",
+      "Hòa Lạc"
+    ],
+    [
+      "FPT Skillking",
+      "đào tạo",
+      "Digital Marketing"
+    ],
+    [
+      "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+      "đặt tại",
+      "Đà Nẵng"
+    ],
+    [
+      "Đại học FPT",
+      "trở thành thành viên liên kết của",
+      "tổ chức AUN-QA"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "mở chương trình",
+      "FPT Greenwich"
+    ],
+    [
+      "Swinburne Việt Nam",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "có tên tiếng Anh là",
+      "FPT Education"
+    ],
+    [
+      "Chương trình đào tạo Mỹ thuật Đa phương tiện FPT Arena",
+      "được thành lập vào năm",
+      "2004"
+    ],
+    [
+      "Melbourne Polytechnic Việt Nam",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "FPT Jetking",
+      "được thành lập vào năm",
+      "2011"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "hiện diện tại",
+      "19 tỉnh, thành phố"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "mở rộng mạng lưới giáo dục phổ thông đến",
+      "Quy Nhơn"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "liên kết với",
+      "Đại học Greenwich"
+    ],
+    [
+      "Đại học FPT",
+      "đạt đánh giá",
+      "QS 3 sao"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "mở chương trình đào tạo",
+      "FUNiX"
+    ],
+    [
+      "Ngành Quản trị kinh doanh",
+      "đạt",
+      "kiểm định toàn phần ACBSP"
+    ],
+    [
+      "FSB",
+      "là thành viên chính thức của",
+      "Hiệp hội CDIO thế giới"
+    ],
+    [
+      "FUNiX",
+      "hoạt động trong giai đoạn",
+      "2015"
+    ],
+    [
+      "Ngành Quản trị kinh doanh",
+      "được kiểm định bởi",
+      "ACBSP"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "liên kết và thành lập",
+      "Đại học Công nghệ Swinburne tại Việt Nam"
+    ],
+    [
+      "Trường Cao đẳng FPT Polytechnic",
+      "được thành lập vào năm",
+      "2010"
+    ],
+    [
+      "Trường THPT FPT Cần Thơ",
+      "đặt tại",
+      "Cần Thơ"
+    ],
+    [
+      "Chương trình đào tạo Lập trình viên quốc tế FPT Aptech",
+      "được thành lập vào năm",
+      "1999"
+    ],
+    [
+      "Tập đoàn FPT",
+      "thành lập",
+      "Trường Đại học FPT"
+    ],
+    [
+      "QS Stars",
+      "được xếp vào",
+      "Xếp hạng quốc tế"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "tham gia đào tạo chuyên sâu trong giai đoạn",
+      "2016"
+    ],
+    [
+      "Cao đẳng FPT Polytechnic",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Trường Cao đẳng Công nghệ Hà Nội",
+      "hòa nhập vào mạng lưới vào năm",
+      "2020"
+    ],
+    [
+      "Trường Tiểu học và Trung học cơ sở FPT Cầu Giấy",
+      "đặt tại",
+      "Hà Nội"
+    ],
+    [
+      "Đại học FPT",
+      "giành",
+      "giải Tổ chức Giáo dục và Trường Đại học có tầm ảnh hưởng khu vực châu Á - Thái Bình Dương"
+    ],
+    [
+      "Eduniversal",
+      "trao danh hiệu cho",
+      "FSB"
+    ],
+    [
+      "Nghiên cứu khoa học",
+      "có số lượng",
+      "bài báo ISI/SCOPUS"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "hoạt động trong lĩnh vực giáo dục tại",
+      "Việt Nam"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "có",
+      "150.000 học sinh, sinh viên"
+    ],
+    [
+      "Chương trình đào tạo Mỹ thuật Đa phương tiện FPT Arena",
+      "còn được gọi là",
+      "FPT Arena"
+    ],
+    [
+      "Trường Trung học phổ thông FPT tại Hòa Lạc",
+      "được thành lập vào năm",
+      "2013"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "được báo cáo trong",
+      "Báo cáo thường niên năm 2025 của Tập đoàn FPT"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "hợp tác đào tạo với",
+      "40 quốc gia"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "đào tạo Internet of Things với",
+      "FPT Coking"
+    ],
+    [
+      "Trường THPT FPT Quy Nhơn",
+      "đặt tại",
+      "Quy Nhơn"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "thành lập",
+      "Trường Cao đẳng FPT Polytechnic"
+    ],
+    [
+      "Đại học FPT",
+      "giành",
+      "giải Trường đại học xuất sắc trong lĩnh vực giáo dục"
+    ],
+    [
+      "Hệ thống Phổ thông FPT",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Đại học Công nghệ Swinburne tại Việt Nam",
+      "được thành lập vào năm",
+      "2019"
+    ],
+    [
+      "Chương trình đào tạo Lập trình viên quốc tế FPT Aptech",
+      "còn được gọi là",
+      "FPT Aptech"
+    ],
+    [
+      "FPT Education",
+      "giành",
+      "giải Tổ chức Giáo dục xuất sắc"
+    ],
+    [
+      "Đại học Công nghệ Swinburne",
+      "thuộc",
+      "Australia"
+    ],
+    [
+      "Đại học FPT",
+      "được đánh giá",
+      "QS Stars"
+    ],
+    [
+      "FPT Coking",
+      "đào tạo",
+      "Internet of Things"
+    ],
+    [
+      "Tập đoàn FPT",
+      "thành lập",
+      "Chương trình đào tạo Lập trình viên quốc tế FPT Aptech"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "mở rộng mạng lưới giáo dục phổ thông đến",
+      "Đà Nẵng"
+    ],
+    [
+      "Đại học FPT",
+      "giành",
+      "ICT Education Award"
+    ],
+    [
+      "Đại học Greenwich",
+      "thuộc",
+      "Anh Quốc"
+    ],
+    [
+      "ICT Education Award",
+      "được trao bởi",
+      "Tổ chức Công nghiệp Điện toán châu Á Thái Bình Dương"
+    ],
+    [
+      "Trường Đại học FPT",
+      "được thành lập vào năm",
+      "2006"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "mở rộng mạng lưới giáo dục phổ thông đến",
+      "Cần Thơ"
+    ],
+    [
+      "Phổ thông Cao đẳng FPT",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Greenwich Việt Nam",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Cao đẳng Anh Quốc BTEC FPT",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "bắt đầu thành lập các đơn vị đào tạo và liên kết với các trường đại học quốc tế từ năm",
+      "2009"
+    ],
+    [
+      "Viện đào tạo quốc tế FPT",
+      "là đơn vị thành viên trực thuộc",
+      "Đại học FPT"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "thành lập",
+      "Trường Trung học phổ thông FPT tại Hòa Lạc"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "có tên đầy đủ là",
+      "Công ty TNHH Giáo dục FPT"
+    ],
+    [
+      "Trường Tiểu học và Trung học cơ sở FPT Cầu Giấy",
+      "đặt tại",
+      "Cầu Giấy"
+    ],
+    [
+      "AUN-QA",
+      "là tổ chức",
+      "tổ chức AUN-QA"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "là đơn vị thành viên của",
+      "Tập đoàn FPT"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "được thành lập vào năm",
+      "1999"
+    ],
+    [
+      "FUNiX",
+      "hoạt động đến năm",
+      "2020"
+    ],
+    [
+      "Trường Cao đẳng Công nghệ Hà Nội",
+      "gia nhập mạng lưới của",
+      "Trường Cao đẳng FPT Polytechnic"
+    ],
+    [
+      "Tổ chức Giáo dục FPT",
+      "có đối tác quốc tế",
+      "180 đối tác quốc tế"
+    ],
+    [
+      "FPT Vinh",
+      "được FPT khánh thành vào năm",
+      "2026"
+    ]
+  ],
+  "entity_clusters": null,
+  "edge_clusters": null,
+  "entity_metadata": null
+}

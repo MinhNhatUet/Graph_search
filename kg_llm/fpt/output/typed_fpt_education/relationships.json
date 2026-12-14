@@ -1,0 +1,83 @@
+[
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam."
+  }
+ },
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Là một trong các đơn vị thành viên, nắm giữ 1 trong 3 mảng cốt lõi của Tập đoàn FPT, hoạt động trong lĩnh vực giáo dục tại Việt Nam."
+  }
+ },
+ {
+  "start": "tổ chức giáo dục fpt",
+  "type": "partner_of",
+  "end": "đại học greenwich",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đầu tiên là liên kết với Đại học Greenwich (Anh Quốc) mở chương trình FPT Greenwich (nay là Greenwich Việt Nam) đào tạo Kỹ sư, Cử nhân lấy bằng do Đại học Greenwich (Anh Quốc) cấp.",
+   "scope": "mở chương trình FPT Greenwich tại Việt Nam"
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hai năm sau, tập đoàn FPT bắt đầu đào tạo Kỹ sư, Cử nhân bậc đại học thông qua việc thành lập Trường Đại học FPT vào năm 2006, đây được xem là bước tiến quan trọng trong lĩnh vực giáo dục của Tập đoàn FPT.",
+   "date": "2006"
+  }
+ },
+ {
+  "start": "trường phổ thông liên cấp fpt vinh",
+  "type": "founded_by",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2026, FPT khánh thành trường phổ thông liên cấp FPT Vinh tại Nghệ An, với quy mô khoảng 2.800 học sinh."
+  }
+ },
+ {
+  "start": "trường phổ thông liên cấp fpt vinh",
+  "type": "located_in",
+  "end": "nghệ an",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2026, FPT khánh thành trường phổ thông liên cấp FPT Vinh tại Nghệ An, với quy mô khoảng 2.800 học sinh."
+  }
+ },
+ {
+  "start": "cdio",
+  "type": "member_of",
+  "end": "hiệp hội cdio thế giới",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "CDIO: 2017: Trở thành thành viên chính thức của Hiệp hội CDIO thế giới.",
+   "role": "thành viên chính thức",
+   "since": "2017"
+  }
+ }
+]

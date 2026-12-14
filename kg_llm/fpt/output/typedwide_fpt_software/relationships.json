@@ -1,0 +1,91 @@
+[
+ {
+  "start": "fpt software",
+  "type": "subsidiary_of",
+  "end": "fpt corporation",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam."
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "located_in",
+  "end": "hanoi",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam."
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "located_in",
+  "end": "vietnam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam."
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "located_in",
+  "end": "france",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "From 2008 to 2012, it expanded operations in Europe with its first offices in France and Germany."
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "located_in",
+  "end": "germany",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "From 2008 to 2012, it expanded operations in Europe with its first offices in France and Germany."
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "located_in",
+  "end": "india",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Around 2020, it opened locations in India and Costa Rica."
+  }
+ },
+ {
+  "start": "fpt software",
+  "type": "located_in",
+  "end": "costa rica",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Around 2020, it opened locations in India and Costa Rica."
+  }
+ },
+ {
+  "start": "fpt university",
+  "type": "founded_by",
+  "end": "fpt software",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In 2006, it created a school for programming called FPT University that grew to 16,000 students by 2017.",
+   "date": "2006"
+  }
+ }
+]

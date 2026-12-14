@@ -1,0 +1,68 @@
+701 title variants from 754 nodes
+vi exact lookup done, 12 hits so far
+en exact lookup done, 25 hits so far
+  search 1/60 Vinmec
+  search 2/60 Vinschool
+  search 3/60 VinWonders
+  search 4/60 Phòng khám Đa khoa Quốc tế Vinmec Grand Park
+  search 5/60 Landmark 81 - Vinhomes Central Park
+  search 6/60 Yu Tang Vincom Mega Mall Grand Park
+  search 7/60 WinMart Đồng Khởi
+  search 8/60 WinMart Times City
+  search 9/60 WinMart Thăng Long A
+  search 10/60 WinMart Royal City
+  search 11/60 WinMart Quang Trung Gò Vấp
+  search 12/60 WinMart Phạm Ngọc Thạch
+  search 13/60 WinMart Nguyễn Chí Thanh
+  search 14/60 WinMart Liễu Giai
+  search 15/60 WinMart Bà Triệu
+  search 16/60 WOW! Yakiniku Vincom Mega Mall Grand Park
+  search 17/60 Vinschool Times City
+  search 18/60 Vinschool Metropolis
+  search 19/60 Vinschool Green Bay
+  search 20/60 Vinschool Golden River
+  search 21/60 Vinschool Central Park
+  search 22/60 Vinpearl Resort & Spa Đà Nẵng
+  search 23/60 Vinpearl Coffee
+  search 24/60 Vinpearl Can Tho Hotel
+  search 25/60 Vinpearl Beachfront Nha Trang
+  search 26/60 Vinfast Hà Tĩnh
+  search 27/60 Vincom Phạm Ngọc Thạch - Hà Nội
+  search 28/60 VinMart - Nguyễn Lương Bằng
+  search 29/60 Trường mầm non Vinschool Central Park - Landmark Plus
+  search 30/60 Trung tâm Thẩm mỹ Vinmec – View
+  search 31/60 Thủy cung Times City
+  search 32/60 Siêu Thị Vinmart - 77 Nguyễn Đình Chiểu
+  search 33/60 Phúc Long TTTM Vincom Plaza số 190 Quang Trung
+  search 34/60 Phúc Long TTTM Vincom Plaza Hùng Vương Số 2 Hùng Vương
+  search 35/60 Phòng khám Đa khoa Quốc tế Vinmec Dương Đông
+  search 36/60 Phòng khám Vinmec Times City
+  search 37/60 Phê La Tầng 01 TTTM Vincom Plaza 3/2 - Số 3-3C đường 3/2
+  search 38/60 Nhà Hàng Lotus - Vinpearl Hotel Thanh Hóa
+  search 39/60 Meliá Vinpearl Tây Ninh
+  search 40/60 Melia Vinpearl Tây Ninh
+  search 41/60 Melia Vinpearl Phủ Lý
+  search 42/60 Melia Vinpearl Huế
+  search 43/60 Melia Vinpearl Danang Riverfront
+  search 44/60 Kichi Kichi Vincom Plaza
+  search 45/60 Khách sạn Meliã Vinpearl Huế
+  search 46/60 Khách sạn Meliá Vinpearl Phủ Lý
+  search 47/60 Four Points by Sheraton Lang Son
+  search 48/60 Căn hộ du lịch Vinpearl Condotel BeachFront Nha Trang
+  search 49/60 Bệnh viện Đa khoa Quốc tế Vinmec Times City
+  search 50/60 Bệnh viện Đa khoa Quốc tế Vinmec Smart City
+  search 51/60 Bệnh viện Đa khoa Quốc tế Vinmec Nha Trang
+  search 52/60 Bệnh viện Đa khoa Quốc tế Vinmec Hạ Long
+  search 53/60 Bệnh viện Vinmec Smart City
+  search 54/60 Bệnh viện Vinmec Hạ Long
+  search 55/60 Bệnh viện Vinmec Cần Thơ
+  search 56/60 Đại lộ Châu Âu
+  search 57/60 WinMart+ Đại La
+  search 58/60 WinMart+ phố nhỏ Hà Nội
+  search 59/60 WinMart+ Tân Quy Đông
+  search 60/60 WinMart+ TP HCM
+search done, 25 hits so far
+links done, 153 hits
+  retry 5 HTTP Error 429: Too Many Requests
+  retry 15 HTTP Error 429: Too Many Requests
+38 candidate articles -> data/wiki_candidates.json | by rule {'exact': 3, 'link': 34, 'redirect': 1} | mention a Vin brand: 37 | skipped batches (429): 0

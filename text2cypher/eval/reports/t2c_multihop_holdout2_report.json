@@ -1,0 +1,133 @@
+{
+ "n": 12,
+ "EA": 1.0,
+ "EA_by_type": {
+  "2-hop": "5/5",
+  "3-hop": "6/6",
+  "4-hop": "1/1"
+ },
+ "t2c_ms_mean": 0.9,
+ "t2c_ms_max": 1.5,
+ "items": [
+  {
+   "id": "N01",
+   "type": "2-hop",
+   "q": "Những thương hiệu nào do tập đoàn của Trương Gia Bình sở hữu?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nMATCH (t)-[:BRAND_OF]->(v1:Organization)-[:FOUNDED_BY|HOLDS_POSITION|MEMBER_OF|WORKS_FOR]-(a2:Person)\nWHERE v1.subtype = $subtype0 AND a2.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 6,
+   "gold": 6
+  },
+  {
+   "id": "N02",
+   "type": "3-hop",
+   "q": "Các khu đô thị do công ty con của Vingroup phát triển đã tổ chức những sự kiện nào?",
+   "ok": true,
+   "cypher": "MATCH (t:Event)\nMATCH (t)<-[:HOSTS]-(v0:Project)<-[:DEVELOPS]-(v1:Organization)-[:SUBSIDIARY_OF]->(a2:Organization)\nWHERE v0.subtype = $subtype0 AND a2.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  },
+  {
+   "id": "N03",
+   "type": "3-hop",
+   "q": "Có bao nhiêu trung tâm thương mại có cửa hàng của thương hiệu thuộc RedSun ITI?",
+   "ok": true,
+   "cypher": "MATCH (t:Project)\nWHERE t.subtype = $subtype0\nMATCH (t)<-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]-(v1:Organization)-[:BRANCH_OF]->(v2:Brand)-[:BRAND_OF|BRANCH_OF]-(a3:Organization)\nWHERE a3.name IN $name1\nRETURN count(DISTINCT t) AS so_luong",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "N04",
+   "type": "3-hop",
+   "q": "Tập đoàn nào sở hữu thương hiệu có cửa hàng ở Aeon Mall Hà Đông?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nWHERE t.subtype = $subtype0\nMATCH (t)<-[:BRAND_OF]-(v1:Brand)<-[:BRANCH_OF]-(v2:Organization)-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]->(a3:Project)\nWHERE a3.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 4,
+   "gold": 4
+  },
+  {
+   "id": "N05",
+   "type": "2-hop",
+   "q": "Những tỉnh có cửa hàng của thương hiệu thuộc Lotte Group",
+   "ok": true,
+   "cypher": "MATCH (t:Location)\nWHERE t.level = $level0 AND t.era <> 'pre2025'\nMATCH (t)<-[:MERGED_INTO*0..1]-(:Location)<-[:PART_OF_REGION*0..3]-(:Location)<-[:LOCATED_IN]-(v1:Organization)-[:BRANCH_OF]->(v2:Brand)-[:BRAND_OF|BRANCH_OF]-(a3:Organization)\nWHERE a3.name IN $name1\nRETURN DISTINCT t.name AS ten, t.level AS cap, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 30,
+   "gold": 30
+  },
+  {
+   "id": "N06",
+   "type": "2-hop",
+   "q": "Người nào làm đại sứ thương hiệu cho Hảo Hảo của Acecook?",
+   "ok": true,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:ENDORSES]->(a1:Brand)-[:BRAND_OF|OPERATES]-(a2:Organization)\nWHERE a1.name IN $name0 AND a2.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "N07",
+   "type": "3-hop",
+   "q": "Có bao nhiêu cửa hàng của các thương hiệu thuộc tập đoàn mà Nguyễn Đăng Quang làm chủ tịch?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:BRANCH_OF]->(v1:Brand)-[:BRAND_OF|BRANCH_OF]-(v2:Organization)<-[:HOLDS_POSITION]-(a3:Person)\nWHERE v2.subtype = $subtype0 AND a3.name IN $name1\nRETURN count(DISTINCT t) AS so_luong",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "N08",
+   "type": "2-hop",
+   "q": "Thương hiệu nào của Golden Gate Group có trên 100 cửa hàng?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nWHERE size(COLLECT { MATCH (t)<-[:BRANCH_OF]-(v2:Organization) RETURN DISTINCT v2 }) > $n1\nMATCH (t)-[:BRAND_OF|OPERATES]-(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  },
+  {
+   "id": "N09",
+   "type": "3-hop",
+   "q": "Những thương hiệu có cửa hàng ở Times City nhưng không thuộc Golden Gate Group",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nWHERE NOT EXISTS { MATCH (t)-[:BRAND_OF|BRANCH_OF]-(a3:Organization) WHERE a3.name IN $name1 }\nMATCH (t)<-[:BRANCH_OF]-(v1:Organization)-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]->(a2:Project)\nWHERE a2.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 21,
+   "gold": 21
+  },
+  {
+   "id": "N10",
+   "type": "4-hop",
+   "q": "Lễ hội nào diễn ra tại khu đô thị do công ty con của tập đoàn mà Phạm Nhật Vượng sáng lập phát triển?",
+   "ok": true,
+   "cypher": "MATCH (t:Event)\nWHERE t.subtype = $subtype0\nMATCH (t)<-[:HOSTS]-(v1:Project)<-[:DEVELOPS]-(v2:Organization)-[:SUBSIDIARY_OF]->(v3:Organization)-[:FOUNDED_BY]->(a4:Person)\nWHERE v1.subtype = $subtype1 AND v3.subtype = $subtype2 AND a4.name IN $name3\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "N11",
+   "type": "2-hop",
+   "q": "Những sự kiện nào được tổ chức ở Hà Nội bởi tập đoàn của Trương Gia Bình?",
+   "ok": true,
+   "cypher": "MATCH (t:Event)\nMATCH (t)-[:HELD_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a1:Location)\nWHERE a1.name IN $name0 AND a1.level = $level1\nMATCH (t)<-[:ORGANIZES|PARTICIPATES_IN|SPONSORS]-(v2:Organization)-[:FOUNDED_BY|HOLDS_POSITION|MEMBER_OF|WORKS_FOR]-(a3:Person)\nWHERE v2.subtype = $subtype2 AND a3.name IN $name3\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "N12",
+   "type": "3-hop",
+   "q": "Top 3 trung tâm thương mại có nhiều cửa hàng của thương hiệu thuộc Golden Gate Group nhất",
+   "ok": true,
+   "cypher": "MATCH (t:Project)\nWHERE t.subtype = $subtype0\nWITH DISTINCT t\nWITH t, size(COLLECT { MATCH (t)<-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]-(v1:Organization)-[:BRANCH_OF]->(v2:Brand)-[:BRAND_OF|BRANCH_OF]-(a3:Organization) WHERE a3.name IN $name1 RETURN DISTINCT v1 }) AS so_luong\nORDER BY so_luong DESC\nRETURN t.name AS ten, t.id AS id, so_luong\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  }
+ ]
+}

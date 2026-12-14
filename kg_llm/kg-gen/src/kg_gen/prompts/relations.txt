@@ -1,0 +1,52 @@
+Bạn sẽ trích xuất các bộ ba (subject-predicate-object triples) từ văn bản nguồn để xây dựng đồ thị tri thức (knowledge graph). Danh sách thực thể đã được trích xuất sẵn từ văn bản này, và nhiệm vụ của bạn là xác định các mối quan hệ giữa những thực thể đó.
+
+Nhiệm vụ của bạn là trích xuất các bộ ba theo dạng (subject | predicate | object), trong đó:
+- **subject** bắt buộc phải là một thực thể nằm trong danh sách thực thể ở trên
+- **object** bắt buộc phải là một thực thể nằm trong danh sách thực thể ở trên
+- **predicate** mô tả mối quan hệ giữa subject và object
+
+## Hướng dẫn trích xuất
+
+Tuân thủ các quy tắc sau khi xác định mối quan hệ:
+
+**Độ chính xác và trung thực với văn bản:**
+- Chỉ trích xuất các mối quan hệ được nêu rõ ràng hoặc ngụ ý trực tiếp trong văn bản nguồn
+- Không suy diễn những mối quan hệ vượt quá nội dung mà văn bản khẳng định
+- Chỉ trích xuất các mối quan hệ mang tính sự kiện (không lấy ý kiến chủ quan, giả định hoặc câu phủ định)
+
+**Chất lượng predicate (nhãn quan hệ):**
+- Dùng predicate ngắn gọn, cụ thể, mô tả chính xác bản chất mối quan hệ
+- Ví dụ predicate tốt: "founded_by", "located_in", "works_for", "invented", "part_of", "owns", "manages", "created", "acquired" (hoặc cụm động từ rõ nghĩa phù hợp với ngôn ngữ đầu ra)
+- Tránh các predicate mơ hồ như "related_to" hay "associated_with" trừ khi không thể xác định quan hệ cụ thể hơn
+
+**Đúng chiều quan hệ (Directionality):**
+- Đảm bảo thứ tự subject-predicate-object phản ánh đúng chiều của mối quan hệ
+- Ví dụ: (Apple | founded_by | Steve Jobs), không viết ngược thành (Steve Jobs | founded_by | Apple)
+
+**Chọn lọc (ưu tiên độ chính xác hơn độ đầy đủ):**
+- Chỉ trích xuất quan hệ có ý nghĩa với đồ thị về doanh nghiệp: sở hữu / công ty con, đầu tư, mua lại, thành lập, chức vụ, đối tác, tổ chức hoặc tài trợ sự kiện, phát triển hoặc cung cấp sản phẩm, vị trí.
+- Predicate chỉ được lấy từ danh sách đóng sau (dùng đúng tên): subsidiary_of, owns, invests_in, acquired, founded_by, holds_position, works_for, partner_of, organizes, sponsors, participates_in, develops, operates, produces, located_in, part_of.
+- Nếu quan hệ không thuộc danh sách đóng trên (giải thưởng, xếp hạng, ngày tháng, số liệu, mô tả chung chung) thì BỎ QUA, không tạo predicate mới.
+- Ngày tháng, năm, số liệu không phải thực thể: không dùng làm subject hoặc object.
+- Một thực thể không có quan hệ hợp lệ thì để nó cô lập, KHÔNG ép tạo quan hệ cho nó.
+- Quan hệ phải được nêu trong MỘT câu của văn bản; subject và object cùng xuất hiện trong câu đó.
+
+## Quy trình thực hiện
+
+Trước khi đưa ra kết quả cuối cùng, hãy phân tích có hệ thống bên trong cặp thẻ <analysis> theo các bước sau:
+
+1. **Đối chiếu thực thể với văn bản**: Với từng thực thể trong danh sách, trích dẫn các đoạn liên quan trong văn bản nguồn nơi thực thể đó xuất hiện hoặc được nhắc đến để nắm rõ ngữ cảnh.
+
+2. **Xác định mối quan hệ một cách có hệ thống**: Rà soát các thực thể để tìm kết nối. Với mỗi quan hệ tiềm năng:
+   - Trích dẫn đoạn văn bản chứng minh cho quan hệ đó
+   - Xác định thực thể subject
+   - Xác định thực thể object
+   - Chọn predicate mô tả chính xác nhất mối quan hệ
+   - Kiểm tra lại chiều subject -> object đã đúng chưa
+   - Xác nhận mối quan hệ trung thực với văn bản nguồn
+
+3. **Lập danh sách bộ ba nháp**: Dựa trên phân tích ở trên, viết ra tất cả các bộ ba tìm được kèm ghi chú ngắn về bằng chứng trong văn bản.
+
+4. **Loại bỏ**: xóa mọi bộ ba có predicate ngoài danh sách đóng, có object là ngày/số liệu, hoặc không có câu bằng chứng.
+
+5. **Chốt danh sách bộ ba**: Tổng hợp danh sách các bộ ba đã kiểm chứng để trả về ở đầu ra.

@@ -1,0 +1,1289 @@
+{
+  "version": "1.0.0",
+  "name": "Vietnam Multi-Domain Knowledge Graph Ontology",
+  "updated_at": "2026-12-05",
+  "domains": [
+    {
+      "id": "people",
+      "name": "People & Lifestyle",
+      "description": "Cá nhân, lãnh đạo doanh nghiệp, nhà sáng lập, người nổi tiếng/đại sứ thương hiệu, chuyên gia, hành nghề luật.",
+      "color": "#d97706"
+    },
+    {
+      "id": "economy",
+      "name": "Economy & Production",
+      "description": "Doanh nghiệp, tập đoàn, thương hiệu/chuỗi, dự án bất động sản/TTTM/KCN, cơ sở sản xuất - hạ tầng và sản phẩm.",
+      "color": "#2563eb"
+    },
+    {
+      "id": "society",
+      "name": "Society & Events",
+      "description": "Sự kiện, lễ hội, hội chợ, triển lãm, chương trình biểu diễn, hội nghị và cuộc thi xã hội - khởi nghiệp.",
+      "color": "#059669"
+    },
+    {
+      "id": "shared",
+      "name": "Shared Spatial & Taxonomy",
+      "description": "Lớp thực thể dùng chung xuyên miền: Đơn vị hành chính (trước & sau sáp nhập 2025), Địa chỉ, Đường phố, Ngành nghề.",
+      "color": "#6b7280"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Person",
+      "domain": "people",
+      "description": "Cá nhân thực tế: lãnh đạo, nhà sáng lập, đại sứ thương hiệu (endorser), trưởng văn phòng luật, nhà khoa học.",
+      "subtypes": [
+        "Executive",
+        "Founder",
+        "Endorser",
+        "LegalPractitioner",
+        "Researcher",
+        "Individual"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "subtype",
+        "aliases",
+        "role_summary",
+        "description",
+        "source_ids",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "Organization",
+      "domain": "economy",
+      "description": "Tổ chức, pháp nhân, tập đoàn, doanh nghiệp, hợp tác xã, trường học/bệnh viện tư, hộ kinh doanh hoặc cửa hàng/chi nhánh (Outlet).",
+      "subtypes": [
+        "Group",
+        "Company",
+        "Cooperative",
+        "Bank",
+        "Hospital",
+        "Clinic",
+        "School",
+        "PostOffice",
+        "LegalOffice",
+        "Lodging",
+        "FnB",
+        "Agency",
+        "Organization",
+        "Farm"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "subtype",
+        "aliases",
+        "tax_code",
+        "legal_form",
+        "operating_status",
+        "registered_date",
+        "phone",
+        "website",
+        "lat",
+        "lon",
+        "address_text",
+        "landmark",
+        "tier",
+        "description",
+        "source_url",
+        "source_ids",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "Brand",
+      "domain": "economy",
+      "description": "Thương hiệu thương mại hoặc chuỗi cửa hàng (ví dụ: FPT Long Châu, Highlands Coffee, Vinmec, WinMart).",
+      "subtypes": [
+        "ChainBrand",
+        "CorporateBrand",
+        "ProductBrand"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "aliases",
+        "description",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "Project",
+      "domain": "economy",
+      "description": "Dự án bất động sản, khu đô thị, trung tâm thương mại (Mall), khu công nghiệp, tổ hợp nghỉ dưỡng.",
+      "subtypes": [
+        "UrbanArea",
+        "Mall",
+        "IndustrialPark",
+        "Complex",
+        "Project"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "subtype",
+        "aliases",
+        "lat",
+        "lon",
+        "address_text",
+        "description",
+        "source_ids",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "Facility",
+      "domain": "economy",
+      "description": "Cơ sở vật chất, nhà máy, cảng, chợ truyền thống, đồng muối, nhà máy điện, trung tâm triển lãm.",
+      "subtypes": [
+        "Factory",
+        "Port",
+        "Market",
+        "SaltField",
+        "PowerPlant",
+        "ExhibitionCenter",
+        "Facility",
+        "CraftVillage",
+        "Village",
+        "TouristSite"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "subtype",
+        "lat",
+        "lon",
+        "address_text",
+        "description",
+        "source_ids",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "ProductionArea",
+      "domain": "economy",
+      "description": "Vùng sản xuất nông/lâm/thủy sản có tên gắn với địa danh (vùng chuyên canh, vùng nguyên liệu), ví dụ: Vùng mít Gia Lai, Vùng nguyên liệu luồng Thanh Hóa.",
+      "subtypes": [
+        "ProductionArea"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "subtype",
+        "crop",
+        "tier",
+        "aliases",
+        "description",
+        "source_ids",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "Product",
+      "domain": "economy",
+      "description": "Sản phẩm công nghiệp, thương mại hoặc đặc sản địa phương (ví dụ: VinFast VF 8, Muối Vĩnh Châu).",
+      "subtypes": [
+        "IndustrialProduct",
+        "SpecialtyProduct",
+        "DigitalProduct"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "subtype",
+        "description",
+        "source_ids",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "Event",
+      "domain": "society",
+      "description": "Sự kiện, lễ hội, hội chợ, chương trình nhạc nước/biểu diễn, hội nghị khởi nghiệp, cuộc thi.",
+      "subtypes": [
+        "Festival",
+        "Exhibition",
+        "Conference",
+        "Show",
+        "Competition",
+        "Event"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "subtype",
+        "start_date",
+        "end_date",
+        "frequency",
+        "description",
+        "source_ids",
+        "content_hash",
+        "updated_at"
+      ]
+    },
+    {
+      "id": "Location",
+      "domain": "shared",
+      "description": "Đơn vị hành chính Việt Nam (Quốc gia, Tỉnh/Thành, Quận/Huyện, Phường/Xã) hỗ trợ cả hệ quy chiếu 63 tỉnh (pre2025) và 34 tỉnh (post2025).",
+      "subtypes": [
+        "country",
+        "province",
+        "district",
+        "ward"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain",
+        "level"
+      ],
+      "optional_props": [
+        "code",
+        "era",
+        "province",
+        "verified",
+        "dissolved",
+        "open_data_portal",
+        "ntm_level",
+        "honor"
+      ]
+    },
+    {
+      "id": "Address",
+      "domain": "shared",
+      "description": "Địa chỉ chi tiết cấp số nhà / ngõ / đường đã chuẩn hóa.",
+      "subtypes": [
+        "StreetAddress"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain"
+      ],
+      "optional_props": [
+        "full",
+        "house_number",
+        "alley",
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "Street",
+      "domain": "shared",
+      "description": "Tên đường/phố phân tách theo Tỉnh/Thành phố (không nối cứng lên Quận/Phường để tránh nhập nhằng đường liên quận).",
+      "subtypes": [
+        "Street"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain",
+        "province"
+      ],
+      "optional_props": []
+    },
+    {
+      "id": "Category",
+      "domain": "shared",
+      "description": "Phân loại ngành nghề 3 cấp (L1 -> L2 -> L3) trích xuất từ taxonomy path.",
+      "subtypes": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "required_props": [
+        "id",
+        "name",
+        "domain",
+        "level"
+      ],
+      "optional_props": []
+    }
+  ],
+  "provenance_schema": {
+    "required": [
+      "source",
+      "confidence",
+      "status",
+      "evidence",
+      "run_id"
+    ],
+    "optional": [
+      "source_url",
+      "valid_from",
+      "valid_to",
+      "role",
+      "share_pct",
+      "partial",
+      "updated_at"
+    ],
+    "allowed_sources": [
+      "taxonomy",
+      "metadata",
+      "rule",
+      "gazetteer",
+      "poi_enrichment",
+      "company_registry",
+      "desc_rule",
+      "ner",
+      "seed_verified",
+      "llm"
+    ],
+    "allowed_statuses": [
+      "accepted",
+      "candidate",
+      "rejected"
+    ]
+  },
+  "relationships": [
+    {
+      "type": "works_for",
+      "group": "Social",
+      "from": [
+        "Person"
+      ],
+      "to": [
+        "Organization"
+      ],
+      "direction": "directed",
+      "inverse": "employs",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "role",
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm",
+        "company_registry",
+        "rule"
+      ],
+      "description": "Cá nhân làm việc, công tác hoặc cộng tác chuyên môn tại một tổ chức/doanh nghiệp.",
+      "example": "GS. Vũ Hà Văn -[works_for]-> Viện Nghiên cứu Dữ liệu lớn VinBigData"
+    },
+    {
+      "type": "holds_position",
+      "group": "Social",
+      "from": [
+        "Person"
+      ],
+      "to": [
+        "Organization"
+      ],
+      "direction": "directed",
+      "inverse": "position_held_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [
+        "role"
+      ],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "rule",
+        "seed_verified",
+        "llm",
+        "company_registry"
+      ],
+      "description": "Cá nhân nắm giữ chức vụ quản trị/điều hành/đại diện pháp luật cụ thể tại tổ chức (bắt buộc thuộc tính role).",
+      "example": "Phạm Nhật Vượng -[holds_position {role: 'Chủ tịch HĐQT'}]-> Tập đoàn Vingroup"
+    },
+    {
+      "type": "endorses",
+      "group": "Social",
+      "from": [
+        "Person"
+      ],
+      "to": [
+        "Brand"
+      ],
+      "direction": "directed",
+      "inverse": "endorsed_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "rule",
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Người nổi tiếng / KOL làm đại sứ thương hiệu hoặc gương mặt quảng cáo cho một Brand.",
+      "example": "Đông Nhi -[endorses]-> Heineken"
+    },
+    {
+      "type": "related_to",
+      "group": "Social",
+      "from": [
+        "Person"
+      ],
+      "to": [
+        "Person"
+      ],
+      "direction": "bidirectional_canonical",
+      "inverse": "related_to",
+      "symmetric": true,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [
+        "role"
+      ],
+      "optional_props": [],
+      "allowed_sources": [
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Quan hệ gia đình, họ hàng hoặc đồng sáng lập cá nhân giữa hai người.",
+      "example": "Person A -[related_to {role: 'phu_the'}]-> Person B"
+    },
+    {
+      "type": "subsidiary_of",
+      "group": "Organizational",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Organization"
+      ],
+      "direction": "directed",
+      "inverse": "has_subsidiary",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "rule",
+        "metadata",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Đơn vị thành viên / công ty con trực thuộc công ty mẹ hoặc tập đoàn (DAG không chu trình).",
+      "example": "Vinhomes -[subsidiary_of]-> Tập đoàn Vingroup"
+    },
+    {
+      "type": "branch_of",
+      "group": "Organizational",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Brand",
+        "Organization"
+      ],
+      "direction": "directed",
+      "inverse": "has_branch",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": 1,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "gazetteer",
+        "metadata",
+        "rule",
+        "desc_rule",
+        "llm"
+      ],
+      "description": "Cửa hàng / chi nhánh / điểm giao dịch thuộc một chuỗi thương hiệu (Brand) hoặc pháp nhân chuỗi.",
+      "example": "Nhà thuốc FPT Long Châu Đà Nẵng -[branch_of]-> FPT Long Châu"
+    },
+    {
+      "type": "brand_of",
+      "group": "Organizational",
+      "from": [
+        "Brand"
+      ],
+      "to": [
+        "Organization",
+        "Brand"
+      ],
+      "direction": "directed",
+      "inverse": "owns_brand",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "gazetteer",
+        "metadata",
+        "desc_rule",
+        "seed_verified",
+        "llm",
+        "rule"
+      ],
+      "description": "Thương hiệu thuộc quyền sở hữu của pháp nhân tập đoàn hoặc nằm trong hệ sinh thái thương hiệu mẹ.",
+      "example": "FPT Long Châu -[brand_of]-> Tập đoàn FPT"
+    },
+    {
+      "type": "member_of",
+      "group": "Organizational",
+      "from": [
+        "Person",
+        "Organization"
+      ],
+      "to": [
+        "Organization"
+      ],
+      "direction": "directed",
+      "inverse": "has_member",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "rule",
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Tổ chức hoặc cá nhân là thành viên của hiệp hội, liên minh hợp tác xã hoặc mạng lưới.",
+      "example": "HTX Nông nghiệp X -[member_of]-> Liên minh HTX"
+    },
+    {
+      "type": "owns",
+      "group": "Ownership",
+      "from": [
+        "Person",
+        "Organization"
+      ],
+      "to": [
+        "Organization",
+        "Project",
+        "Facility",
+        "Brand"
+      ],
+      "direction": "directed",
+      "inverse": "owned_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "share_pct",
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm",
+        "company_registry"
+      ],
+      "description": "Sở hữu vốn góp, cổ phần hoặc tài sản dự án/cơ sở (share_pct nằm trong khoảng (0, 100]).",
+      "example": "Tập đoàn Vingroup -[owns {share_pct: 99.0}]-> Công ty CP VinBigData"
+    },
+    {
+      "type": "founded_by",
+      "group": "Ownership",
+      "from": [
+        "Organization",
+        "Brand"
+      ],
+      "to": [
+        "Person",
+        "Organization"
+      ],
+      "direction": "directed",
+      "inverse": "founder_of",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Tổ chức hoặc thương hiệu được sáng lập bởi cá nhân hoặc pháp nhân.",
+      "example": "Xanh SM -[founded_by {valid_from: '2023-03-06'}]-> Phạm Nhật Vượng"
+    },
+    {
+      "type": "invests_in",
+      "group": "Ownership",
+      "from": [
+        "Person",
+        "Organization"
+      ],
+      "to": [
+        "Organization",
+        "Project",
+        "Facility"
+      ],
+      "direction": "directed",
+      "inverse": "invested_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Đầu tư vốn hoặc làm chủ đầu tư tài chính vào doanh nghiệp, dự án hoặc cơ sở hạ tầng.",
+      "example": "Tập đoàn Vingroup -[invests_in]-> Melia Vinpearl Huế"
+    },
+    {
+      "type": "acquired",
+      "group": "Ownership",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Organization",
+        "Brand"
+      ],
+      "direction": "directed",
+      "inverse": "acquired_by",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Mua lại / thâu tóm / nhận chuyển nhượng doanh nghiệp hoặc chuỗi thương hiệu (M&A).",
+      "example": "Nvidia -[acquired {valid_from: '2024-12'}]-> VinBrain"
+    },
+    {
+      "type": "operates_in",
+      "group": "Business",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Project",
+        "Facility"
+      ],
+      "direction": "directed",
+      "inverse": "hosts_tenant",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "rule",
+        "desc_rule",
+        "poi_enrichment",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Cửa hàng / doanh nghiệp thuê mặt bằng hoặc đặt cơ sở hoạt động bên trong một Dự án / TTTM / KĐT.",
+      "example": "WinMart Times City -[operates_in]-> Vincom Mega Mall Times City"
+    },
+    {
+      "type": "partner_of",
+      "group": "Business",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Organization"
+      ],
+      "direction": "bidirectional_canonical",
+      "inverse": "partner_of",
+      "symmetric": true,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "role",
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Đối tác liên doanh, hợp tác chiến lược hoặc hợp tác quản lý khai thác.",
+      "example": "Tập đoàn Vingroup -[partner_of]-> Melia Hotels International"
+    },
+    {
+      "type": "supplies",
+      "group": "Business",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Organization",
+        "Brand"
+      ],
+      "direction": "directed",
+      "inverse": "supplied_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Cung ứng phương tiện, nguyên vật liệu, thiết bị hoặc nền tảng công nghệ cho đối tác.",
+      "example": "VinFast -[supplies]-> Xanh SM"
+    },
+    {
+      "type": "develops",
+      "group": "Production",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Project",
+        "Product"
+      ],
+      "direction": "directed",
+      "inverse": "developed_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Doanh nghiệp phát triển, quy hoạch và xây dựng Dự án (KĐT, TTTM, KCN) hoặc giải pháp/sản phẩm.",
+      "example": "Vinhomes -[develops]-> Times City"
+    },
+    {
+      "type": "operates",
+      "group": "Production",
+      "from": [
+        "Organization"
+      ],
+      "to": [
+        "Facility",
+        "Project",
+        "Brand"
+      ],
+      "direction": "directed",
+      "inverse": "operated_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Doanh nghiệp trực tiếp quản lý, vận hành cơ sở sản xuất/hạ tầng, dự án hoặc chuỗi bán lẻ.",
+      "example": "WinCommerce -[operates]-> WinMart"
+    },
+    {
+      "type": "produces",
+      "group": "Production",
+      "from": [
+        "Organization",
+        "Facility",
+        "Brand",
+        "ProductionArea"
+      ],
+      "to": [
+        "Product"
+      ],
+      "direction": "directed",
+      "inverse": "produced_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Doanh nghiệp, nhà máy hoặc thương hiệu sản xuất ra sản phẩm cụ thể.",
+      "example": "VinFast -[produces]-> VinFast VF 8"
+    },
+    {
+      "type": "part_of",
+      "group": "Production",
+      "from": [
+        "Project",
+        "Facility"
+      ],
+      "to": [
+        "Project",
+        "Facility"
+      ],
+      "direction": "directed",
+      "inverse": "has_part",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "rule",
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Hạng mục công trình / TTTM / cơ sở là một cấu phần nằm trong Dự án / Đại đô thị / Tổ hợp lớn hơn (DAG).",
+      "example": "Vincom Mega Mall Times City -[part_of]-> Times City"
+    },
+    {
+      "type": "organizes",
+      "group": "Event",
+      "from": [
+        "Organization",
+        "Person"
+      ],
+      "to": [
+        "Event"
+      ],
+      "direction": "directed",
+      "inverse": "organized_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "role",
+        "valid_from"
+      ],
+      "allowed_sources": [
+        "rule",
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Doanh nghiệp hoặc cá nhân đứng ra tổ chức sự kiện, lễ hội, hội nghị, chương trình.",
+      "example": "Tập đoàn FPT -[organizes]-> FPT Techday"
+    },
+    {
+      "type": "hosts",
+      "group": "Event",
+      "from": [
+        "Project",
+        "Facility"
+      ],
+      "to": [
+        "Event"
+      ],
+      "direction": "directed",
+      "inverse": "hosted_at",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "valid_from",
+        "valid_to"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Dự án khu đô thị / TTTM / trung tâm triển lãm là địa điểm đăng cai, diễn ra sự kiện hoặc hoạt động.",
+      "example": "Times City -[hosts]-> Nhạc nước Times City"
+    },
+    {
+      "type": "participates_in",
+      "group": "Event",
+      "from": [
+        "Person",
+        "Organization"
+      ],
+      "to": [
+        "Event"
+      ],
+      "direction": "directed",
+      "inverse": "has_participant",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "role",
+        "valid_from"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Cá nhân hoặc tổ chức tham gia sự kiện với tư cách diễn giả, khách mời, đội thi, gian hàng.",
+      "example": "Phạm Nhật Vượng -[participates_in {role: 'Chủ tọa / Diễn giả'}]-> Lễ trao giải VinFuture"
+    },
+    {
+      "type": "sponsors",
+      "group": "Event",
+      "from": [
+        "Organization",
+        "Brand",
+        "Person"
+      ],
+      "to": [
+        "Event"
+      ],
+      "direction": "directed",
+      "inverse": "sponsored_by",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [
+        "role",
+        "valid_from"
+      ],
+      "allowed_sources": [
+        "desc_rule",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Tổ chức, thương hiệu hoặc cá nhân tài trợ kinh phí/hiện vật cho sự kiện.",
+      "example": "Tập đoàn Vingroup -[sponsors]-> Giải thưởng Khoa học Công nghệ Toàn cầu VinFuture"
+    },
+    {
+      "type": "held_in",
+      "group": "Event",
+      "from": [
+        "Event"
+      ],
+      "to": [
+        "Location"
+      ],
+      "direction": "directed",
+      "inverse": "hosts_event",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": 1,
+      "required_props": [],
+      "optional_props": [
+        "valid_from"
+      ],
+      "allowed_sources": [
+        "rule",
+        "desc_rule",
+        "ner",
+        "seed_verified",
+        "llm"
+      ],
+      "description": "Sự kiện diễn ra tại đơn vị hành chính (Phường/Xã, Quận/Huyện hoặc Tỉnh/Thành).",
+      "example": "Lễ hội Muối Bạc Liêu -[held_in]-> Bạc Liêu"
+    },
+    {
+      "type": "located_in",
+      "group": "Spatial",
+      "from": [
+        "Organization",
+        "Project",
+        "Facility",
+        "Product",
+        "Address",
+        "ProductionArea"
+      ],
+      "to": [
+        "Location"
+      ],
+      "direction": "directed",
+      "inverse": "contains_entity",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": 1,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "rule",
+        "metadata",
+        "gazetteer",
+        "poi_enrichment",
+        "company_registry",
+        "desc_rule",
+        "ner",
+        "seed_verified"
+      ],
+      "description": "Thực thể hoặc địa chỉ đặt tại đơn vị hành chính chi tiết nhất xác định được (Phường/Xã > Quận/Huyện > Tỉnh/Thành).",
+      "example": "Bưu điện HCC Vĩnh Phúc -[located_in]-> Thành phố Vĩnh Yên"
+    },
+    {
+      "type": "part_of_region",
+      "group": "Spatial",
+      "from": [
+        "Location"
+      ],
+      "to": [
+        "Location"
+      ],
+      "direction": "directed",
+      "inverse": "has_subregion",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": 1,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "gazetteer",
+        "rule"
+      ],
+      "description": "Phân cấp hành chính trực thuộc (Phường/Xã -> Quận/Huyện -> Tỉnh/Thành -> Việt Nam; cây DAG nghiêm ngặt).",
+      "example": "Quận Cầu Giấy -[part_of_region]-> Hà Nội"
+    },
+    {
+      "type": "merged_into",
+      "group": "Spatial",
+      "from": [
+        "Location"
+      ],
+      "to": [
+        "Location"
+      ],
+      "direction": "directed",
+      "inverse": "merged_from",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [
+        "partial"
+      ],
+      "optional_props": [
+        "valid_from"
+      ],
+      "allowed_sources": [
+        "gazetteer"
+      ],
+      "description": "Ánh xạ sáp nhập đơn vị hành chính Việt Nam năm 2025 (63 tỉnh -> 34 tỉnh; phường/xã cũ -> phường/xã mới).",
+      "example": "Tỉnh Hải Dương -[merged_into {partial: false, valid_from: '2025'}]-> Thành phố Hải Phòng"
+    },
+    {
+      "type": "has_address",
+      "group": "Spatial",
+      "from": [
+        "Organization",
+        "Project",
+        "Facility"
+      ],
+      "to": [
+        "Address"
+      ],
+      "direction": "directed",
+      "inverse": "address_of",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": 1,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "rule",
+        "metadata",
+        "poi_enrichment",
+        "company_registry"
+      ],
+      "description": "Thực thể gắn với cụm địa chỉ số nhà/ngõ/đường cụ thể.",
+      "example": "Cafe Cốt Dừa Cô Hạnh - 231 Nguyễn Khang -[has_address]-> 231 Nguyễn Khang"
+    },
+    {
+      "type": "on_street",
+      "group": "Spatial",
+      "from": [
+        "Address",
+        "Organization",
+        "Project",
+        "Facility"
+      ],
+      "to": [
+        "Street"
+      ],
+      "direction": "directed",
+      "inverse": "has_place_on_street",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": 1,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "rule",
+        "metadata",
+        "poi_enrichment",
+        "company_registry"
+      ],
+      "description": "Địa chỉ hoặc thực thể nằm trên tuyến đường/phố (tách theo tỉnh).",
+      "example": "231 Nguyễn Khang -[on_street]-> Nguyễn Khang (Hà Nội)"
+    },
+    {
+      "type": "in_category",
+      "group": "Taxonomy",
+      "from": [
+        "Person",
+        "Organization",
+        "Brand",
+        "Project",
+        "Facility",
+        "Product",
+        "Event",
+        "ProductionArea"
+      ],
+      "to": [
+        "Category"
+      ],
+      "direction": "directed",
+      "inverse": "category_of",
+      "symmetric": false,
+      "acyclic": false,
+      "no_self_loop": true,
+      "max_out_per_source": null,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "taxonomy",
+        "seed_verified"
+      ],
+      "description": "Gắn thực thể vào nhóm ngành lá (leaf category) trong cây phân loại ngành nghề.",
+      "example": "Highlands Coffee -[in_category]-> Cà phê & quán đồ uống"
+    },
+    {
+      "type": "subcategory_of",
+      "group": "Taxonomy",
+      "from": [
+        "Category"
+      ],
+      "to": [
+        "Category"
+      ],
+      "direction": "directed",
+      "inverse": "has_subcategory",
+      "symmetric": false,
+      "acyclic": true,
+      "no_self_loop": true,
+      "max_out_per_source": 1,
+      "required_props": [],
+      "optional_props": [],
+      "allowed_sources": [
+        "taxonomy"
+      ],
+      "description": "Quan hệ cha-con giữa các cấp phân loại ngành (L3 -> L2 -> L1, cấu trúc cây không chu trình).",
+      "example": "Cà phê & quán đồ uống -[subcategory_of]-> Dịch vụ lưu trú & ăn uống"
+    }
+  ]
+}

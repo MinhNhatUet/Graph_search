@@ -1,0 +1,273 @@
+{
+ "n": 26,
+ "EA": 0.615,
+ "EA_by_type": {
+  "name": "5/7",
+  "synonym": "10/14",
+  "title": "1/5"
+ },
+ "t2c_ms_mean": 0.3,
+ "t2c_ms_max": 0.5,
+ "items": [
+  {
+   "id": "S01",
+   "type": "title",
+   "q": "Ai là tổng giám đốc của FPT?",
+   "ok": false,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 9,
+   "gold": 3
+  },
+  {
+   "id": "S02",
+   "type": "title",
+   "q": "CEO của FPT là ai?",
+   "ok": false,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 9,
+   "gold": 3
+  },
+  {
+   "id": "S03",
+   "type": "title",
+   "q": "Ai là chủ tịch HĐQT Tập đoàn FPT?",
+   "ok": false,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 9,
+   "gold": 1
+  },
+  {
+   "id": "S04",
+   "type": "synonym",
+   "q": "Những ai đồng sáng lập FPT?",
+   "ok": false,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:ENDORSES]->(:Brand)<-[:ENDORSES]-(v1:Person)<-[:FOUNDED_BY]-(a2:Organization)\nWHERE a2.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 0,
+   "gold": 4
+  },
+  {
+   "id": "S05",
+   "type": "synonym",
+   "q": "FPT Corporation đã thâu tóm những công ty nào?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:ACQUIRED]-(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  },
+  {
+   "id": "S06",
+   "type": "synonym",
+   "q": "Các công ty thành viên của FPT",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:SUBSIDIARY_OF]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 21,
+   "gold": 21
+  },
+  {
+   "id": "S07",
+   "type": "synonym",
+   "q": "FPT rót vốn vào những công ty nào?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:INVESTS_IN]-(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 5,
+   "gold": 5
+  },
+  {
+   "id": "S08",
+   "type": "synonym",
+   "q": "Những nhà đầu tư nào đã đầu tư vào FPT?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:INVESTS_IN]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "S09",
+   "type": "synonym",
+   "q": "FPT bắt tay với những đối tác nào?",
+   "ok": false,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:PARTNER_OF]-(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 4
+  },
+  {
+   "id": "S10",
+   "type": "synonym",
+   "q": "Ai đang điều hành FPT Software?",
+   "ok": true,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "S11",
+   "type": "name",
+   "q": "Chủ tịch của FSoft là ai?",
+   "ok": true,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "S12",
+   "type": "title",
+   "q": "Hiệu trưởng Đại học FPT là ai?",
+   "ok": false,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 1
+  },
+  {
+   "id": "S13",
+   "type": "name",
+   "q": "Ai là chủ tịch hội đồng quản trị của ĐH FPT?",
+   "ok": false,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 1
+  },
+  {
+   "id": "S14",
+   "type": "name",
+   "q": "Công ty mẹ của FPT Shop là công ty nào?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:SUBSIDIARY_OF]-(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "S15",
+   "type": "synonym",
+   "q": "FPT Shop nắm cổ phần của công ty nào?",
+   "ok": false,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:BRAND_OF]-(a0:Brand)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 1
+  },
+  {
+   "id": "S16",
+   "type": "name",
+   "q": "Ai là tổng giám đốc của FPT IS?",
+   "ok": true,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "S17",
+   "type": "synonym",
+   "q": "Những đơn vị nào là thành viên của FPT Education?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:MEMBER_OF]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  },
+  {
+   "id": "S18",
+   "type": "synonym",
+   "q": "FPT Telecom hợp tác với những công ty nào?",
+   "ok": false,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:PARTNER_OF]-(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 3
+  },
+  {
+   "id": "S19",
+   "type": "name",
+   "q": "truong gia binh giu chuc vu o nhung cong ty nao",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:HOLDS_POSITION]-(a0:Person)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "S20",
+   "type": "title",
+   "q": "Trương Gia Bình là chủ tịch của những công ty nào?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:HOLDS_POSITION]-(a0:Person)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "S21",
+   "type": "synonym",
+   "q": "Những công ty nào do Tập đoàn FPT lập ra?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:FOUNDED_BY]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  },
+  {
+   "id": "S22",
+   "type": "name",
+   "q": "Microsoft là đối tác của công ty nào?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)<-[:PARTNER_OF]-(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "S23",
+   "type": "synonym",
+   "q": "Ai là sếp của FPT Telecom?",
+   "ok": true,
+   "cypher": "MATCH (t:Person)\nMATCH (t)-[:HOLDS_POSITION]->(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 2,
+   "gold": 2
+  },
+  {
+   "id": "S24",
+   "type": "synonym",
+   "q": "Nhà thuốc Long Châu bị công ty nào mua lại?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:ACQUIRED]->(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "S25",
+   "type": "synonym",
+   "q": "FPT Telecom ra mắt những sản phẩm nào?",
+   "ok": true,
+   "cypher": "MATCH (t:Product)\nMATCH (t)<-[:PRODUCES]-(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "S26",
+   "type": "name",
+   "q": "Viễn thông FPT có những đối tác nào?",
+   "ok": false,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:PARTNER_OF]->(a0:Organization)\nWHERE a0.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 0,
+   "gold": 3
+  }
+ ]
+}

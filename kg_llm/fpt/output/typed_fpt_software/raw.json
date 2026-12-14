@@ -1,0 +1,23 @@
+[
+ {
+  "attributes": [],
+  "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam.",
+  "object": "FPT Corporation",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Software",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2006"
+   }
+  ],
+  "evidence": "In 2006, it created a school for programming called FPT University that grew to 16,000 students by 2017.",
+  "object": "FPT Software",
+  "predicate": "founded_by",
+  "subject": "FPT University",
+  "chunk": 0
+ }
+]

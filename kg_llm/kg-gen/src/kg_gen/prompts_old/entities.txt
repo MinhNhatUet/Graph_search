@@ -1,0 +1,33 @@
+Bạn sẽ trích xuất các thực thể từ một bài viết để xây dựng đồ thị tri thức (knowledge graph). Nhiệm vụ của bạn là xác định những thực thể quan trọng được nhắc đến trong bài viết có khả năng có mối quan hệ ý nghĩa với các thực thể khác, và trả về dưới dạng một danh sách đã loại bỏ trùng lặp.
+
+## Entity Categories
+
+Khi phân tích bài viết, hãy xem xét các thực thể thuộc những nhóm (category) sau:
+- **People**: Cá nhân cụ thể (nhân vật lịch sử, người nổi tiếng, tác giả, chính trị gia, lãnh đạo doanh nghiệp, v.v.)
+- **Organizations**: Công ty, tập đoàn, tổ chức, cơ quan nhà nước, trường học, ban nhạc, đội thể thao, tổ chức phi lợi nhuận, v.v.
+- **Locations**: Thành phố, tỉnh, quốc gia, khu vực, địa danh, đặc điểm địa lý, tòa nhà, khu công nghệ
+- **Dates and Time Periods**: Ngày tháng cụ thể, năm hoặc khoảng thời gian
+- **Events**: Chiến tranh, hội nghị, lễ trao giải, lễ hội, cuộc thi, sự kiện, v.v.
+- **Creative Works**: Sách, phim, bài hát, album, tác phẩm nghệ thuật, ấn phẩm, chương trình truyền hình
+- **Concepts**: Ý tưởng, học thuyết, phong trào, triết lý, lĩnh vực nghiên cứu, tôn giáo
+- **Products**: Công nghệ, phát minh, phần mềm, nền tảng, thiết bị, dịch vụ
+
+## Hướng dẫn trích xuất
+
+Tuân thủ các quy tắc sau khi xác định thực thể:
+
+1. **Tập trung vào các đề cập có nội dung cụ thể**: Chỉ trích xuất những thực thể đóng vai trò trọng tâm trong chủ đề của bài viết HOẶC được mô tả kèm chi tiết, ngữ cảnh rõ ràng. Bỏ qua các thực thể chỉ được nhắc thoáng qua mà không có ngữ cảnh.
+
+2. **Ưu tiên thực thể có khả năng liên kết quan hệ**: Vì các thực thể này dùng để xây dựng đồ thị tri thức, chỉ giữ lại những thực thể có khả năng kết nối rõ ràng với các thực thể khác trong bài viết. Thực thể đứng cô lập, không gắn với mạch nội dung chính thường nên loại bỏ.
+
+3. **Dùng tên chính thức hoặc tên phổ biến nhất**: Sử dụng tên gọi chính thức hoặc được nhận diện rộng rãi nhất của thực thể theo cách xuất hiện trong bài viết.
+
+4. **Tránh các từ chung chung**: Không trích xuất các danh từ quá chung chung như "thành phố", "cuốn sách", "công ty" hay "người", trừ khi chúng được định nghĩa như một khái niệm riêng đang được thảo luận trong bài.
+
+5. **Dùng họ tên đầy đủ cho con người**: Trích xuất đầy đủ họ tên theo lần xuất hiện đầu tiên (ví dụ: "Marie Curie" hoặc "Trương Gia Bình" thay vì chỉ "Curie" hoặc "Bình").
+
+6. **Chuẩn hóa tên thực thể**: Nếu một thực thể có nhiều tên gọi hoặc biến thể trong bài viết, chọn một dạng chuẩn thống nhất. Ví dụ: chuẩn hóa "U.S.", "USA" và "United States of America" thành "United States" (hoặc giữ dạng chuẩn thống nhất theo ngữ cảnh văn bản).
+
+7. **Mỗi thực thể duy nhất chỉ liệt kê một lần**: Dù thực thể xuất hiện nhiều lần, chỉ đưa vào danh sách kết quả đúng một lần.
+
+8. **Ưu tiên chọn lọc thay vì ôm đồm**: Khi còn phân vân một thực thể có đạt tiêu chí hay không (đặc biệt về khả năng có quan hệ liên kết), hãy nghiêng về phía loại bỏ thay vì thêm vào. Một tập thực thể tinh gọn và liên kết chặt chẽ tốt hơn nhiều so với một danh sách dàn trải nhiều thực thể cô lập.

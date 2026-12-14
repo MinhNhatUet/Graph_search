@@ -1,0 +1,73 @@
+[
+ {
+  "start": "trường đại học fpt",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trường Đại học FPT là một trường đại học tư thục tại Việt Nam, được thành lập theo Quyết định số 208/2006/QĐ-TTg của Thủ tướng Chính phủ."
+  }
+ },
+ {
+  "start": "fpt",
+  "type": "owns",
+  "end": "trường đại học fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trường do Tập đoàn FPT đầu tư 100% vốn, trở thành trường đại học đầu tiên do doanh nghiệp thành lập tại Việt Nam.",
+   "share_pct": "100%"
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "partner_of",
+  "end": "giáo dục sengsavanh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2018, Trường Đại học FPT hợp tác với Tập đoàn Giáo dục Sengsavanh triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử.",
+   "scope": "triển khai chương trình đào tạo cử nhân tuyển sinh hai chương trình quốc tế tại Lào trong lĩnh vực kỹ thuật phần mềm và thương mại điện tử",
+   "since": "2018"
+  }
+ },
+ {
+  "start": "phân hiệu trường đại học fpt tại tỉnh gia lai",
+  "type": "located_in",
+  "end": "gia lai",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai • Khu đô thị mới An Phú Thịnh, phường Quy Nhơn Đông, tỉnh Gia Lai."
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "subsidiary_of",
+  "end": "fpt edu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA)."
+  }
+ },
+ {
+  "start": "trường đại học fpt",
+  "type": "member_of",
+  "end": "mạng lưới các trường đại học đông nam á",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ngày 25/03/2018 trường Đại học FPT thuộc FPT Edu đã chính thức được công nhận là thành viên liên kết (Associate Member) của \"Mạng lưới các trường Đại học Đông Nam Á\" (AUN–QA).",
+   "role": "thành viên liên kết (Associate Member)",
+   "since": "25/03/2018"
+  }
+ }
+]

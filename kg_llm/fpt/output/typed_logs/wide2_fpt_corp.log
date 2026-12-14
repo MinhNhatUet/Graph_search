@@ -1,0 +1,33 @@
+{
+ "raw_relations": 95,
+ "edges": 81,
+ "nodes": 61,
+ "dropped": {
+  "entities_not_near_evidence": 3,
+  "direction_fixed_by_code": 2,
+  "evidence_not_verbatim": 2,
+  "type_signature_violation:Organization-produces-Organization": 1
+ },
+ "by_type": {
+  "subsidiary_of": 12,
+  "holds_position": 30,
+  "invests_in": 8,
+  "partner_of": 4,
+  "founded_by": 6,
+  "acquired": 3,
+  "owns": 5,
+  "located_in": 7,
+  "develops": 1,
+  "brand_of": 2,
+  "member_of": 3
+ },
+ "status": {
+  "candidate": 32,
+  "accepted": 49
+ },
+ "tokens": {
+  "in": 52734,
+  "out": 16310,
+  "calls": 7
+ }
+}

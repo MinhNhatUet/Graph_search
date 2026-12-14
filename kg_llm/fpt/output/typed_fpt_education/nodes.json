@@ -1,0 +1,56 @@
+[
+ {
+  "id": "tổ chức giáo dục fpt",
+  "name": "Tổ chức Giáo dục FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt",
+  "name": "Tập đoàn FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học greenwich",
+  "name": "Đại học Greenwich",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường đại học fpt",
+  "name": "Trường Đại học FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trường phổ thông liên cấp fpt vinh",
+  "name": "Trường phổ thông liên cấp FPT Vinh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nghệ an",
+  "name": "Nghệ An",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "cdio",
+  "name": "CDIO",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hiệp hội cdio thế giới",
+  "name": "Hiệp hội CDIO thế giới",
+  "aliases": [],
+  "attrs": {}
+ }
+]

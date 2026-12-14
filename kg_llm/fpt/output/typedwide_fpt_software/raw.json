@@ -1,0 +1,193 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam.",
+  "object": "FPT Corporation",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam.",
+  "object": "Hanoi",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "FPT Software Company Limited (Vietnamese: Công ty Trách nhiệm Hữu hạn Phần mềm FPT) is a subsidiary of FPT Corporation headquartered in Hanoi, Vietnam.",
+  "object": "Vietnam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "product",
+    "value": "outsourced software development"
+   }
+  ],
+  "certainty": "low",
+  "evidence": "A majority of its work in Japan was for Hitachi.",
+  "object": "Hitachi",
+  "object_kind": "Organization",
+  "predicate": "supplies",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2005"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "The Japan subsidiary started with three employees in 2005.",
+  "object": "FPT Software",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Japan subsidiary",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "From 2008 to 2012, it expanded operations in Europe with its first offices in France and Germany.",
+  "object": "France",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "From 2008 to 2012, it expanded operations in Europe with its first offices in France and Germany.",
+  "object": "Germany",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The company also expanded operations in the United States with its first office in Richardson, Texas.",
+  "object": "United States",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "The company also expanded operations in the United States with its first office in Richardson, Texas.",
+  "object": "Richardson, Texas",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "It opened a new office in Ho Chi Minh City in Southern Vietnam in 2011, and continued to expand to more offices over time.",
+  "object": "Ho Chi Minh City",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Around 2020, it opened locations in India and Costa Rica.",
+  "object": "India",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Around 2020, it opened locations in India and Costa Rica.",
+  "object": "Costa Rica",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2006"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "In 2006, it created a school for programming called FPT University that grew to 16,000 students by 2017.",
+  "object": "FPT Software",
+  "object_kind": "Organization",
+  "predicate": "founded_by",
+  "subject": "FPT University",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "It has 21 divisions located in three cities in Vietnam: Hanoi, Da Nang, and Ho Chi Minh City.",
+  "object": "Hanoi",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "It has 21 divisions located in three cities in Vietnam: Hanoi, Da Nang, and Ho Chi Minh City.",
+  "object": "Da Nang",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "It has 21 divisions located in three cities in Vietnam: Hanoi, Da Nang, and Ho Chi Minh City.",
+  "object": "Ho Chi Minh City",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Software",
+  "subject_kind": "Organization",
+  "chunk": 0
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "viễn thông fpt",
+  "name": "Công ty Cổ phần Viễn thông FPT (FPT Telecom)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt play",
+  "name": "FPT Play",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt",
+  "name": "Tập đoàn FPT",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tiktok",
+  "name": "TikTok",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vpf",
+  "name": "VPF",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "name": "Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "tcl",
+  "name": "TCL",
+  "aliases": [],
+  "attrs": {}
+ }
+]

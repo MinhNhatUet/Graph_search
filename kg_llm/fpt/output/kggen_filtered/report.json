@@ -1,0 +1,191 @@
+{
+ "relations_in": 1058,
+ "edges_out": 77,
+ "nodes_out": 94,
+ "edges_by_type": {
+  "invests_in": 4,
+  "produces": 20,
+  "holds_position": 10,
+  "part_of": 4,
+  "subsidiary_of": 13,
+  "located_in": 5,
+  "sponsors": 1,
+  "partner_of": 10,
+  "owns": 6,
+  "develops": 3,
+  "organizes": 1
+ },
+ "dropped": {
+  "predicate_not_in_closed_set": 577,
+  "no_evidence_sentence": 181,
+  "value_object_without_attribute_mapping": 18,
+  "clause_as_entity": 24,
+  "self_or_empty": 5,
+  "value_as_entity": 1,
+  "place_used_as_organisation_or_product": 6,
+  "contradictory_direction": 2,
+  "off_topic_not_within_2_hops_of_article_subject": 71
+ },
+ "top_unmapped_predicates": [
+  [
+   "được vinh danh với",
+   13
+  ],
+  [
+   "được khảo sát bởi",
+   13
+  ],
+  [
+   "đạt danh hiệu",
+   12
+  ],
+  [
+   "là",
+   10
+  ],
+  [
+   "liên quan đến",
+   10
+  ],
+  [
+   "diễn ra ngày",
+   9
+  ],
+  [
+   "diễn ra vào",
+   9
+  ],
+  [
+   "được trao bởi",
+   7
+  ],
+  [
+   "diễn ra trong",
+   7
+  ],
+  [
+   "được trao vào",
+   7
+  ],
+  [
+   "do đơn vị sau trao tặng",
+   7
+  ],
+  [
+   "đã đi qua",
+   6
+  ],
+  [
+   "được công bố bởi",
+   6
+  ],
+  [
+   "được bình chọn bởi",
+   6
+  ],
+  [
+   "giành",
+   5
+  ],
+  [
+   "được tích hợp trên",
+   5
+  ],
+  [
+   "lọt vào",
+   5
+  ],
+  [
+   "là thành viên sáng lập của",
+   4
+  ],
+  [
+   "có chương trình tương tác nổi bật",
+   4
+  ],
+  [
+   "nhận giải thưởng",
+   4
+  ],
+  [
+   "được triển khai tại",
+   4
+  ],
+  [
+   "đạt năm sao ở hạng mục",
+   4
+  ],
+  [
+   "được vinh danh trong",
+   3
+  ],
+  [
+   "hoạt động trong ngành",
+   3
+  ],
+  [
+   "được vinh danh bởi",
+   3
+  ],
+  [
+   "được xếp hạng trong",
+   3
+  ],
+  [
+   "đạt",
+   3
+  ],
+  [
+   "có số lượng",
+   3
+  ],
+  [
+   "có",
+   3
+  ],
+  [
+   "còn được gọi là",
+   3
+  ],
+  [
+   "mở rộng mạng lưới giáo dục phổ thông đến",
+   3
+  ],
+  [
+   "diễn ra năm",
+   3
+  ],
+  [
+   "bên mua",
+   3
+  ],
+  [
+   "có website chính thức",
+   3
+  ],
+  [
+   "được công bố vào",
+   3
+  ],
+  [
+   "tích hợp",
+   3
+  ],
+  [
+   "còn gọi là",
+   3
+  ],
+  [
+   "được vinh danh",
+   3
+  ],
+  [
+   "do",
+   3
+  ],
+  [
+   "có mô hình cửa hàng",
+   3
+  ]
+ ]
+}

@@ -1,0 +1,89 @@
+[
+ {
+  "start": "fpt telecom",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty Cổ phần Viễn thông FPT (FPT Telecom) là công ty thành viên của Công ty Cổ phần FPT (FPT Corporation), được thành lập năm 1997."
+  }
+ },
+ {
+  "start": "data center",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Trung tâm dữ liệu: Sở hữu và vận hành các Data Center tại Hà Nội và TP.HCM theo tiêu chuẩn Tier III."
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "produces",
+  "end": "speedx",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 8/2025: FPT Telecom ra mắt giải pháp Internet SpeedX tại sự kiện \"Lead the Speed - Dẫn đầu tốc độ\" ngày 22/8/2025, tích hợp công nghệ XGS-PON (tốc độ đối xứng 10Gbps) và chuẩn WiFi 7 (IEEE 802.11be).",
+   "since": "Tháng 8/2025"
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "participates_in",
+  "end": "lead the speed dẫn đầu tốc độ",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 8/2025: FPT Telecom ra mắt giải pháp Internet SpeedX tại sự kiện \"Lead the Speed - Dẫn đầu tốc độ\" ngày 22/8/2025, tích hợp công nghệ XGS-PON (tốc độ đối xứng 10Gbps) và chuẩn WiFi 7 (IEEE 802.11be).",
+   "role": "ra mắt giải pháp Internet SpeedX",
+   "date": "22/8/2025"
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "jasmine international",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 12/2025: Ngày 8/12/2025, FPT Telecom công bố bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam với thời hạn từ 1/1/2026 đến hết mùa giải 2030/31, hợp tác với Jasmine International và Monomax.",
+   "scope": "bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam",
+   "since": "1/1/2026",
+   "until": "hết mùa giải 2030/31"
+  }
+ },
+ {
+  "start": "fpt telecom",
+  "type": "partner_of",
+  "end": "monomax",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 12/2025: Ngày 8/12/2025, FPT Telecom công bố bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam với thời hạn từ 1/1/2026 đến hết mùa giải 2030/31, hợp tác với Jasmine International và Monomax.",
+   "scope": "bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam",
+   "since": "1/1/2026",
+   "until": "hết mùa giải 2030/31"
+  }
+ },
+ {
+  "start": "opennet",
+  "type": "subsidiary_of",
+  "end": "fpt telecom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Campuchia: FPT Telecom hoạt động thông qua công ty con OpenNet từ năm 2012, trở thành một trong những Nhà cung cấp dịch vụ Internet (ISP lớn nhất) tại Campuchia.",
+   "since": "2012"
+  }
+ }
+]

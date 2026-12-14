@@ -1,0 +1,370 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Nhà thuốc Long Châu là thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT, hệ thống Nhà thuốc Long Châu là một trong những chuỗi bán lẻ dược phẩm tại Việt Nam.",
+  "object": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT",
+  "object_kind": "Organization",
+  "predicate": "brand_of",
+  "subject": "Nhà thuốc Long Châu",
+  "subject_kind": "Brand",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Nhà thuốc Long Châu là thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT, hệ thống Nhà thuốc Long Châu là một trong những chuỗi bán lẻ dược phẩm tại Việt Nam.",
+  "object": "Tập đoàn FPT",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2017"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Năm 2017, Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail) mua lại chuỗi Long Châu khi hệ thống có 4 nhà thuốc tại Thành phố Hồ Chí Minh.",
+  "object": "Nhà thuốc Long Châu",
+  "object_kind": "Organization",
+  "predicate": "acquired",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "2018"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Năm 2018, FPT Retail thành lập Công ty Cổ phần Dược phẩm FPT Long Châu (FPT Pharma) với vốn điều lệ ban đầu 100 tỷ đồng, trong đó FPT Retail nắm 75%.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "founded_by",
+  "subject": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "75%"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Năm 2018, FPT Retail thành lập Công ty Cổ phần Dược phẩm FPT Long Châu (FPT Pharma) với vốn điều lệ ban đầu 100 tỷ đồng, trong đó FPT Retail nắm 75%.",
+  "object": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Retail",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Nhà thuốc Long Châu là thương hiệu trực thuộc Công ty cổ phần bán lẻ kỹ thuật số FPT – thành viên Tập đoàn FPT, hệ thống Nhà thuốc Long Châu là một trong những chuỗi bán lẻ dược phẩm tại Việt Nam.",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Nhà thuốc Long Châu",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Năm 2023, Công ty Cổ phần Dược phẩm FPT Long Châu mở rộng sang lĩnh vực tiêm chủng có tên là Tiêm Chủng Long Châu với hai trung tâm tiêm chủng đầu tiên tại Thành phố Hồ Chí Minh vào tháng 7;",
+  "object": "Tiêm Chủng Long Châu",
+  "object_kind": "Product",
+  "predicate": "produces",
+  "subject": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "10%"
+   },
+   {
+    "name": "date",
+    "value": "2025"
+   }
+  ],
+  "certainty": "low",
+  "evidence": "Năm 2025, FPT Retail công bố đã chào bán 10% cổ phần Công ty Cổ phần Dược phẩm FPT Long Châu cho quỹ đầu tư Creador (Malaysia).",
+  "object": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "object_kind": "Organization",
+  "predicate": "invests_in",
+  "subject": "Creador",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Chủ tịch Hội đồng Quản trị"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Bà Nguyễn Bạch Điệp là Chủ tịch Hội đồng Quản trị FPT Retail kiêm Tổng giám đốc hệ thống nhà thuốc và trung tâm tiêm chủng Long Châu.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Nguyễn Bạch Điệp",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Tổng giám đốc hệ thống nhà thuốc và trung tâm tiêm chủng Long Châu"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Bà Nguyễn Bạch Điệp là Chủ tịch Hội đồng Quản trị FPT Retail kiêm Tổng giám đốc hệ thống nhà thuốc và trung tâm tiêm chủng Long Châu.",
+  "object": "Long Châu",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Nguyễn Bạch Điệp",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "title",
+    "value": "Tổng giám đốc"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Ông Hoàng Trung Kiên là Tổng giám đốc FPT Retail.",
+  "object": "FPT Retail",
+  "object_kind": "Organization",
+  "predicate": "holds_position",
+  "subject": "Hoàng Trung Kiên",
+  "subject_kind": "Person",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "date",
+    "value": "Tháng 4 năm 2025"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 4 năm 2025, FPT Retail công bố đã hoàn tất bán 10% cổ phần tại Công ty Cổ phần Dược phẩm FPT Long Châu cho quỹ đầu tư Creador (Malaysia).",
+  "object": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "object_kind": "Organization",
+  "predicate": "invests_in",
+  "subject": "Creador",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "share_pct",
+    "value": "10%"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 4 năm 2025, FPT Retail công bố đã hoàn tất bán 10% cổ phần tại Công ty Cổ phần Dược phẩm FPT Long Châu cho quỹ đầu tư Creador (Malaysia). Theo lộ trình, Creador dự kiến tăng sở hữu lên 13% trong vòng một năm tiếp theo.",
+  "object": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "Creador",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "4/2022, nhà thuốc FPT Long Châu tại thị trấn Di Linh, Lâm Đồng) bị phạt 6 triệu đồng do niêm yết giá không đúng theo quy định.",
+  "object": "FPT Long Châu",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "nhà thuốc FPT Long Châu tại thị trấn Di Linh",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "4/2022, nhà thuốc FPT Long Châu tại thị trấn Di Linh, Lâm Đồng) bị phạt 6 triệu đồng do niêm yết giá không đúng theo quy định.",
+  "object": "thị trấn Di Linh",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "nhà thuốc FPT Long Châu tại thị trấn Di Linh",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "02/08/2022 Nhà thuốc Long Châu 576 bị Thanh tra Sở Y tế tỉnh Lâm Đồng xử phạt 20 triệu đồng do một số lỗi trong đó có việc để lẫn sản phẩm không phải là thuốc cùng với thuốc.",
+  "object": "Nhà thuốc Long Châu",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Nhà thuốc Long Châu 576",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "31/8/2022, Trung tâm kiểm nghiệm Thuốc, Mỹ phẩm, Thực phẩm Đắk Lắk có báo cáo về kết quả kiểm nghiệm sản phẩm Nước muối Vĩnh Phúc lấy mẫu tại Công ty CP Dược phẩm FPT Long Châu – Nhà thuốc Long Châu 673 (Đắk Lắk) không đáp ứng yêu cầu chất lượng về giới hạn vi sinh vật trong mỹ phẩm nên sản phẩm này bị đình chỉ lưu hành, thu hồi trên toàn quốc.",
+  "object": "Nhà thuốc Long Châu",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Nhà thuốc Long Châu 673",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "31/8/2022, Trung tâm kiểm nghiệm Thuốc, Mỹ phẩm, Thực phẩm Đắk Lắk có báo cáo về kết quả kiểm nghiệm sản phẩm Nước muối Vĩnh Phúc lấy mẫu tại Công ty CP Dược phẩm FPT Long Châu – Nhà thuốc Long Châu 673 (Đắk Lắk) không đáp ứng yêu cầu chất lượng về giới hạn vi sinh vật trong mỹ phẩm nên sản phẩm này bị đình chỉ lưu hành, thu hồi trên toàn quốc.",
+  "object": "Đắk Lắk",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Nhà thuốc Long Châu 673",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "10/2022 Nhà thuốc Long Châu 629 tại Lâm Đồng Thanh tra Sở Y Tế quyết định xử phạt số tiền 12 triệu do người phụ trách chuyên môn của sơ sở bán lẻ thuốc vắng mặt trong thời gian hoạt động của cơ sở dược mà không thực hiện việc ủy quyền theo quy định của pháp luật, thêm vào đó, cơ sở đã niêm yết giá bán lẻ thuốc không đầy đủ.",
+  "object": "Nhà thuốc Long Châu",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Nhà thuốc Long Châu 629",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "10/2022 Nhà thuốc Long Châu 629 tại Lâm Đồng Thanh tra Sở Y Tế quyết định xử phạt số tiền 12 triệu do người phụ trách chuyên môn của sơ sở bán lẻ thuốc vắng mặt trong thời gian hoạt động của cơ sở dược mà không thực hiện việc ủy quyền theo quy định của pháp luật, thêm vào đó, cơ sở đã niêm yết giá bán lẻ thuốc không đầy đủ.",
+  "object": "Lâm Đồng",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Nhà thuốc Long Châu 629",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "22/9/2022 Nhà thuốc Long Châu 396 bị Sở y tế Hà Nội ra quyết định xử phạt hành chính 34 triệu đồng vì bán thuốc kê đơn khi không có đơn thuốc và niêm yết giá thuốc không đầy đủ theo quy định.",
+  "object": "Nhà thuốc Long Châu",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Nhà thuốc Long Châu 396",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "22/9/2022 Nhà thuốc Long Châu 396 bị Sở y tế Hà Nội ra quyết định xử phạt hành chính 34 triệu đồng vì bán thuốc kê đơn khi không có đơn thuốc và niêm yết giá thuốc không đầy đủ theo quy định.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Nhà thuốc Long Châu 396",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Nhà thuốc Long Châu (244 phố Minh Khai, phường Minh Khai, quân Hai Bà Trưng, Hà Nội) cũng bị Thanh tra Sở Y tế Hà Nội xử phạt vì bán thuốc kháng sinh, thuốc kê đơn mà không có đơn của bác sĩ",
+  "object": "Nhà thuốc Long Châu",
+  "object_kind": "Organization",
+  "predicate": "branch_of",
+  "subject": "Nhà thuốc Long Châu (244 phố Minh Khai, phường Minh Khai, quân Hai Bà Trưng, Hà Nội)",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Nhà thuốc Long Châu (244 phố Minh Khai, phường Minh Khai, quân Hai Bà Trưng, Hà Nội) cũng bị Thanh tra Sở Y tế Hà Nội xử phạt vì bán thuốc kháng sinh, thuốc kê đơn mà không có đơn của bác sĩ",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Nhà thuốc Long Châu (244 phố Minh Khai, phường Minh Khai, quân Hai Bà Trưng, Hà Nội)",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "24/10/2022 Nhà thuốc số 870 thuộc Công ty Cổ phần Dược phẩm FPT Long Châu tại Sơn La bị lực lượng Quản lý thị trường tỉnh Sơn La xử phạt 19 triệu đồng vì vi phạm niêm yết giá bán lẻ.",
+  "object": "Công ty Cổ phần Dược phẩm FPT Long Châu",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Nhà thuốc số 870",
+  "subject_kind": "Organization",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "24/10/2022 Nhà thuốc số 870 thuộc Công ty Cổ phần Dược phẩm FPT Long Châu tại Sơn La bị lực lượng Quản lý thị trường tỉnh Sơn La xử phạt 19 triệu đồng vì vi phạm niêm yết giá bán lẻ.",
+  "object": "Sơn La",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Nhà thuốc số 870",
+  "subject_kind": "Organization",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "1/2023 Cục Quản lý Dược - Bộ Y tế có kết luận thanh tra về nhiều sai phạm của Nhà thuốc Long Châu 632 tại Khánh Hòa về quy trình thao tác sơ sài, chưa có quy trình sắp xếp trình bày, quy trình vệ sinh nhà thuốc, Quy trình theo dõi phản ứng có hại của thuốc (ADR), sai lệch thông tin về số lượng, không cập nhật số lô và hạn dùng của thuốc trên phần mềm quản lý.",
+  "object": "Khánh Hòa",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Nhà thuốc Long Châu 632",
+  "subject_kind": "Organization",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "14/1/2023 Thanh tra Sở Y tế TP HCM đã công bố danh sách xử phạt vi phạm hành chính lĩnh vực Dược - Mỹ phẩm - Trang thiết bị y tế trong đó có FPT Long Châu tại 176 Ông Ích Khiêm, phường 5, quận 11 do không tuân thủ các quy định về thực hành cơ sở bán lẻ thuốc và bị xử phạt 15 triệu đồng.",
+  "object": "Quận 11",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Long Châu",
+  "subject_kind": "Organization",
+  "chunk": 3
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "1/2023 Cục Quản lý Dược - Bộ Y tế có kết luận thanh tra về nhiều sai phạm của Nhà thuốc Long Châu 632 tại Khánh Hòa về quy trình thao tác sơ sài, chưa có quy trình sắp xếp trình bày, quy trình vệ sinh nhà thuốc, Quy trình theo dõi phản ứng có hại của thuốc (ADR), sai lệch thông tin về số lượng, không cập nhật số lô và hạn dùng của thuốc trên phần mềm quản lý.",
+  "object": "Bộ Y tế",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Cục Quản lý Dược",
+  "subject_kind": "Organization",
+  "chunk": 3
+ }
+]

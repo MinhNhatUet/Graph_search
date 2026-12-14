@@ -1,0 +1,33 @@
+{
+ "raw_relations": 64,
+ "edges": 47,
+ "nodes": 50,
+ "dropped": {
+  "name_not_in_text": 4,
+  "entities_not_near_evidence": 5,
+  "evidence_not_verbatim": 7
+ },
+ "by_type": {
+  "located_in": 17,
+  "member_of": 1,
+  "founded_by": 3,
+  "owns": 2,
+  "produces": 2,
+  "holds_position": 3,
+  "works_for": 2,
+  "develops": 1,
+  "partner_of": 12,
+  "organizes": 2,
+  "participates_in": 1,
+  "supplies": 1
+ },
+ "status": {
+  "accepted": 34,
+  "candidate": 13
+ },
+ "tokens": {
+  "in": 52436,
+  "out": 15577,
+  "calls": 7
+ }
+}

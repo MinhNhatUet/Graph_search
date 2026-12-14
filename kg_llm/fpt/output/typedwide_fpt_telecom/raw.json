@@ -1,0 +1,256 @@
+[
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Công ty Cổ phần Viễn thông FPT (FPT Telecom) là công ty thành viên của Công ty Cổ phần FPT (FPT Corporation), được thành lập năm 1997.",
+  "object": "Công ty Cổ phần FPT (FPT Corporation)",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Thực thể: FPT Telecom (Wikidata: parent:Q610241)\nCông ty/đơn vị trực thuộc: Trường Đại học FPT, Sendo.vn",
+  "object": "FPT Telecom",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "Trường Đại học FPT",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Thực thể: FPT Telecom (Wikidata: parent:Q610241)\nTrụ sở chính: Hà Nội",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Thực thể: FPT Telecom (Wikidata: parent:Q610241)\nQuốc gia: Việt Nam",
+  "object": "Việt Nam",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 0
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trung tâm dữ liệu: Sở hữu và vận hành các Data Center tại Hà Nội và TP.HCM theo tiêu chuẩn Tier III.",
+  "object": "Data Center",
+  "object_kind": "Facility",
+  "predicate": "owns",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trung tâm dữ liệu: Sở hữu và vận hành các Data Center tại Hà Nội và TP.HCM theo tiêu chuẩn Tier III.",
+  "object": "Data Center",
+  "object_kind": "Facility",
+  "predicate": "operates",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trung tâm dữ liệu: Sở hữu và vận hành các Data Center tại Hà Nội và TP.HCM theo tiêu chuẩn Tier III.",
+  "object": "Hà Nội",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Data Center",
+  "subject_kind": "Facility",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Trung tâm dữ liệu: Sở hữu và vận hành các Data Center tại Hà Nội và TP.HCM theo tiêu chuẩn Tier III.",
+  "object": "TP. Hồ Chí Minh",
+  "object_kind": "Location",
+  "predicate": "located_in",
+  "subject": "Data Center",
+  "subject_kind": "Facility",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "Tháng 8/2025"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 8/2025: FPT Telecom ra mắt giải pháp Internet SpeedX tại sự kiện \"Lead the Speed - Dẫn đầu tốc độ\" ngày 22/8/2025, tích hợp công nghệ XGS-PON (tốc độ đối xứng 10Gbps) và chuẩn WiFi 7 (IEEE 802.11be).",
+  "object": "SpeedX",
+  "object_kind": "Product",
+  "predicate": "produces",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "role",
+    "value": "ra mắt giải pháp Internet SpeedX"
+   },
+   {
+    "name": "date",
+    "value": "22/8/2025"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 8/2025: FPT Telecom ra mắt giải pháp Internet SpeedX tại sự kiện \"Lead the Speed - Dẫn đầu tốc độ\" ngày 22/8/2025, tích hợp công nghệ XGS-PON (tốc độ đối xứng 10Gbps) và chuẩn WiFi 7 (IEEE 802.11be).",
+  "object": "Lead the Speed - Dẫn đầu tốc độ",
+  "object_kind": "Event",
+  "predicate": "participates_in",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam"
+   },
+   {
+    "name": "since",
+    "value": "1/1/2026"
+   },
+   {
+    "name": "until",
+    "value": "hết mùa giải 2030/31"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 12/2025: Ngày 8/12/2025, FPT Telecom công bố bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam với thời hạn từ 1/1/2026 đến hết mùa giải 2030/31, hợp tác với Jasmine International và Monomax.",
+  "object": "Jasmine International",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [
+   {
+    "name": "scope",
+    "value": "bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam"
+   },
+   {
+    "name": "since",
+    "value": "1/1/2026"
+   },
+   {
+    "name": "until",
+    "value": "hết mùa giải 2030/31"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Tháng 12/2025: Ngày 8/12/2025, FPT Telecom công bố bản quyền phát sóng Giải Ngoại hạng Anh tại Việt Nam với thời hạn từ 1/1/2026 đến hết mùa giải 2030/31, hợp tác với Jasmine International và Monomax.",
+  "object": "Monomax",
+  "object_kind": "Organization",
+  "predicate": "partner_of",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 1
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Công ty đang sở hữu cổ phần và quyền sử dụng dung lượng trên các tuyến cáp quang biển quốc tế như: Asia-America Gateway (AAG)",
+  "object": "Asia-America Gateway (AAG)",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Công ty đang sở hữu cổ phần và quyền sử dụng dung lượng trên các tuyến cáp quang biển quốc tế như: Asia Pacific Gateway (APG)",
+  "object": "Asia Pacific Gateway (APG)",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Công ty đang sở hữu cổ phần và quyền sử dụng dung lượng trên các tuyến cáp quang biển quốc tế như: Intra Asia (IA)",
+  "object": "Intra Asia (IA)",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Công ty đang sở hữu cổ phần và quyền sử dụng dung lượng trên các tuyến cáp quang biển quốc tế như: Asia-Africa-Europe 1 (AAE-1)",
+  "object": "Asia-Africa-Europe 1 (AAE-1)",
+  "object_kind": "Organization",
+  "predicate": "owns",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [
+   {
+    "name": "since",
+    "value": "2012"
+   }
+  ],
+  "certainty": "high",
+  "evidence": "Campuchia: FPT Telecom hoạt động thông qua công ty con OpenNet từ năm 2012, trở thành một trong những Nhà cung cấp dịch vụ Internet (ISP lớn nhất) tại Campuchia.",
+  "object": "FPT Telecom",
+  "object_kind": "Organization",
+  "predicate": "subsidiary_of",
+  "subject": "OpenNet",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Campuchia: FPT Telecom hoạt động thông qua công ty con OpenNet từ năm 2012, trở thành một trong những Nhà cung cấp dịch vụ Internet (ISP lớn nhất) tại Campuchia.",
+  "object": "Campuchia",
+  "object_kind": "Organization",
+  "predicate": "located_in",
+  "subject": "OpenNet",
+  "subject_kind": "Organization",
+  "chunk": 2
+ },
+ {
+  "attributes": [],
+  "certainty": "high",
+  "evidence": "Myanmar: FPT Telecom chính thức có mặt tại Myanmar vào năm 2015, cung cấp các dịch vụ viễn thông chất lượng cao tại Myanmar.",
+  "object": "Myanmar",
+  "object_kind": "Organization",
+  "predicate": "located_in",
+  "subject": "FPT Telecom",
+  "subject_kind": "Organization",
+  "chunk": 2
+ }
+]

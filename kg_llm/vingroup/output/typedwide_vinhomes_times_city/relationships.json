@@ -1,0 +1,230 @@
+[
+ {
+  "start": "vingroup",
+  "type": "develops",
+  "end": "vinhomes times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khu đô thị Vinhomes Times City Hà Nội (Vinhomes Times City, hay gọi tắt là Times City) là một tổ hợp đô thị phức hợp tại Hà Nội được đầu tư bởi tập đoàn Vingroup, có diện tích mặt bằng tổng cộng 360.367 đến 360.500 m², tổng diện tích sàn xây dựng vào khoảng 2.181.298 m² đến 2.205.595 m² khởi công xây dựng từ năm 2011, với tổng mức vốn đầu tư dự toán 23.883 tỷ đến 30.308 tỷ."
+  }
+ },
+ {
+  "start": "vinhomes times city",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Khu đô thị Vinhomes Times City Hà Nội (Vinhomes Times City, hay gọi tắt là Times City) là một tổ hợp đô thị phức hợp tại Hà Nội được đầu tư bởi tập đoàn Vingroup, có diện tích mặt bằng tổng cộng 360.367 đến 360.500 m², tổng diện tích sàn xây dựng vào khoảng 2.181.298 m² đến 2.205.595 m² khởi công xây dựng từ năm 2011, với tổng mức vốn đầu tư dự toán 23.883 tỷ đến 30.308 tỷ."
+  }
+ },
+ {
+  "start": "mtv đầu tư việt hà",
+  "type": "partner_of",
+  "end": "xây dựng và kỹ thuật việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phía nam có dự án New Horizon City của chủ đầu tư là liên doanh Công ty TNHH MTV Đầu tư Việt Hà (Việt Hà) và Công ty Cổ phần xây dựng và Kỹ thuật Việt Nam (Vinaenco)."
+  }
+ },
+ {
+  "start": "bệnh viện nhiệt đới trung ương cơ sở ii",
+  "type": "located_in",
+  "end": "xã thiên lộc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Tháng 8/2018, thêm tuyến xe buýt sử dụng khí thiên nhiên nén (CNG) 03 đi Bệnh viện nhiệt đới Trung ương cơ sở II (xã Thiên Lộc)."
+  }
+ },
+ {
+  "start": "t18",
+  "type": "part_of",
+  "end": "vinhomes times city park hill",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tòa Vinhomes Times City Park Hill được viết tắt là Park,gồm có P1 đến P8, riêng T18 nằm trong quần thể của Vinhomes Times City Park Hill nên T18 nay là P4 (Park 4) thuộc khu Park Hill"
+  }
+ },
+ {
+  "start": "park hill premium",
+  "type": "part_of",
+  "end": "vinhomes times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Park Hill Premium là tên gọi của Vinhomes Times City giai đoạn 3, gồm 4 tòa cao 34 tầng."
+  }
+ },
+ {
+  "start": "the boutique",
+  "type": "part_of",
+  "end": "vinhomes times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2016, Times City có thêm dãy 10 nhà liền kề The Boutique, là phân khu shophouse nằm trong quần thể Vinhomes Times City."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vincom mega mall times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vincom Mega Mall Times City là 1 trong 3 Trung tâm thương mại lớn của tập đoàn Vingroup (cùng với Vincom Mega Mall Royal City và Vincom Mega Mall Thảo Điền Thủ Đức) gồm 1 tầng hầm và 2 tầng nổi (đế của các tòa nhà căn hộ chung cư), có thể được chia làm 2 khu:"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vincom mega mall royal city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Mega Mall Times City là 1 trong 3 Trung tâm thương mại lớn của tập đoàn Vingroup (cùng với Vincom Mega Mall Royal City và Vincom Mega Mall Thảo Điền Thủ Đức) gồm 1 tầng hầm và 2 tầng nổi (đế của các tòa nhà căn hộ chung cư), có thể được chia làm 2 khu:"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vincom mega mall thảo điền thủ đức",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vincom Mega Mall Times City là 1 trong 3 Trung tâm thương mại lớn của tập đoàn Vingroup (cùng với Vincom Mega Mall Royal City và Vincom Mega Mall Thảo Điền Thủ Đức) gồm 1 tầng hầm và 2 tầng nổi (đế của các tòa nhà căn hộ chung cư), có thể được chia làm 2 khu:"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "invests_in",
+  "end": "vin kids center",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "1/10/2013, Vingroup chính thức công bố đầu tư phát triển hệ thống Vin Kids Center (VinKC) - chuỗi trung tâm mua sắm, tư vấn giáo dục, sức khỏe dành riêng cho trẻ em từ 0 – 15 tuổi, khai trương 24/12/2013, tổng diện tích khoảng 9000m².",
+   "date": "1/10/2013"
+  }
+ },
+ {
+  "start": "vinpearl aquarium times city",
+  "type": "located_in",
+  "end": "times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Thủy cung Vinpearl Aquarium Times City rộng 4.000 - 6.200 m² (hình minh họa) tại tầng hầm B1."
+  }
+ },
+ {
+  "start": "vinschool",
+  "type": "located_in",
+  "end": "times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hệ thống trường học Vinschool tại Times City chiếm trên 51.000 m²"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "phát triển đô thị nam hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Chủ đầu tư xây dựng và quản lý khu đô thị Times City là Công ty Cổ phần Phát triển Đô thị Nam Hà Nội, một công ty cổ phần vốn điều lệ 2.000 tỷ đồng với phần góp vốn 53% thuộc về Tập đoàn Vingroup - Công ty CP.",
+   "share_pct": "53%"
+  }
+ },
+ {
+  "start": "vũ đức thế",
+  "type": "holds_position",
+  "end": "phát triển đô thị nam hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào thời điểm cuối năm 2012, chủ tịch hội đồng quản trị công ty Nam Hà Nội là ông Vũ Đức Thế, từ 3/2/2015 là bà Mai Hương Nội (phó tổng giám đốc Vingroup), tổng giám đốc là ông Nguyễn Việt Quang (CEO Vingroup).",
+   "title": "chủ tịch hội đồng quản trị"
+  }
+ },
+ {
+  "start": "mai hương nội",
+  "type": "holds_position",
+  "end": "phát triển đô thị nam hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào thời điểm cuối năm 2012, chủ tịch hội đồng quản trị công ty Nam Hà Nội là ông Vũ Đức Thế, từ 3/2/2015 là bà Mai Hương Nội (phó tổng giám đốc Vingroup), tổng giám đốc là ông Nguyễn Việt Quang (CEO Vingroup).",
+   "title": "chủ tịch hội đồng quản trị",
+   "since": "3/2/2015"
+  }
+ },
+ {
+  "start": "mai hương nội",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào thời điểm cuối năm 2012, chủ tịch hội đồng quản trị công ty Nam Hà Nội là ông Vũ Đức Thế, từ 3/2/2015 là bà Mai Hương Nội (phó tổng giám đốc Vingroup), tổng giám đốc là ông Nguyễn Việt Quang (CEO Vingroup).",
+   "title": "phó tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn việt quang",
+  "type": "holds_position",
+  "end": "phát triển đô thị nam hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào thời điểm cuối năm 2012, chủ tịch hội đồng quản trị công ty Nam Hà Nội là ông Vũ Đức Thế, từ 3/2/2015 là bà Mai Hương Nội (phó tổng giám đốc Vingroup), tổng giám đốc là ông Nguyễn Việt Quang (CEO Vingroup).",
+   "title": "tổng giám đốc"
+  }
+ },
+ {
+  "start": "nguyễn việt quang",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vào thời điểm cuối năm 2012, chủ tịch hội đồng quản trị công ty Nam Hà Nội là ông Vũ Đức Thế, từ 3/2/2015 là bà Mai Hương Nội (phó tổng giám đốc Vingroup), tổng giám đốc là ông Nguyễn Việt Quang (CEO Vingroup).",
+   "title": "CEO"
+  }
+ },
+ {
+  "start": "phát triển đô thị nam hà nội",
+  "type": "develops",
+  "end": "times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Chủ đầu tư xây dựng và quản lý khu đô thị Times City là Công ty Cổ phần Phát triển Đô thị Nam Hà Nội, một công ty cổ phần vốn điều lệ 2.000 tỷ đồng với phần góp vốn 53% thuộc về Tập đoàn Vingroup - Công ty CP."
+  }
+ }
+]

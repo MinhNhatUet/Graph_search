@@ -1,0 +1,180 @@
+<!doctype html><html lang="vi" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đồ thị nhánh Kinh tế</title>
+<style>
+:root{--ink:#e9edff;--mute:#8e99c8;--line:#28335f;--card:rgba(21,28,62,.88);--chip:#222c58;--accent:#5b9dff;--bgdot:rgba(255,255,255,.07);--bg1:#1a2352;--bg2:#0b102a}
+[data-theme=light]{--ink:#1b2430;--mute:#697586;--line:#d6dce5;--card:rgba(255,255,255,.94);--chip:#eef1f5;--accent:#2f6fde;--bgdot:#cdd5e0;--bg1:#f6f8fb;--bg2:#e6ebf2}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;overflow:hidden;font:14px/1.45 "Segoe UI","Noto Sans",system-ui,sans-serif;color:var(--ink);
+ background:radial-gradient(var(--bgdot) 1px,transparent 1.2px) 0 0/24px 24px,radial-gradient(120% 90% at 40% 35%,var(--bg1),var(--bg2))}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;cursor:grab}
+.card{position:fixed;background:var(--card);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.22)}
+#bar{top:16px;left:16px;padding:14px;display:flex;flex-direction:column;gap:10px;width:310px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:15px;margin:0;font-weight:650}
+.stat{color:var(--mute);font-size:12.5px;margin-top:-6px}
+.seg{display:flex;background:var(--chip);border-radius:10px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:none;padding:7px 8px;border-radius:8px;font:inherit;color:var(--mute);cursor:pointer;transition:background .2s,color .2s}
+.seg button.on{background:var(--accent);color:#fff;font-weight:600}
+#theme{border:1px solid var(--line);background:none;color:var(--mute);border-radius:8px;padding:3px 9px;font:inherit;font-size:12.5px;cursor:pointer}
+#theme:hover{color:var(--ink)}
+button:focus-visible,select:focus-visible,input:focus-visible,.rel:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+input{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:9px;background:var(--chip);color:var(--ink);width:100%}
+select[size]{padding:4px}select[size] option{padding:4px 6px;border-radius:6px}
+select{font:inherit;padding:7px 8px;border:1px solid var(--line);border-radius:9px;background:var(--chip);color:var(--ink);width:100%}
+#leg{left:16px;bottom:16px;padding:9px 14px;display:flex;gap:16px;flex-wrap:wrap;max-width:calc(100% - 384px);font-size:13px}
+.k{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+#panel{top:16px;right:16px;bottom:16px;width:320px;padding:18px;overflow:auto}
+#panel h2{font-size:18px;line-height:1.3;margin:8px 0 12px;font-weight:650;overflow-wrap:anywhere}
+#panel h3{font-size:13px;margin:18px 0 6px;color:var(--mute);font-weight:600}
+.chip{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;background:var(--chip)}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+.rel{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 9px;margin:0 -9px;border-radius:9px;font:inherit;color:inherit;cursor:pointer;transition:background .15s}
+.rel:hover{background:var(--chip)}.rel small{display:block;color:var(--mute)}
+.open{width:100%;margin:10px 0 0;padding:8px;border-radius:9px;border:1px solid var(--accent);background:none;color:var(--accent);font:inherit;cursor:pointer}.open:hover{background:var(--accent);color:#fff}
+.rel.in{opacity:.55}.rel b{font-weight:600}.empty{color:var(--mute);margin-top:8px}
+@media(max-width:820px){#panel{display:none}#leg{max-width:calc(100% - 32px)}}
+.kgedge{border-left:3px solid #f59e0b}.ev{font-style:italic;opacity:.75;white-space:normal}.rel small{display:block}</style></head><body>
+<canvas id="cv"></canvas>
+<div class="card" id="bar"><div class="row"><h1>Đồ thị nhánh Kinh tế</h1><button id="theme" type="button">Sáng</button></div>
+ <div class="stat" id="stat"></div>
+ <div class="seg" id="hops" role="group" aria-label="Số bước (hop)"><button type="button" data-h="1" class="on">1 hop</button><button type="button" data-h="2">2 hop</button><button type="button" data-h="3">3 hop</button></div>
+ <div class="stat" id="hopnote" style="margin-top:-4px"></div>
+ <select id="kind" aria-label="Loại trường hợp"></select>
+ <input id="q" type="search" placeholder="Tìm theo tên…" aria-label="Tìm trường hợp" autocomplete="off">
+ <select id="sel" size="9" aria-label="Chọn trường hợp"></select></div>
+<div class="card" id="leg"></div>
+<aside class="card" id="panel"></aside>
+<script>
+const D=__DATA__;
+const PAL={dark:{Person:"#ff5c93",Organization:"#5b9dff",Project:"#ffc247",Brand:"#2ee6b0",Facility:"#a78bfa",Product:"#ff8a5b",Event:"#38d4f0",edge:"255,255,255",pill:"rgba(12,17,42,.88)",ink:"#e9edff",mute:"#8e99c8",ring:"#ffffff",halo:.38},
+ light:{Person:"#d6336c",Organization:"#2f6fde",Project:"#e8a200",Brand:"#12a57f",Facility:"#7a5af8",Product:"#e0592a",Event:"#0ea5c6",edge:"27,36,48",pill:"rgba(255,255,255,.94)",ink:"#1b2430",mute:"#697586",ring:"#ffffff",halo:.2}};
+let theme="dark",P=PAL.dark;
+let HEAD=[];
+
+const KEY={level:"Cấp",honor:"Danh hiệu",tax_code:"Mã số thuế",legal_form:"Loại hình",address_text:"Địa chỉ",description:"Mô tả","cửa hàng":"Cửa hàng"};
+const motion=!matchMedia("(prefers-reduced-motion: reduce)").matches&&!location.hash.includes("still");
+const cv=document.getElementById("cv"),cx=cv.getContext("2d"),sel=document.getElementById("sel"),panel=document.getElementById("panel");
+let W=0,H=0,dpr=1,nodes=[],links=[],tf={x:0,y:0,k:1},drag=null,pan=null,moved=false,over=null,pick=null,near=null,alpha=1,fitted=false,t0=0;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const color=n=>P[n.l]||"#8793a5";
+const rad=n=>6+Math.min(9,Math.sqrt(n.deg)*1.8);
+const layered=()=>nodes.length>0&&nodes[0].fixed;
+const ap=(n,now)=>{if(!motion)return 1;const x=Math.max(0,Math.min(1,(now-t0-n.delay)/550));return 1-Math.pow(1-x,3)};
+
+function load(g){HEAD=g.heads||[];const m={};
+ nodes=g.nodes.map((n,i)=>m[n.id]={...n,x:Math.random()*400-200,y:Math.random()*400-200,vx:0,vy:0,deg:0,hv:0,delay:Math.min(900,i*14)});
+ links=g.links.map(l=>({...l,a:m[l.s],b:m[l.t],ph:Math.random()})).filter(l=>l.a&&l.b);links.forEach(l=>{l.a.deg++;l.b.deg++});
+ if(nodes.length&&nodes.every(n=>n.lv!==undefined))layer();
+ alpha=layered()?0:1;fitted=false;pick=over=near=null;tf={x:W/2,y:H/2,k:1};if(layered())fit();t0=performance.now();
+ legend();render()}
+function legend(){const used=[...new Set(nodes.map(n=>n.l))];
+ document.getElementById("leg").innerHTML=used.map(l=>`<span><span class="k" style="background:${P[l]||"#8793a5"}"></span>${l} ${nodes.filter(n=>n.l==l).length}</span>`).join("")}
+
+function layer(){const cols={};nodes.forEach(n=>(cols[n.lv]=cols[n.lv]||[]).push(n));const ks=Object.keys(cols).map(Number).sort((x,y)=>x-y);
+ ks.forEach(k=>cols[k].sort((x,y)=>x.n.localeCompare(y.n)).forEach((n,i)=>n.y=i));
+ for(let r=0;r<4;r++)ks.forEach(k=>{cols[k].forEach(n=>{const nb=links.filter(l=>l.a===n||l.b===n).map(l=>l.a===n?l.b:l.a).filter(o=>o.lv!==n.lv);n.by=nb.length?nb.reduce((s,o)=>s+o.y,0)/nb.length:n.y});
+  cols[k].sort((x,y)=>x.by-y.by).forEach((n,i)=>n.y=i)});
+ ks.forEach(k=>cols[k].forEach((n,i)=>{n.x=k*215;n.y=n.y*36-(cols[k].length-1)*18;n.fixed=1;n.delay=k*230+i*18}))}
+
+function fit(){const xs=nodes.map(n=>n.x),ys=nodes.map(n=>n.y),x0=Math.min(...xs),x1=Math.max(...xs)+(layered()?170:0),y0=Math.min(...ys)-(layered()?40:0),y1=Math.max(...ys);
+ const L0=W>820?344:0,R0=W>820?352:0,w=W-L0-R0,h=H-140;tf.k=Math.min(2,.9*Math.min(w/((x1-x0)||1),h/((y1-y0)||1)));tf.x=L0+w/2-(x0+x1)/2*tf.k;tf.y=70+h/2-(y0+y1)/2*tf.k}
+
+function step(){if(alpha<.005)return;if(alpha<.05&&!fitted&&!pan){fitted=true;fit()}const R=nodes.length>150?60:90;
+ for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j];let dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy+.01;if(d>90000)continue;
+  const f=Math.min(R*R*.5/d,2)*alpha;d=Math.sqrt(d);a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
+ links.forEach(l=>{const dx=l.b.x-l.a.x,dy=l.b.y-l.a.y,d=Math.hypot(dx,dy)||1,f=(d-R)*.02*alpha;l.a.vx+=dx/d*f;l.a.vy+=dy/d*f;l.b.vx-=dx/d*f;l.b.vy-=dy/d*f});
+ nodes.forEach(n=>{n.vx-=n.x*.01*alpha;n.vy-=n.y*.01*alpha;if(n!==drag&&!n.fixed){n.x+=n.vx;n.y+=n.vy}
+  n.vx=Math.max(-15,Math.min(15,n.vx*.6));n.vy=Math.max(-15,Math.min(15,n.vy*.6))});alpha*=.985}
+
+function focusSet(){const f=pick||over;near=null;if(!f)return;near=new Set([f]);links.forEach(l=>{if(l.a===f)near.add(l.b);if(l.b===f)near.add(l.a)})}
+function arrow(x,y,ang,u){cx.beginPath();cx.moveTo(x,y);cx.lineTo(x-7*u*Math.cos(ang-.4),y-7*u*Math.sin(ang-.4));cx.lineTo(x-7*u*Math.cos(ang+.4),y-7*u*Math.sin(ang+.4));cx.fill()}
+function pill(t,x,y,u,a){if(a<.02)return;cx.font=`${12*u}px "Segoe UI","Noto Sans",system-ui,sans-serif`;const w=cx.measureText(t).width+10*u,h=18*u;
+ cx.globalAlpha=a;cx.fillStyle=P.pill;cx.beginPath();cx.roundRect(x,y-h/2,w,h,6*u);cx.fill();cx.fillStyle=P.ink;cx.fillText(t,x+5*u,y+4*u);cx.globalAlpha=1}
+function pos(l,t){const ax=l.a.x,ay=l.a.y,bx=l.b.x,by=l.b.y;if(!layered())return[ax+(bx-ax)*t,ay+(by-ay)*t];
+ const mx=(ax+bx)/2,s=1-t,w0=s*s*s,w1=3*s*s*t,w2=3*s*t*t,w3=t*t*t;return[w0*ax+w1*mx+w2*mx+w3*bx,w0*ay+w1*ay+w2*by+w3*by]}
+
+function draw(now){step();cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);cx.translate(tf.x,tf.y);cx.scale(tf.k,tf.k);
+ const u=1/tf.k,L=layered(),f=pick||over,fade=n=>near&&!near.has(n);
+ if(L){cx.font=`600 ${12*u}px "Segoe UI","Noto Sans",system-ui,sans-serif`;cx.fillStyle=P.mute;const top=Math.min(...nodes.map(n=>n.y))-40,seen={};
+  nodes.forEach(n=>{if(!seen[n.lv]){seen[n.lv]=1;cx.globalAlpha=ap(n,now);cx.fillText(HEAD[n.lv]||"",n.x-6*u,top);cx.globalAlpha=1}})}
+ nodes.forEach(n=>{n.hv+=((n===pick||n===over?1:0)-n.hv)*.18});
+ links.forEach(l=>{const on=f&&(l.a===f||l.b===f),e=Math.min(ap(l.a,now),ap(l.b,now));if(e<.02)return;
+  const base=near&&!on?.08:1,ax=l.a.x,ay=l.a.y,bx=l.b.x,by=l.b.y,rb=rad(l.b)+3*u;
+  const g=cx.createLinearGradient(ax,ay,bx,by);g.addColorStop(0,color(l.a));g.addColorStop(1,color(l.b));
+  cx.globalAlpha=base*e*(on?.95:.42);cx.strokeStyle=g;cx.fillStyle=color(l.b);cx.lineWidth=(on?2.2:1.3)*u;cx.beginPath();cx.moveTo(ax,ay);let ang;
+  if(L){const mx=(ax+bx)/2;cx.bezierCurveTo(mx,ay,mx,by,bx,by);ang=bx>=ax?0:Math.PI}else{cx.lineTo(bx,by);ang=Math.atan2(by-ay,bx-ax)}
+  cx.stroke();if(on||(L&&tf.k>.5))arrow(bx-rb*Math.cos(ang),by-rb*Math.sin(ang),ang,u);
+  if(motion&&e>.9){const t=(l.ph+now*(L?.00022:.0003))%1,[px,py]=pos(l,t);cx.globalAlpha=base*(on?1:.75);cx.fillStyle=color(l.a);cx.beginPath();cx.arc(px,py,(on?3.2:2.4)*u,0,7);cx.fill()}
+  if(over&&(l.a===over||l.b===over)&&!L)pill(l.d,(ax+bx)/2,(ay+by)/2,u,1)});
+ cx.globalAlpha=1;
+ nodes.forEach(n=>{const e=ap(n,now);if(e<.02)return;const r=rad(n)*(.35+.65*e)+n.hv*3.5,c=color(n),dim=(fade(n)?.22:1)*(n.hop>2?.6:n.hop>1?.8:1);
+  cx.globalAlpha=dim*e;const h=cx.createRadialGradient(n.x,n.y,r*.6,n.x,n.y,r*2.8);h.addColorStop(0,c+Math.round(P.halo*255).toString(16).padStart(2,"0"));h.addColorStop(1,c+"00");
+  cx.fillStyle=h;cx.beginPath();cx.arc(n.x,n.y,r*2.8,0,7);cx.fill();
+  const b=cx.createRadialGradient(n.x-r*.35,n.y-r*.4,r*.1,n.x,n.y,r);b.addColorStop(0,"#ffffff");b.addColorStop(.35,c);b.addColorStop(1,c);
+  cx.fillStyle=b;cx.beginPath();cx.arc(n.x,n.y,r,0,7);cx.fill();cx.lineWidth=1.6*u;cx.strokeStyle=P.ring;cx.globalAlpha=dim*e*.9;cx.stroke();
+  if(n===pick){const w=motion?(now/1100)%1:0;cx.strokeStyle=c;cx.globalAlpha=(1-w)*.8;cx.lineWidth=2*u;cx.beginPath();cx.arc(n.x,n.y,r+4*u+w*18*u,0,7);cx.stroke()}});
+ cx.globalAlpha=1;
+ nodes.forEach(n=>{const e=ap(n,now);if(L||n.deg>2||n===pick||n===over||tf.k>1.6||(near&&near.has(n)))pill(n.n.length>38?n.n.slice(0,37)+"…":n.n,n.x+rad(n)+7*u,n.y,u,e*(fade(n)?.3:1))});
+ requestAnimationFrame(draw)}
+
+function show(n){pick=n;focusSet();render()}
+const TI=Object.fromEntries(D.T.map((r,i)=>[r[0],i]));        // node id -> row in D.T
+const typ=i=>D.types[i],lab=t=>t;
+function render(){const n=pick;if(!n){panel.innerHTML=`<h2>Chọn một node</h2><p class="empty">Chọn một node trong danh sách bên trái để xem các cạnh của nó. Bấm một node bất kỳ trên đồ thị để xem cạnh của node đó. Kéo nền để dịch chuyển, lăn chuột để phóng to.</p>`;return}
+ const x=D.X[TI[n.id]],p=Object.entries(Object.assign({},x&&x.p,n.p)).filter(([k,v])=>v!==""&&v!=null&&k!="name"&&k!="lat"&&k!="lon"&&k!="ntm_level").map(([k,v])=>`<dt>${esc(KEY[k]||k)}</dt><dd>${esc(v)}</dd>`).join("");
+ const inView=new Set(nodes.map(q=>q.id)),groups={};
+ (x?x.e:[]).forEach(e=>{const k=e[1]+e[0];(groups[k]=groups[k]||[]).push(e)});
+ const total=x?Object.values(x.c).reduce((s,v)=>s+v,0):0,keys=x?Object.keys(groups).sort((u,v)=>x.c[v]-x.c[u]):[];
+ const body=keys.map(k=>{const es=groups[k],d=k[0],t=typ(+k.slice(1)),tot=x.c[k];
+  return `<h3>${d=="o"?"":"‹ "}${esc(lab(t))}${d=="o"?" ›":""} (${tot})</h3>`+es.map(e=>{const r=D.T[e[2]];
+   const q=e[3],ex=q?Object.entries(q).filter(([k])=>!["status","evidence","confidence"].includes(k)).map(([k,v])=>`${esc(KEY[k]||k)}: ${esc(v)}`).join(" · "):"";
+   return `<button class="rel${q?" kgedge":""}" data-id="${esc(r[0])}"><b>${esc(r[2])}</b><small>${esc(r[1])}${q?` · ${q.status=="accepted"?"đã nhận":"cần duyệt"}`:""}</small>${ex?`<small>${ex}</small>`:""}${q&&q.evidence?`<small class="ev">“${esc(q.evidence)}”</small>`:""}</button>`}).join("")+(tot>es.length?`<p class="empty">…và ${tot-es.length} cạnh nữa (chỉ hiện ${es.length})</p>`:"")}).join("");
+ panel.innerHTML=`<span class="chip"><span class="k" style="background:${color(n)}"></span>${esc(n.l)}</span><h2>${esc(n.n)}</h2>${p?`<dl>${p}</dl>`:""}
+  ${x?`<button class="open" id="egoBtn">Xem đồ thị quanh node này</button><h3 style="margin-top:18px">Tất cả cạnh (${total})</h3>${body}`:'<p class="empty">Node này không nằm trong danh sách (ít kết nối); chưa có dữ liệu cạnh.</p>'}`;
+ const eb=document.getElementById("egoBtn");if(eb)eb.onclick=()=>ego(n.id);
+ panel.querySelectorAll(".rel").forEach(b=>b.onclick=()=>{const o=nodes.find(q=>q.id==b.dataset.id);if(D.X[TI[b.dataset.id]])ego(b.dataset.id);else if(o)show(o)})}
+let HOPS=1,ROOT=null;const MAXN=250,PERN=14;       // at most 250 nodes on screen; from hop 2 a node opens at most 14 NEW neighbours (kg-gen edges are always kept)
+function ego(id){const x0=D.X[TI[id]];if(!x0)return;ROOT=id;const ids={},nd=[],lk=[],seenL=new Set();let trunc=false;
+ const add=(r,h)=>{if(ids[r[0]]===undefined){ids[r[0]]=h;nd.push({id:r[0],l:r[1],n:r[2],p:{},hop:h})}};add(D.T[TI[id]],0);let fr=[id];
+ for(let h=1;h<=HOPS;h++){const nx=[];const X=u=>D.X[TI[u]]||{kg:0,deg:0};
+  fr.sort((a,b)=>X(b).kg-X(a).kg||X(b).deg-X(a).deg);                        // expand kg-gen nodes and big nodes first, so the cap cuts the least interesting ones
+  for(const u of fr){const x=D.X[TI[u]];if(!x)continue;let added=0;
+   for(const e of x.e){const r=D.T[e[2]],v=r[0];
+    if(ids[v]===undefined){if(nd.length>=MAXN||(h>1&&added>=PERN&&!e[3])){trunc=true;continue}add(r,h);nx.push(v);added++}
+    const k=(e[1]=="o"?u+"|"+v:v+"|"+u)+"|"+e[0]+(e[3]?JSON.stringify(e[3]):"");
+    if(!seenL.has(k)){seenL.add(k);lk.push(e[1]=="o"?{s:u,t:v,d:typ(e[0])}:{s:v,t:u,d:typ(e[0])})}}}
+  fr=nx}
+ load({nodes:nd,links:lk});pick=nodes.find(q=>q.id==id);focusSet();render();
+ const c=[1,2,3].map(h=>nodes.filter(q=>q.hop==h).length);
+ document.getElementById("hopnote").textContent=`${nodes.length} node · ${links.length} cạnh · hop 1: ${c[0]}`+(HOPS>1?` · hop 2: ${c[1]}`:"")+(HOPS>2?` · hop 3: ${c[2]}`:"")+(trunc?" · đã giới hạn (tối đa "+MAXN+" node)":"")}
+const pt=e=>({x:(e.clientX-tf.x)/tf.k,y:(e.clientY-tf.y)/tf.k});
+const hit=e=>{const p=pt(e);return nodes.find(n=>Math.hypot(n.x-p.x,n.y-p.y)<=rad(n)+3/tf.k)};
+cv.onmousedown=e=>{moved=false;const n=hit(e);if(n){drag=n;alpha=Math.max(alpha,layered()?0:.3);show(n)}else pan={x:e.clientX-tf.x,y:e.clientY-tf.y}};
+cv.onmousemove=e=>{if(drag){moved=true;const p=pt(e);drag.x=p.x;drag.y=p.y}else if(pan){moved=true;tf.x=e.clientX-pan.x;tf.y=e.clientY-pan.y}
+ else{const h=hit(e)||null;if(h!==over){over=h;focusSet();cv.style.cursor=h?"pointer":"grab"}}};
+window.onmouseup=()=>{if(pan&&!moved&&pick){pick=null;focusSet();render()}drag=null;pan=null};
+cv.onwheel=e=>{e.preventDefault();const f=e.deltaY<0?1.15:1/1.15,p=pt(e);tf.k*=f;tf.x=e.clientX-p.x*tf.k;tf.y=e.clientY-p.y*tf.k};
+function resize(){dpr=window.devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr}window.onresize=resize;resize();
+
+const kindSel=document.getElementById("kind"),qIn=document.getElementById("q");
+const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").toLowerCase();
+const LST=Object.keys(D.X).map(k=>({nw:D.X[k].new,kg:D.X[k].kg,i:+k,l:D.T[k][1],n:D.T[k][2],d:D.X[k].deg,f:fold(D.T[k][2])}));
+const labs=[...new Set(LST.map(r=>r.l))].sort((u,v)=>LST.filter(r=>r.l==v).length-LST.filter(r=>r.l==u).length);
+if(LST.some(r=>r.nw))kindSel.add(new Option(`★★ Node MỚI do kg-gen tạo (${LST.filter(r=>r.nw).length})`,"__new"));
+if(LST.some(r=>r.kg))kindSel.add(new Option(`★ Node có cạnh do kg-gen thêm (${LST.filter(r=>r.kg).length})`,"__kg"));
+labs.forEach(l=>kindSel.add(new Option(`${l} (${LST.filter(r=>r.l==l).length})`,l)));
+function fill(){const q=fold(qIn.value),list=LST.filter(r=>(kindSel.value=="__new"?r.nw:kindSel.value=="__kg"?r.kg:r.l==kindSel.value)&&r.f.includes(q)).sort((u,v)=>v.d-u.d);
+ sel.innerHTML="";list.slice(0,300).forEach(r=>sel.add(new Option(`${r.n}  ·  ${r.d} cạnh`,D.T[r.i][0])));
+ if(list.length>300){const o=new Option(`… còn ${list.length-300}, gõ để lọc`,"");o.disabled=true;sel.add(o)}
+ document.getElementById("stat").textContent=`${list.length} node trong danh sách`}
+kindSel.onchange=fill;qIn.oninput=fill;sel.onchange=()=>{if(sel.value)ego(sel.value)};
+const hb=[...document.querySelectorAll("#hops button")],setHops=h=>{HOPS=h;hb.forEach(c=>c.classList.toggle("on",+c.dataset.h==h));if(ROOT)ego(ROOT)};
+hb.forEach(b=>b.onclick=()=>setHops(+b.dataset.h));{const hm=location.hash.match(/hops=([123])/);if(hm){HOPS=+hm[1];hb.forEach(c=>c.classList.toggle("on",+c.dataset.h==HOPS))}}
+const tb=document.getElementById("theme");
+function setTheme(t){theme=t;P=PAL[t];document.documentElement.dataset.theme=t;tb.textContent=t=="dark"?"Sáng":"Tối";legend();render()}
+tb.onclick=()=>setTheme(theme=="dark"?"light":"dark");
+if(location.hash.includes("light"))setTheme("light");
+fill();{const m=decodeURIComponent(location.hash).match(/pick=([^&]+)/);const r=m&&LST.find(q=>q.n==m[1]);
+ if(r){kindSel.value=r.l;fill();ego(D.T[r.i][0])}else if(sel.options.length){sel.selectedIndex=0;ego(sel.value)}}   // #pick=<name> deep link
+requestAnimationFrame(draw);
+</script></body></html>

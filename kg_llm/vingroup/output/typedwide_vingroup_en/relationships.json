@@ -1,0 +1,516 @@
+[
+ {
+  "start": "vingroup",
+  "type": "founded_by",
+  "end": "phạm nhật vượng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The company was founded in Ukraine in 1993 by property developer and entrepreneur Phạm Nhật Vượng as Technocom and originally produced food products.",
+   "date": "August 8, 1993"
+  }
+ },
+ {
+  "start": "vinpearl land",
+  "type": "located_in",
+  "end": "nha trang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "In 2006, Vinpearl Land, the conglomerate's first amusement park, was opened in Nha Trang."
+  }
+ },
+ {
+  "start": "mivina",
+  "type": "brand_of",
+  "end": "nestlé",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "In February 2010, Vingroup sold its Technocom facility in Ukraine and the Mivina brand to Nestlé for a deal worth approximately US$150 million."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "acquired",
+  "end": "oceanmart",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In October 2014, Vingroup bought the supermarket chain OceanMart from Ocean Group and was rebranded as VinMart in a move to gain market share in the retail industry.",
+   "date": "October 2014"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "acquired",
+  "end": "maximark",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In October 2015, Vingroup bought the Vietnamese supermarket chain Maximark.",
+   "date": "October 2015"
+  }
+ },
+ {
+  "start": "vinmec",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In 2016, Vingroup began operating its Vinmec healthcare and Vinschool education subsidiaries as non-profits."
+  }
+ },
+ {
+  "start": "vinschool",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In 2016, Vingroup began operating its Vinmec healthcare and Vinschool education subsidiaries as non-profits."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In September 2017, Vingroup started construction of a car factory for the VinFast subsidiary."
+  }
+ },
+ {
+  "start": "landmark 81",
+  "type": "located_in",
+  "end": "ho chi minh city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The 25th anniversary of Vingroup was celebrated by the opening of its Landmark 81 tower in Ho Chi Minh City, the tallest completed building in Southeast Asia at the time."
+  }
+ },
+ {
+  "start": "hanoi",
+  "type": "hosts",
+  "end": "formula 1 grand prix",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "In November 2018, the city of Hanoi announced that the city would be hosting a Formula 1 Grand Prix starting in April 2020, with Vingroup as the promoter of the project.",
+   "date": "April 2020"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "organizes",
+  "end": "formula 1 grand prix",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "In November 2018, the city of Hanoi announced that the city would be hosting a Formula 1 Grand Prix starting in April 2020, with Vingroup as the promoter of the project.",
+   "date": "April 2020"
+  }
+ },
+ {
+  "start": "vinsmart",
+  "type": "produces",
+  "end": "vinsmart phones",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The smartphones are produced by the VinSmart unit."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "acquired",
+  "end": "monpay",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In March 2019, Vingroup acquired the e-wallet platform MonPay.",
+   "date": "March 2019"
+  }
+ },
+ {
+  "start": "sk group",
+  "type": "owns",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "In May 2019, South Korean conglomerate SK Group bought a 6.1% stake in Vingroup for $1 billion.",
+   "share_pct": "6.1%"
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "owns",
+  "end": "vincom",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vingroup was originally established as a merger of Vincom and VinPearl – the two businesses under Phạm Nhật Vượng ownership."
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "owns",
+  "end": "vinpearl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vingroup was originally established as a merger of Vincom and VinPearl – the two businesses under Phạm Nhật Vượng ownership."
+  }
+ },
+ {
+  "start": "vincom center",
+  "type": "located_in",
+  "end": "hanoi",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments."
+  }
+ },
+ {
+  "start": "vincom center",
+  "type": "located_in",
+  "end": "ho chi minh city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments."
+  }
+ },
+ {
+  "start": "vincom center đồng khởi",
+  "type": "located_in",
+  "end": "saigon",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments."
+  }
+ },
+ {
+  "start": "vincom center đồng khởi",
+  "type": "located_in",
+  "end": "ho chi minh city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments."
+  }
+ },
+ {
+  "start": "vincom center metropolis",
+  "type": "located_in",
+  "end": "ngọc hà",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments."
+  }
+ },
+ {
+  "start": "vincom center metropolis",
+  "type": "located_in",
+  "end": "hanoi",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vincom Center: This model of shopping mall which are located in prime locations, right in the heart of major cities such as Hanoi and Ho Chi Minh City (e.g., Vincom Center Đồng Khởi in Saigon, Ho Chi Minh City or Vincom Center Metropolis in Ngọc Hà, Hanoi) and are usually situated in the commercial podiums of high-rise office buildings or luxury apartments."
+  }
+ },
+ {
+  "start": "vincom mega mall grand park",
+  "type": "part_of",
+  "end": "vinhomes grand park",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "They are typically located within new mixed-use urban complexes or very large residential areas that can be close or far to the city center and developed by Vinhomes (such as Vincom Mega Mall Grand Park within Vinhomes Grand Park) or other developers (such as Vincom Mega Mall Thảo Điền located within the Masteri Thảo Điền apartment complex)."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "operates",
+  "end": "vinpearl safari",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "operates",
+  "end": "vinpearl aquarium",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City."
+  }
+ },
+ {
+  "start": "vinpearl safari",
+  "type": "located_in",
+  "end": "phú quốc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City."
+  }
+ },
+ {
+  "start": "vinwonders nha trang",
+  "type": "located_in",
+  "end": "nha trang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City."
+  }
+ },
+ {
+  "start": "vinwonders phú quốc",
+  "type": "located_in",
+  "end": "phú quốc",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City."
+  }
+ },
+ {
+  "start": "vinwonders nam hội an",
+  "type": "located_in",
+  "end": "nam hội an",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City."
+  }
+ },
+ {
+  "start": "vinpearl aquarium",
+  "type": "located_in",
+  "end": "times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The group also manages the Vinpearl Safari wildfire care and conservation park in Phú Quốc, as well as VinWonders Nha Trang, VinWonders Phú Quốc, VinWonders Nam Hội An, and the Vinpearl Aquarium in Times City."
+  }
+ },
+ {
+  "start": "vinmec international general hospital",
+  "type": "branch_of",
+  "end": "vinmec",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The VinMec system includes the VinMec International General Hospital at Times City, Hanoi, and the VinMec Royal City International Clinic."
+  }
+ },
+ {
+  "start": "vinmec international general hospital",
+  "type": "located_in",
+  "end": "times city",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The VinMec system includes the VinMec International General Hospital at Times City, Hanoi, and the VinMec Royal City International Clinic."
+  }
+ },
+ {
+  "start": "vinmec international general hospital",
+  "type": "located_in",
+  "end": "hanoi",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "The VinMec system includes the VinMec International General Hospital at Times City, Hanoi, and the VinMec Royal City International Clinic."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "located_in",
+  "end": "united states",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "located_in",
+  "end": "canada",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "located_in",
+  "end": "france",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "located_in",
+  "end": "germany",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "located_in",
+  "end": "netherlands",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Since 2021, VinFast has established offices and operations in the United States, Canada, France, Germany, and the Netherlands."
+  }
+ },
+ {
+  "start": "vinuniversity",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vingroup established VinUniversity (VinUni) and VinMec University of Health Sciences."
+  }
+ },
+ {
+  "start": "vinmec university of health sciences",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Vingroup established VinUniversity (VinUni) and VinMec University of Health Sciences."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "cornell university",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "It has signed strategic cooperation agreements with two Ivy League institutions- Cornell University and the University of Pennsylvania (Penn)."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "partner_of",
+  "end": "university of pennsylvania",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "It has signed strategic cooperation agreements with two Ivy League institutions- Cornell University and the University of Pennsylvania (Penn)."
+  }
+ },
+ {
+  "start": "vinfast",
+  "type": "produces",
+  "end": "vf6",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "In 2024, Vinfast launched the VF6 electric SUV in Europe and expanded its retail network in North America."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "organizes",
+  "end": "8wonder",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Since 2023, Vingroup has hosted annual 8Wonder music festivals, featuring Vietnamese and international artists, and other cultural and entertainment activities for audiences."
+  }
+ },
+ {
+  "start": "masan group",
+  "type": "acquired",
+  "end": "vincommerce",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "The controlling stake was sold to Masan Group in 2019, but VinGroup retains a large stake.",
+   "date": "2019"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vincommerce",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "The controlling stake was sold to Masan Group in 2019, but VinGroup retains a large stake."
+  }
+ }
+]

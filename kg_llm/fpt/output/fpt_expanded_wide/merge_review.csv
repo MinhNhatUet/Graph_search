@@ -1,0 +1,5 @@
+﻿group,keep_id,keep_name,keep_label,drop_id,drop_name,drop_label,abbreviation,keep_edges,drop_edges,decision
+2697dd60-2761-4b6a-85fd-087b90ac659b,00f48aa3-5b97-4514-a16b-62c8eeda7070,Chuỗi nhà thuốc Long Châu (FPT Retail),Organization,kg:fpt retail,FPT Retail,Organization,fpt retail,2,11,n
+2697dd60-2761-4b6a-85fd-087b90ac659b,2697dd60-2761-4b6a-85fd-087b90ac659b,Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop),Organization,kg:fpt retail,FPT Retail,Organization,fpt retail,4,11,y
+2b09621f-4322-49f0-81ce-b31001f64437,2b09621f-4322-49f0-81ce-b31001f64437,Trường THPT FPT (FPT School),Organization,kg:fpt school,FPT School,Organization,fpt school,1,1,y
+2ec84504-d6e7-4dc0-8ee6-5d71a690dc48,2ec84504-d6e7-4dc0-8ee6-5d71a690dc48,FPT,Organization,kg:fpt corporation,FPT Corporation,Organization,fpt corporation,64,1,y

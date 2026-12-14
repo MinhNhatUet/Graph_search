@@ -1,0 +1,487 @@
+{
+  "_meta": {
+    "description": "Bộ dữ liệu hạt giống đa miền (People, Economy, Society) đã đối chiếu nguồn công khai chính thức nhằm kết nối chuỗi truy vấn Multi-hop xuyên 3 Domain.",
+    "updated_at": "2026-12-05"
+  },
+  "nodes": [
+    {
+      "id": "org:vingroup",
+      "label": "Organization",
+      "name": "Tập đoàn Vingroup",
+      "props": {
+        "subtype": "Group",
+        "aliases": ["Vingroup", "Công ty Cổ phần Tập đoàn Vingroup", "VIC"],
+        "website": "https://vingroup.net",
+        "tax_code": "0101245486",
+        "operating_status": "Đang hoạt động"
+      },
+      "category_path": ["Bất động sản & dịch vụ chuyên nghiệp", "Tập đoàn đa ngành"]
+    },
+    {
+      "id": "person:pham-nhat-vuong",
+      "label": "Person",
+      "name": "Phạm Nhật Vượng",
+      "props": {
+        "subtype": "Executive",
+        "role_summary": "Nhà sáng lập, Chủ tịch HĐQT Tập đoàn Vingroup"
+      }
+    },
+    {
+      "id": "org:vinhomes",
+      "label": "Organization",
+      "name": "Vinhomes",
+      "props": {
+        "subtype": "Company",
+        "aliases": ["Công ty Cổ phần Vinhomes", "VHM"],
+        "website": "https://vinhomes.vn",
+        "operating_status": "Đang hoạt động"
+      },
+      "category_path": ["Bất động sản & dịch vụ chuyên nghiệp", "Phát triển bất động sản"]
+    },
+    {
+      "id": "org:vinfast",
+      "label": "Organization",
+      "name": "VinFast",
+      "props": {
+        "subtype": "Company",
+        "aliases": ["Công ty TNHH Sản xuất và Kinh doanh VinFast"],
+        "website": "https://vinfastauto.com",
+        "operating_status": "Đang hoạt động"
+      },
+      "category_path": ["Công nghiệp chế tạo & gia công", "Sản xuất ô tô & xe điện"]
+    },
+    {
+      "id": "org:vincom-retail",
+      "label": "Organization",
+      "name": "Vincom Retail",
+      "props": {
+        "subtype": "Company",
+        "aliases": ["Công ty Cổ phần Vincom Retail", "VRE"],
+        "website": "https://vincom.com.vn"
+      },
+      "category_path": ["Thương mại & bán lẻ", "Trung tâm thương mại"]
+    },
+    {
+      "id": "prod:vinfast-vf8",
+      "label": "Product",
+      "name": "VinFast VF 8",
+      "props": {
+        "subtype": "IndustrialProduct",
+        "description": "Mẫu SUV điện thông minh phân khúc D do VinFast sản xuất."
+      }
+    },
+    {
+      "id": "proj:times-city",
+      "label": "Project",
+      "name": "Times City",
+      "props": {
+        "subtype": "UrbanArea",
+        "aliases": ["Khu đô thị Vinhomes Times City", "Vinhomes Times City"],
+        "address_text": "458 Minh Khai, Quận Hai Bà Trưng, Hà Nội"
+      },
+      "located_in_province": "Hà Nội"
+    },
+    {
+      "id": "proj:vinhomes-ocean-park",
+      "label": "Project",
+      "name": "Vinhomes Ocean Park",
+      "props": {
+        "subtype": "UrbanArea",
+        "aliases": ["Khu đô thị Vinhomes Ocean Park"],
+        "address_text": "Gia Lâm, Hà Nội"
+      },
+      "located_in_province": "Hà Nội"
+    },
+    {
+      "id": "proj:vinhomes-smart-city",
+      "label": "Project",
+      "name": "Vinhomes Smart City",
+      "props": {
+        "subtype": "UrbanArea",
+        "aliases": ["Khu đô thị Vinhomes Smart City"],
+        "address_text": "Tây Mỗ, Nam Từ Liêm, Hà Nội"
+      },
+      "located_in_province": "Hà Nội"
+    },
+    {
+      "id": "proj:vinhomes-central-park",
+      "label": "Project",
+      "name": "Vinhomes Central Park",
+      "props": {
+        "subtype": "UrbanArea",
+        "aliases": ["Khu đô thị Vinhomes Central Park"],
+        "address_text": "208 Nguyễn Hữu Cảnh, Bình Thạnh, TP.HCM"
+      },
+      "located_in_province": "TP.HCM"
+    },
+    {
+      "id": "event:nhac-nuoc-times-city",
+      "label": "Event",
+      "name": "Nhạc nước Times City",
+      "props": {
+        "subtype": "Show",
+        "frequency": "Định kỳ hàng ngày",
+        "description": "Chương trình biểu diễn nhạc nước nghệ thuật tại quảng trường Khu đô thị Times City."
+      },
+      "held_in_province": "Hà Nội"
+    },
+    {
+      "id": "event:hoi-cho-xuan-times-city",
+      "label": "Event",
+      "name": "Hội chợ Xuân Times City",
+      "props": {
+        "subtype": "Exhibition",
+        "frequency": "Thường niên",
+        "description": "Hội chợ thương mại, ẩm thực và lễ hội mùa xuân tổ chức tại khu đô thị Times City."
+      },
+      "held_in_province": "Hà Nội"
+    },
+    {
+      "id": "event:le-hoi-anh-sang-ocean-park",
+      "label": "Event",
+      "name": "Lễ hội Ánh sáng Vinhomes Ocean Park",
+      "props": {
+        "subtype": "Festival",
+        "description": "Lễ hội trình diễn ánh sáng và âm nhạc cộng đồng tại đại đô thị Vinhomes Ocean Park."
+      },
+      "held_in_province": "Hà Nội"
+    },
+    {
+      "id": "event:vinfuture-prize",
+      "label": "Event",
+      "name": "Lễ trao giải Khoa học Công nghệ Toàn cầu VinFuture",
+      "props": {
+        "subtype": "Conference",
+        "frequency": "Thường niên",
+        "description": "Tuần lễ Khoa học Công nghệ và Lễ trao giải thưởng quốc tế VinFuture tổ chức tại Hà Nội."
+      },
+      "held_in_province": "Hà Nội"
+    },
+    {
+      "id": "org:fpt",
+      "label": "Organization",
+      "name": "Tập đoàn FPT",
+      "props": {
+        "subtype": "Group",
+        "aliases": ["FPT", "Công ty Cổ phần FPT", "FPT Corporation"],
+        "website": "https://fpt.com",
+        "tax_code": "0101248141",
+        "operating_status": "Đang hoạt động"
+      },
+      "category_path": ["Khởi nghiệp & kinh tế số", "Tập đoàn công nghệ"]
+    },
+    {
+      "id": "person:truong-gia-binh",
+      "label": "Person",
+      "name": "Trương Gia Bình",
+      "props": {
+        "subtype": "Executive",
+        "role_summary": "Đồng sáng lập, Chủ tịch HĐQT Tập đoàn FPT"
+      }
+    },
+    {
+      "id": "event:fpt-techday",
+      "label": "Event",
+      "name": "Diễn đàn Công nghệ FPT Techday",
+      "props": {
+        "subtype": "Conference",
+        "frequency": "Thường niên",
+        "description": "Sự kiện triển lãm và hội nghị công nghệ thường niên của Tập đoàn FPT."
+      },
+      "held_in_province": "Hà Nội"
+    },
+    {
+      "id": "org:masan-group",
+      "label": "Organization",
+      "name": "Masan Group",
+      "props": {
+        "subtype": "Group",
+        "aliases": ["Tập đoàn Masan", "Công ty Cổ phần Tập đoàn Masan"],
+        "website": "https://masangroup.com",
+        "operating_status": "Đang hoạt động"
+      },
+      "category_path": ["Thương mại & bán lẻ", "Tập đoàn tiêu dùng - bán lẻ"]
+    },
+    {
+      "id": "person:nguyen-dang-quang",
+      "label": "Person",
+      "name": "Nguyễn Đăng Quang",
+      "props": {
+        "subtype": "Executive",
+        "role_summary": "Nhà sáng lập, Chủ tịch HĐQT Tập đoàn Masan"
+      }
+    },
+    {
+      "id": "org:wincommerce",
+      "label": "Organization",
+      "name": "WinCommerce",
+      "props": {
+        "subtype": "Company",
+        "aliases": ["Công ty Cổ phần Dịch vụ Thương mại Tổng hợp WinCommerce"],
+        "operating_status": "Đang hoạt động"
+      },
+      "category_path": ["Thương mại & bán lẻ", "Chuỗi siêu thị & bán lẻ"]
+    },
+    {
+      "id": "org:trung-nguyen-legend",
+      "label": "Organization",
+      "name": "Tập đoàn Trung Nguyên Legend",
+      "props": {
+        "subtype": "Group",
+        "aliases": ["Trung Nguyên", "Công ty Cổ phần Tập đoàn Trung Nguyên"],
+        "website": "https://trungnguyenlegend.com"
+      },
+      "category_path": ["Dịch vụ lưu trú & ăn uống", "Cà phê & quán đồ uống"]
+    },
+    {
+      "id": "person:dang-le-nguyen-vu",
+      "label": "Person",
+      "name": "Đặng Lê Nguyên Vũ",
+      "props": {
+        "subtype": "Founder",
+        "role_summary": "Nhà sáng lập, Chủ tịch Tập đoàn Trung Nguyên Legend"
+      }
+    },
+    {
+      "id": "event:le-hoi-ca-phe-bmt",
+      "label": "Event",
+      "name": "Lễ hội Cà phê Buôn Ma Thuột",
+      "props": {
+        "subtype": "Festival",
+        "frequency": "Định kỳ 2 năm/lần"
+      },
+      "held_in_province": "Đắk Lắk"
+    }
+  ],
+  "link_existing_by_name": {
+    "proj:vincom-times-city": ["Vincom Mega Mall Times City", "Vincom Times City"],
+    "org:xanh-sm": ["Xanh SM"]
+  },
+  "edges": [
+    {
+      "from": "person:pham-nhat-vuong",
+      "type": "holds_position",
+      "to": "org:vingroup",
+      "props": {"role": "Chủ tịch HĐQT", "valid_from": "2011"},
+      "confidence": 0.98,
+      "source_url": "https://vingroup.net/gioi-thieu",
+      "evidence": "Báo cáo quản trị Tập đoàn Vingroup & mô tả bản ghi Xanh SM trong branch_E.jsonl"
+    },
+    {
+      "from": "org:vingroup",
+      "type": "founded_by",
+      "to": "person:pham-nhat-vuong",
+      "props": {"valid_from": "1993"},
+      "confidence": 0.98,
+      "source_url": "https://vingroup.net/gioi-thieu",
+      "evidence": "Lịch sử hình thành Tập đoàn Vingroup"
+    },
+    {
+      "from": "org:vinhomes",
+      "type": "subsidiary_of",
+      "to": "org:vingroup",
+      "props": {"valid_from": "2008"},
+      "confidence": 0.98,
+      "source_url": "https://vinhomes.vn/vi/gioi-thieu",
+      "evidence": "Vinhomes là công ty thành viên mảng bất động sản của Tập đoàn Vingroup"
+    },
+    {
+      "from": "org:vinfast",
+      "type": "subsidiary_of",
+      "to": "org:vingroup",
+      "props": {"valid_from": "2017"},
+      "confidence": 0.98,
+      "source_url": "https://vinfastauto.com",
+      "evidence": "VinFast là công ty thành viên sản xuất ô tô và xe máy điện thuộc Tập đoàn Vingroup"
+    },
+    {
+      "from": "org:vincom-retail",
+      "type": "operates",
+      "to": "brand:vincom",
+      "props": {},
+      "confidence": 0.95,
+      "source_url": "https://vincom.com.vn",
+      "evidence": "Vincom Retail vận hành chuỗi trung tâm thương mại Vincom"
+    },
+    {
+      "from": "org:vinhomes",
+      "type": "develops",
+      "to": "proj:times-city",
+      "props": {"valid_from": "2011"},
+      "confidence": 0.96,
+      "source_url": "https://vinhomes.vn",
+      "evidence": "Khu đô thị Vinhomes Times City do Vinhomes phát triển và vận hành"
+    },
+    {
+      "from": "org:vinhomes",
+      "type": "develops",
+      "to": "proj:vinhomes-ocean-park",
+      "props": {"valid_from": "2018"},
+      "confidence": 0.96,
+      "source_url": "https://vinhomes.vn",
+      "evidence": "Đại đô thị Vinhomes Ocean Park do Vinhomes phát triển"
+    },
+    {
+      "from": "org:vinhomes",
+      "type": "develops",
+      "to": "proj:vinhomes-smart-city",
+      "props": {"valid_from": "2018"},
+      "confidence": 0.96,
+      "source_url": "https://vinhomes.vn",
+      "evidence": "Đại đô thị Vinhomes Smart City do Vinhomes phát triển"
+    },
+    {
+      "from": "org:vinhomes",
+      "type": "develops",
+      "to": "proj:vinhomes-central-park",
+      "props": {"valid_from": "2014"},
+      "confidence": 0.96,
+      "source_url": "https://vinhomes.vn",
+      "evidence": "Khu đô thị Vinhomes Central Park do Vinhomes phát triển tại TP.HCM"
+    },
+    {
+      "from": "proj:vincom-times-city",
+      "type": "part_of",
+      "to": "proj:times-city",
+      "props": {},
+      "confidence": 0.95,
+      "source_url": "https://vincom.com.vn/vincom-mega-mall-times-city",
+      "evidence": "TTTM Vincom Mega Mall Times City nằm trong quần thể Khu đô thị Times City (458 Minh Khai)"
+    },
+    {
+      "from": "proj:times-city",
+      "type": "hosts",
+      "to": "event:nhac-nuoc-times-city",
+      "props": {},
+      "confidence": 0.92,
+      "source_url": "https://vincom.com.vn/vincom-mega-mall-times-city",
+      "evidence": "Quảng trường nhạc nước trung tâm thuộc Khu đô thị Times City"
+    },
+    {
+      "from": "proj:times-city",
+      "type": "hosts",
+      "to": "event:hoi-cho-xuan-times-city",
+      "props": {},
+      "confidence": 0.90,
+      "source_url": "https://vincom.com.vn/vincom-mega-mall-times-city",
+      "evidence": "Hoạt động hội chợ lễ hội thương mại tổ chức tại quảng trường & TTTM Times City"
+    },
+    {
+      "from": "proj:vinhomes-ocean-park",
+      "type": "hosts",
+      "to": "event:le-hoi-anh-sang-ocean-park",
+      "props": {},
+      "confidence": 0.92,
+      "source_url": "https://vinhomes.vn",
+      "evidence": "Sự kiện lễ hội cộng đồng tổ chức tại Vinhomes Ocean Park"
+    },
+    {
+      "from": "org:vingroup",
+      "type": "sponsors",
+      "to": "event:vinfuture-prize",
+      "props": {"role": "Nhà sáng lập & Tài trợ chính", "valid_from": "2020"},
+      "confidence": 0.98,
+      "source_url": "https://vinfutureprize.org",
+      "evidence": "Quỹ VinFuture do ông Phạm Nhật Vượng và Tập đoàn Vingroup sáng lập tài trợ"
+    },
+    {
+      "from": "person:pham-nhat-vuong",
+      "type": "participates_in",
+      "to": "event:vinfuture-prize",
+      "props": {"role": "Đồng sáng lập Giải thưởng"},
+      "confidence": 0.98,
+      "source_url": "https://vinfutureprize.org/about/",
+      "evidence": "Ông Phạm Nhật Vượng đồng sáng lập và tham dự Lễ trao giải VinFuture"
+    },
+    {
+      "from": "org:vinfast",
+      "type": "produces",
+      "to": "prod:vinfast-vf8",
+      "props": {"valid_from": "2022"},
+      "confidence": 0.98,
+      "source_url": "https://vinfastauto.com",
+      "evidence": "Mô tả Xanh SM Luxury sử dụng xe điện VinFast VF 8 trong branch_E.jsonl"
+    },
+    {
+      "from": "org:vinfast",
+      "type": "supplies",
+      "to": "org:xanh-sm",
+      "props": {"valid_from": "2023-03"},
+      "confidence": 0.96,
+      "source_url": "https://www.xanhsm.com",
+      "evidence": "Mô tả bản ghi Xanh SM trong branch_E.jsonl: sử dụng 100% xe điện VinFast"
+    },
+    {
+      "from": "org:xanh-sm",
+      "type": "founded_by",
+      "to": "person:pham-nhat-vuong",
+      "props": {"valid_from": "2023-03-06"},
+      "confidence": 0.98,
+      "source_url": "https://www.xanhsm.com",
+      "evidence": "Trích nguyên văn branch_E.jsonl: thành lập ngày 6/3/2023 bởi Chủ tịch Tập đoàn Vingroup Phạm Nhật Vượng"
+    },
+    {
+      "from": "person:truong-gia-binh",
+      "type": "holds_position",
+      "to": "org:fpt",
+      "props": {"role": "Chủ tịch HĐQT", "valid_from": "1988"},
+      "confidence": 0.98,
+      "source_url": "https://fpt.com/vi/ve-fpt/ban-lanh-dao",
+      "evidence": "Thông tin Ban lãnh đạo Tập đoàn FPT"
+    },
+    {
+      "from": "org:fpt",
+      "type": "organizes",
+      "to": "event:fpt-techday",
+      "props": {"valid_from": "2013"},
+      "confidence": 0.98,
+      "source_url": "https://techday.fpt.com",
+      "evidence": "Diễn đàn công nghệ thường niên do Tập đoàn FPT tổ chức"
+    },
+    {
+      "from": "person:nguyen-dang-quang",
+      "type": "holds_position",
+      "to": "org:masan-group",
+      "props": {"role": "Chủ tịch HĐQT"},
+      "confidence": 0.98,
+      "source_url": "https://masangroup.com",
+      "evidence": "Thông tin quản trị Tập đoàn Masan"
+    },
+    {
+      "from": "org:wincommerce",
+      "type": "subsidiary_of",
+      "to": "org:masan-group",
+      "props": {"valid_from": "2019-12"},
+      "confidence": 0.98,
+      "source_url": "https://masangroup.com",
+      "evidence": "Trích branch_E.jsonl: WinMart do WinCommerce (thuộc Tập đoàn Masan) vận hành"
+    },
+    {
+      "from": "org:wincommerce",
+      "type": "operates",
+      "to": "brand:winmart",
+      "props": {"valid_from": "2019-12"},
+      "confidence": 0.98,
+      "source_url": "https://winmart.vn",
+      "evidence": "Trích branch_E.jsonl: chuỗi WinMart do WinCommerce vận hành"
+    },
+    {
+      "from": "person:dang-le-nguyen-vu",
+      "type": "holds_position",
+      "to": "org:trung-nguyen-legend",
+      "props": {"role": "Chủ tịch HĐQT & Nhà sáng lập", "valid_from": "1996"},
+      "confidence": 0.98,
+      "source_url": "https://trungnguyenlegend.com",
+      "evidence": "Lịch sử Tập đoàn Trung Nguyên Legend"
+    },
+    {
+      "from": "org:trung-nguyen-legend",
+      "type": "sponsors",
+      "to": "event:le-hoi-ca-phe-bmt",
+      "props": {"role": "Nhà tài trợ Đặc biệt"},
+      "confidence": 0.95,
+      "source_url": "https://lehoicaphe.vn",
+      "evidence": "Trung Nguyên Legend đồng hành và tài trợ Lễ hội Cà phê Buôn Ma Thuột"
+    }
+  ]
+}

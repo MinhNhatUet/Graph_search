@@ -1,0 +1,56 @@
+[
+ {
+  "id": "fpt telecom",
+  "name": "FPT Telecom",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "fpt",
+  "name": "Công ty Cổ phần FPT (FPT Corporation)",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "data center",
+  "name": "Data Center",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "speedx",
+  "name": "SpeedX",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lead the speed dẫn đầu tốc độ",
+  "name": "Lead the Speed - Dẫn đầu tốc độ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "jasmine international",
+  "name": "Jasmine International",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "monomax",
+  "name": "Monomax",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "opennet",
+  "name": "OpenNet",
+  "aliases": [],
+  "attrs": {}
+ }
+]

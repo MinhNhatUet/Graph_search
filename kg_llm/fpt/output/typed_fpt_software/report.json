@@ -1,0 +1,18 @@
+{
+ "raw_relations": 2,
+ "edges": 2,
+ "nodes": 3,
+ "dropped": {},
+ "by_type": {
+  "subsidiary_of": 1,
+  "founded_by": 1
+ },
+ "status": {
+  "candidate": 2
+ },
+ "tokens": {
+  "in": 16244,
+  "out": 980,
+  "calls": 1
+ }
+}

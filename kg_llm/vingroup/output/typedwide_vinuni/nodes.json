@@ -1,0 +1,94 @@
+[
+ {
+  "id": "trường đại học vinuni",
+  "name": "Trường Đại học VinUni",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "việt nam",
+  "name": "Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vingroup",
+  "name": "Tập đoàn Vingroup",
+  "aliases": [
+   "Vingroup"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "trường kinh doanh cornell sc johnson",
+  "name": "Trường Kinh doanh Cornell SC Johnson",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học cornell",
+  "name": "Đại học Cornell",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học pennsylvania",
+  "name": "Đại học Pennsylvania",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "david bangsberg",
+  "name": "David Bangsberg",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "trung tâm sức khỏe toàn cầu",
+  "name": "Trung tâm Sức khỏe Toàn cầu",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "viện khoa học sức khỏe",
+  "name": "Viện Khoa học Sức khỏe",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinuni",
+  "name": "VinUni",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "yap peng tan",
+  "name": "Yap-Peng Tan",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học công nghệ nanyang",
+  "name": "Đại học Công nghệ Nanyang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "singapore",
+  "name": "Singapore",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "gia lâm",
+  "name": "Gia Lâm",
+  "aliases": [],
+  "attrs": {}
+ }
+]

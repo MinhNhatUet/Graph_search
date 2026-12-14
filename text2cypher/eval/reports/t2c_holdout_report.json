@@ -1,0 +1,174 @@
+{
+ "n": 16,
+ "EA": 1.0,
+ "EA_by_type": {
+  "fixed": "5/5",
+  "implicit": "5/5",
+  "nested": "5/5",
+  "recursive": "1/1"
+ },
+ "t2c_ms_mean": 0.5,
+ "t2c_ms_max": 1.5,
+ "items": [
+  {
+   "id": "H01",
+   "type": "implicit",
+   "q": "Có bao nhiêu bệnh viện ở Hà Nội?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nWHERE t.subtype = $subtype0\nMATCH (t)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a1:Location)\nWHERE a1.name IN $name1 AND a1.level = $level2\nRETURN count(DISTINCT t) AS so_luong",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "H02",
+   "type": "fixed",
+   "q": "Những thương hiệu nào thuộc Tập đoàn FPT?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nMATCH (t)-[:BRAND_OF|BRANCH_OF]-(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 6,
+   "gold": 6
+  },
+  {
+   "id": "H03",
+   "type": "implicit",
+   "q": "Liệt kê các cửa hàng Pharmacity ở quận Hoàn Kiếm",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nMATCH (t)-[:BRANCH_OF]->(a1:Brand)\nWHERE a1.name IN $name0\nMATCH (t)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a2:Location)\nWHERE a2.name IN $name1 AND a2.level = $level2\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 6,
+   "gold": 6
+  },
+  {
+   "id": "H04",
+   "type": "nested",
+   "q": "Tỉnh nào có nhiều hợp tác xã nhất?",
+   "ok": true,
+   "cypher": "MATCH (t:Location)\nWHERE t.level = $level0 AND t.era <> 'pre2025'\nWITH DISTINCT t\nWITH t, size(COLLECT { MATCH (t)<-[:MERGED_INTO*0..1]-(:Location)<-[:PART_OF_REGION*0..3]-(:Location)<-[:LOCATED_IN]-(v1:Organization) WHERE v1.subtype = $subtype1 RETURN DISTINCT v1 }) AS so_luong\nORDER BY so_luong DESC\nRETURN t.name AS ten, t.id AS id, so_luong\nLIMIT $limit",
+   "retried": false,
+   "got": 25,
+   "gold": 25
+  },
+  {
+   "id": "H05",
+   "type": "nested",
+   "q": "Có bao nhiêu thương hiệu có cửa hàng ở cả Hà Nội và TP.HCM?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nMATCH (t)<-[:BRANCH_OF]-(v1:Organization)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a2:Location)\nWHERE a2.name IN $name0 AND a2.level = $level1\nMATCH (t)<-[:BRANCH_OF]-(v4:Organization)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a3:Location)\nWHERE a3.name IN $name2 AND a3.level = $level3\nRETURN count(DISTINCT t) AS so_luong",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "H06",
+   "type": "nested",
+   "q": "Thương hiệu nào có ít hơn 5 cửa hàng?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nWHERE size(COLLECT { MATCH (t)<-[:BRANCH_OF]-(v1:Organization) RETURN DISTINCT v1 }) < $n0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 76,
+   "gold": 76
+  },
+  {
+   "id": "H07",
+   "type": "fixed",
+   "q": "Dự án nào do Vinhomes phát triển?",
+   "ok": true,
+   "cypher": "MATCH (t:Project)\nMATCH (t)<-[:DEVELOPS]-(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 4,
+   "gold": 4
+  },
+  {
+   "id": "H08",
+   "type": "implicit",
+   "q": "Những sự kiện nào được tổ chức ở Hà Nội?",
+   "ok": true,
+   "cypher": "MATCH (t:Event)\nMATCH (t)-[:HELD_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a1:Location)\nWHERE a1.name IN $name0 AND a1.level = $level1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 7,
+   "gold": 7
+  },
+  {
+   "id": "H09",
+   "type": "implicit",
+   "q": "Các nhà hàng trong Royal City",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nWHERE t.subtype = $subtype0\nMATCH (t)-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]->(a1:Project)\nWHERE a1.name IN $name1\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 11,
+   "gold": 11
+  },
+  {
+   "id": "H10",
+   "type": "nested",
+   "q": "Thương hiệu nào có cửa hàng ở Royal City nhưng không có cửa hàng ở Times City?",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nWHERE NOT EXISTS { MATCH (t)<-[:BRANCH_OF]-(v3:Organization)-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]->(a4:Project) WHERE a4.name IN $name1 }\nMATCH (t)<-[:BRANCH_OF]-(v1:Organization)-[:DEVELOPS|INVESTS_IN|OPERATES|OPERATES_IN]->(a2:Project)\nWHERE a2.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 6,
+   "gold": 6
+  },
+  {
+   "id": "H11",
+   "type": "fixed",
+   "q": "Ai là người sáng lập Masan Group?",
+   "ok": true,
+   "cypher": "MATCH (t:Person)\nMATCH (t)<-[:FOUNDED_BY]-(a1:Organization)\nWHERE a1.name IN $name0\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 0,
+   "gold": 0
+  },
+  {
+   "id": "H12",
+   "type": "fixed",
+   "q": "Có bao nhiêu văn phòng luật ở TP.HCM?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nWHERE t.subtype = $subtype0\nMATCH (t)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a1:Location)\nWHERE a1.name IN $name1 AND a1.level = $level2\nRETURN count(DISTINCT t) AS so_luong",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "H13",
+   "type": "nested",
+   "q": "Top 3 thương hiệu có nhiều cửa hàng ở Đà Nẵng nhất",
+   "ok": true,
+   "cypher": "MATCH (t:Brand)\nWITH DISTINCT t\nWITH t, size(COLLECT { MATCH (t)<-[:BRANCH_OF]-(v1:Organization)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a2:Location) WHERE a2.name IN $name0 AND a2.level = $level1 RETURN DISTINCT v1 }) AS so_luong\nORDER BY so_luong DESC\nRETURN t.name AS ten, t.id AS id, so_luong\nLIMIT $limit",
+   "retried": false,
+   "got": 3,
+   "gold": 3
+  },
+  {
+   "id": "H14",
+   "type": "implicit",
+   "q": "Những tập đoàn nào có thương hiệu có trên 500 cửa hàng?",
+   "ok": true,
+   "cypher": "MATCH (t:Organization)\nWHERE t.subtype = $subtype0 AND EXISTS { MATCH (t)-[:OPERATES|BRAND_OF]-(v1:Brand) WHERE size(COLLECT { MATCH (v1)<-[:BRANCH_OF]-(v2:Organization) RETURN DISTINCT v2 }) > $n1 }\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 4,
+   "gold": 4
+  },
+  {
+   "id": "H15",
+   "type": "recursive",
+   "q": "Mối liên hệ giữa Tập đoàn Vingroup và Jollibee Foods Corporation",
+   "ok": true,
+   "cypher": "MATCH (a:Organization), (b:Organization) WHERE a.name IN $name0 AND b.name IN $name1\nMATCH p = SHORTEST 1 (a)-[:ACQUIRED|BRANCH_OF|BRAND_OF|DEVELOPS|ENDORSES|FOUNDED_BY|HOLDS_POSITION|HOSTS|INVESTS_IN|MEMBER_OF|OPERATES|OPERATES_IN|ORGANIZES|OWNS|PARTICIPATES_IN|PARTNER_OF|PART_OF|PRODUCES|RELATED_TO|SPONSORS|SUBSIDIARY_OF|SUPPLIES|WORKS_FOR]-{1,8}(b)\nRETURN [x IN nodes(p) | x.name] AS chuoi_thuc_the, [r IN relationships(p) | type(r)] AS chuoi_quan_he\nORDER BY size(chuoi_quan_he)\nLIMIT $limit",
+   "retried": false,
+   "got": 1,
+   "gold": 1
+  },
+  {
+   "id": "H16",
+   "type": "fixed",
+   "q": "Các làng nghề ở Hà Nội",
+   "ok": true,
+   "cypher": "MATCH (t:Facility)\nWHERE t.subtype = $subtype0\nMATCH (t)-[:LOCATED_IN]->(:Location)-[:PART_OF_REGION*0..3]->(:Location)-[:MERGED_INTO*0..1]->(a1:Location)\nWHERE a1.name IN $name1 AND a1.level = $level2\nRETURN DISTINCT t.name AS ten, t.id AS id\nLIMIT $limit",
+   "retried": false,
+   "got": 94,
+   "gold": 94
+  }
+ ]
+}

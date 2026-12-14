@@ -1,0 +1,3577 @@
+[
+ {
+  "s": "FPT",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "Đại học FPT",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đại học fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Đại học FPT",
+  "r": "founded_by",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đại học fpt",
+   "founded_by",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Lê Trường Tùng",
+  "r": "holds_position",
+  "o": "Đại học FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "lê trường tùng",
+   "holds_position",
+   "đại học fpt"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "Đại học FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "đại học fpt"
+  ]
+ },
+ {
+  "s": "Texas Pacific Group (TPG)",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "texas pacific group",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Intel Capital",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "intel capital",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "TPG Ventures",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "tpg ventures",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "partner_of",
+  "o": "Microsoft",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "partner_of",
+   "microsoft"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Thành Nam",
+  "r": "holds_position",
+  "o": "Công ty TNHH Phần mềm FPT (FPT Software)",
+  "title": null,
+  "decision": "n",
+  "reason": "duplicate_or_missing_former",
+  "key": [
+   "nguyễn thành nam",
+   "holds_position",
+   "phần mềm fpt"
+  ]
+ },
+ {
+  "s": "Bùi Quang Ngọc",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "bùi quang ngọc",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Công ty TNHH Bán lẻ FPT",
+  "r": "founded_by",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "bán lẻ fpt",
+   "founded_by",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "founded_by",
+  "o": "Nguyễn Thành Nam",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "founded_by",
+   "nguyễn thành nam"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "founded_by",
+  "o": "Bùi Quang Ngọc",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "founded_by",
+   "bùi quang ngọc"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "owns",
+   "bán lẻ kỹ thuật số fpt"
+  ]
+ },
+ {
+  "s": "Tập đoàn Synnex",
+  "r": "owns",
+  "o": "Công ty Cổ phần Thương mại FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "synnex",
+   "owns",
+   "thương mại fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "FPT Retail",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "fpt",
+   "owns",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Nguyễn Văn Khoa",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nguyễn văn khoa",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Văn Khoa",
+  "r": "holds_position",
+  "o": "Công ty TNHH Hệ thống Thông tin FPT (FPT IS)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nguyễn văn khoa",
+   "holds_position",
+   "hệ thống thông tin fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "partner_of",
+  "o": "Mila",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "partner_of",
+   "mila"
+  ]
+ },
+ {
+  "s": "FPT Software (xuất khẩu phần mềm)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt software",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Automotive",
+  "r": "founded_by",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt automotive",
+   "founded_by",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT IS (FPT Information System)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt is",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Công ty CP FPT Smart Cloud",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt smart cloud",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Digital",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt digital",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "bán lẻ kỹ thuật số fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Thành Nam",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nguyễn thành nam",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Thành Nam",
+  "r": "holds_position",
+  "o": "FPT Software (xuất khẩu phần mềm)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nguyễn thành nam",
+   "holds_position",
+   "fpt software"
+  ]
+ },
+ {
+  "s": "Đỗ Cao Bảo",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đỗ cao bảo",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Đỗ Cao Bảo",
+  "r": "holds_position",
+  "o": "FPT IS (FPT Information System)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đỗ cao bảo",
+   "holds_position",
+   "fpt is"
+  ]
+ },
+ {
+  "s": "Trương Đình Anh",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "trương đình anh",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trương Đình Anh",
+  "r": "holds_position",
+  "o": "FPT Telecom",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "trương đình anh",
+   "holds_position",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "Hoàng Nam Tiến",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "hoàng nam tiến",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Hoàng Nam Tiến",
+  "r": "holds_position",
+  "o": "FPT Software (xuất khẩu phần mềm)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "hoàng nam tiến",
+   "holds_position",
+   "fpt software"
+  ]
+ },
+ {
+  "s": "Hoàng Nam Tiến",
+  "r": "holds_position",
+  "o": "FPT Telecom",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "hoàng nam tiến",
+   "holds_position",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "Đinh Tiến Dũng",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đinh tiến dũng",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Mai Thu Huyền",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "mai thu huyền",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Ngọc Kiều Duy",
+  "r": "holds_position",
+  "o": "FPT Media",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "nguyễn ngọc kiều duy",
+   "holds_position",
+   "fpt media"
+  ]
+ },
+ {
+  "s": "Nguyễn Ngọc Kiều Duy",
+  "r": "member_of",
+  "o": "Đại học FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nguyễn ngọc kiều duy",
+   "member_of",
+   "đại học fpt"
+  ]
+ },
+ {
+  "s": "Tổ chức Giáo dục FPT",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "tổ chức giáo dục fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Tổ chức Giáo dục FPT",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "tổ chức giáo dục fpt",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "Tổ chức Giáo dục FPT",
+  "r": "partner_of",
+  "o": "Đại học Greenwich",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "tổ chức giáo dục fpt",
+   "partner_of",
+   "đại học greenwich"
+  ]
+ },
+ {
+  "s": "Trường phổ thông liên cấp FPT Vinh",
+  "r": "founded_by",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "trường phổ thông liên cấp fpt vinh",
+   "founded_by",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trường phổ thông liên cấp FPT Vinh",
+  "r": "located_in",
+  "o": "Nghệ An",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "trường phổ thông liên cấp fpt vinh",
+   "located_in",
+   "nghệ an"
+  ]
+ },
+ {
+  "s": "CDIO",
+  "r": "member_of",
+  "o": "Hiệp hội CDIO thế giới",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "cdio",
+   "member_of",
+   "hiệp hội cdio thế giới"
+  ]
+ },
+ {
+  "s": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "r": "acquired",
+  "o": "Nhà thuốc Long Châu",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "bán lẻ kỹ thuật số fpt",
+   "acquired",
+   "nhà thuốc long châu"
+  ]
+ },
+ {
+  "s": "Công ty CP Dược phẩm FPT Long Châu",
+  "r": "founded_by",
+  "o": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "dược phẩm fpt long châu",
+   "founded_by",
+   "bán lẻ kỹ thuật số fpt"
+  ]
+ },
+ {
+  "s": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "r": "owns",
+  "o": "Công ty CP Dược phẩm FPT Long Châu",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "bán lẻ kỹ thuật số fpt",
+   "owns",
+   "dược phẩm fpt long châu"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nhà thuốc long châu",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "Creador",
+  "r": "owns",
+  "o": "Công ty CP Dược phẩm FPT Long Châu",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "creador",
+   "owns",
+   "dược phẩm fpt long châu"
+  ]
+ },
+ {
+  "s": "Nguyễn Bạch Điệp",
+  "r": "holds_position",
+  "o": "FPT Retail",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nguyễn bạch điệp",
+   "holds_position",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Hoàng Trung Kiên",
+  "r": "holds_position",
+  "o": "FPT Retail",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "hoàng trung kiên",
+   "holds_position",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 673",
+  "r": "located_in",
+  "o": "Đắk Lắk",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nhà thuốc long châu 673",
+   "located_in",
+   "đắk lắk"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 629",
+  "r": "located_in",
+  "o": "Lâm Đồng",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nhà thuốc long châu 629",
+   "located_in",
+   "lâm đồng"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 396",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nhà thuốc long châu 396",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "nhà thuốc long châu",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Nhà thuốc số 870",
+  "r": "branch_of",
+  "o": "Công ty CP Dược phẩm FPT Long Châu",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nhà thuốc số 870",
+   "branch_of",
+   "dược phẩm fpt long châu"
+  ]
+ },
+ {
+  "s": "Nhà thuốc số 870",
+  "r": "located_in",
+  "o": "Sơn La",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nhà thuốc số 870",
+   "located_in",
+   "sơn la"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 632",
+  "r": "located_in",
+  "o": "Khánh Hòa",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "nhà thuốc long châu 632",
+   "located_in",
+   "khánh hòa"
+  ]
+ },
+ {
+  "s": "Công ty CP Viễn thông FPT (FPT Cloud - FPT Smart Cloud)",
+  "r": "owns",
+  "o": "FPT Play",
+  "title": null,
+  "decision": "n",
+  "reason": "linked_to_wrong_base_node",
+  "key": [
+   "viễn thông fpt",
+   "owns",
+   "fpt play"
+  ]
+ },
+ {
+  "s": "Công ty CP Viễn thông FPT (FPT Cloud - FPT Smart Cloud)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "n",
+  "reason": "linked_to_wrong_base_node",
+  "key": [
+   "viễn thông fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "TikTok",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "tiktok"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "VPF",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "vpf"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "đài tiếng nói nhân dân thành phố hồ chí minh"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "TCL",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "tcl"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "n",
+  "reason": "duplicate_after_merge",
+  "key": [
+   "fpt retail",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "owns",
+  "o": "FPT Shop (online)",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt retail",
+   "owns",
+   "fpt shop"
+  ]
+ },
+ {
+  "s": "FPT Pharma",
+  "r": "subsidiary_of",
+  "o": "FPT Retail",
+  "title": null,
+  "decision": "n",
+  "reason": "duplicate_after_merge",
+  "key": [
+   "fpt pharma",
+   "subsidiary_of",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "FPT Shop (online)",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt shop",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "FPT Pharma",
+  "r": "owns",
+  "o": "Nhà thuốc Long Châu",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt pharma",
+   "owns",
+   "nhà thuốc long châu"
+  ]
+ },
+ {
+  "s": "Công ty CP Dược phẩm FPT Long Châu",
+  "r": "subsidiary_of",
+  "o": "FPT Retail",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "dược phẩm fpt long châu",
+   "subsidiary_of",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "owns",
+  "o": "Công ty CP Dược phẩm FPT Long Châu",
+  "title": null,
+  "decision": "n",
+  "reason": "duplicate_after_merge",
+  "key": [
+   "fpt retail",
+   "owns",
+   "dược phẩm fpt long châu"
+  ]
+ },
+ {
+  "s": "FPT Software (xuất khẩu phần mềm)",
+  "r": "subsidiary_of",
+  "o": "FPT Corporation",
+  "title": null,
+  "decision": "n",
+  "reason": "duplicate_after_merge",
+  "key": [
+   "fpt software",
+   "subsidiary_of",
+   "fpt corporation"
+  ]
+ },
+ {
+  "s": "FPT University",
+  "r": "founded_by",
+  "o": "FPT Software (xuất khẩu phần mềm)",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "fpt university",
+   "founded_by",
+   "fpt software"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt telecom",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Đại học FPT",
+  "r": "subsidiary_of",
+  "o": "FPT Telecom",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "đại học fpt",
+   "subsidiary_of",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt telecom",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt telecom",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "Trí tuệ Việt Nam",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "trí tuệ việt nam",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Trí tuệ Việt Nam",
+  "r": "located_in",
+  "o": "TP.HCM",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "trí tuệ việt nam",
+   "located_in",
+   "tp hcm"
+  ]
+ },
+ {
+  "s": "Trí tuệ Việt Nam",
+  "r": "located_in",
+  "o": "Đà Nẵng",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "trí tuệ việt nam",
+   "located_in",
+   "đà nẵng"
+  ]
+ },
+ {
+  "s": "Trí tuệ Việt Nam",
+  "r": "located_in",
+  "o": "Cần Thơ",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "trí tuệ việt nam",
+   "located_in",
+   "cần thơ"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "partner_of",
+  "o": "Monomax",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt telecom",
+   "partner_of",
+   "monomax"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "owns",
+  "o": "Asia-America Gateway (AAG)",
+  "title": null,
+  "decision": "n",
+  "reason": "wrong_content",
+  "key": [
+   "fpt telecom",
+   "owns",
+   "asia america gateway"
+  ]
+ },
+ {
+  "s": "OpenNet",
+  "r": "subsidiary_of",
+  "o": "FPT Telecom",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "opennet",
+   "subsidiary_of",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "Đại học FPT",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đại học fpt",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "Đại học FPT",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "fpt",
+   "owns",
+   "đại học fpt"
+  ]
+ },
+ {
+  "s": "Đại học FPT",
+  "r": "partner_of",
+  "o": "Tập đoàn Giáo dục Sengsavanh",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đại học fpt",
+   "partner_of",
+   "giáo dục sengsavanh"
+  ]
+ },
+ {
+  "s": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "r": "located_in",
+  "o": "Gia Lai",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "phân hiệu trường đại học fpt tại tỉnh gia lai",
+   "located_in",
+   "gia lai"
+  ]
+ },
+ {
+  "s": "Đại học FPT",
+  "r": "subsidiary_of",
+  "o": "FPT Edu",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đại học fpt",
+   "subsidiary_of",
+   "fpt edu"
+  ]
+ },
+ {
+  "s": "Đại học FPT",
+  "r": "member_of",
+  "o": "Mạng lưới các trường Đại học Đông Nam Á",
+  "title": null,
+  "decision": "y",
+  "reason": "",
+  "key": [
+   "đại học fpt",
+   "member_of",
+   "mạng lưới các trường đại học đông nam á"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "acquired",
+  "o": "Nhà thuốc Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt retail",
+   "acquired",
+   "nhà thuốc long châu"
+  ]
+ },
+ {
+  "s": "Công ty CP Dược phẩm FPT Long Châu",
+  "r": "founded_by",
+  "o": "FPT Retail",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "dược phẩm fpt long châu",
+   "founded_by",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Trường Đại học FPT",
+  "r": "founded_by",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường đại học fpt",
+   "founded_by",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Base.vn",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "base vn",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Cardinal Peak",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "cardinal peak",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Creador",
+  "r": "invests_in",
+  "o": "Công ty CP Dược phẩm FPT Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "creador",
+   "invests_in",
+   "dược phẩm fpt long châu"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "invests_in",
+  "o": "AOSIS",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "invests_in",
+   "aosis"
+  ]
+ },
+ {
+  "s": "Intertec International",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "intertec international",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Landing AI",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "landing ai",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Viện Đào tạo Quốc tế FPT TP.HCM",
+  "r": "invests_in",
+  "o": "Trung tâm Đào tạo và Nghiên cứu công nghệ Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "viện đào tạo quốc tế fpt tp hcm",
+   "invests_in",
+   "trung tâm đào tạo và nghiên cứu công nghệ đại học fpt"
+  ]
+ },
+ {
+  "s": "Trường Cao đẳng Công nghệ Hà Nội (HITECH)",
+  "r": "member_of",
+  "o": "Trường Cao đẳng FPT Polytechnic",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_attribute",
+  "bad_attr": "since",
+  "key": [
+   "trường cao đẳng công nghệ hà nội",
+   "member_of",
+   "trường cao đẳng fpt polytechnic"
+  ]
+ },
+ {
+  "s": "Trường THPT FPT Cần Thơ",
+  "r": "member_of",
+  "o": "FPT Education",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường thpt fpt cần thơ",
+   "member_of",
+   "fpt education"
+  ]
+ },
+ {
+  "s": "Trường THPT FPT Quy Nhơn",
+  "r": "member_of",
+  "o": "FPT Education",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường thpt fpt quy nhơn",
+   "member_of",
+   "fpt education"
+  ]
+ },
+ {
+  "s": "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+  "r": "member_of",
+  "o": "FPT Education",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường tiểu học thcs thpt fpt đà nẵng",
+   "member_of",
+   "fpt education"
+  ]
+ },
+ {
+  "s": "Trường Đại học FPT",
+  "r": "member_of",
+  "o": "Mạng lưới các trường Đại học Đông Nam Á",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường đại học fpt",
+   "member_of",
+   "mạng lưới các trường đại học đông nam á"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "LTS, Inc.",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "owns",
+   "lts inc"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "Trường Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "owns",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "owns",
+  "o": "Giải bóng đá Ngoại hạng Anh",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "fpt play",
+   "owns",
+   "giải bóng đá ngoại hạng anh"
+  ]
+ },
+ {
+  "s": "Intellinet Consulting",
+  "r": "owns",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "intellinet consulting",
+   "owns",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Education",
+  "r": "partner_of",
+  "o": "Đại học Công nghệ Swinburne",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt education",
+   "partner_of",
+   "đại học công nghệ swinburne"
+  ]
+ },
+ {
+  "s": "Công ty TNHH Giáo dục FPT",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "giáo dục fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Cục Quản lý Dược",
+  "r": "subsidiary_of",
+  "o": "Bộ Y tế",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "cục quản lý dược",
+   "subsidiary_of",
+   "bộ y tế"
+  ]
+ },
+ {
+  "s": "FPT Investment",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt investment",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Online",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt online",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT School",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt school",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT University",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "fpt university",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nhà thuốc số 870",
+  "r": "subsidiary_of",
+  "o": "Công ty CP Dược phẩm FPT Long Châu",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc số 870",
+   "subsidiary_of",
+   "dược phẩm fpt long châu"
+  ]
+ },
+ {
+  "s": "Trường Đại học FPT",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường đại học fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trường Đại học FPT",
+  "r": "subsidiary_of",
+  "o": "FPT Edu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường đại học fpt",
+   "subsidiary_of",
+   "fpt edu"
+  ]
+ },
+ {
+  "s": "Viện Quản trị và Công nghệ FSB",
+  "r": "subsidiary_of",
+  "o": "Trường Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "viện quản trị và công nghệ fsb",
+   "subsidiary_of",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "Chi nhánh FPT Shop tại Linh Đàm",
+  "r": "branch_of",
+  "o": "FPT Shop",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "chi nhánh fpt shop tại linh đàm",
+   "branch_of",
+   "fpt shop"
+  ]
+ },
+ {
+  "s": "Cửa hàng FPT số 20 Đông Các",
+  "r": "branch_of",
+  "o": "FPT Shop",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "cửa hàng fpt số 20 đông các",
+   "branch_of",
+   "fpt shop"
+  ]
+ },
+ {
+  "s": "FPT Shop - Số 1 Kim Đồng",
+  "r": "branch_of",
+  "o": "FPT Shop",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt shop số 1 kim đồng",
+   "branch_of",
+   "fpt shop"
+  ]
+ },
+ {
+  "s": "FPT Shop chi nhánh số 8 Láng Hạ",
+  "r": "branch_of",
+  "o": "FPT Shop",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt shop chi nhánh số 8 láng hạ",
+   "branch_of",
+   "fpt shop"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 396",
+  "r": "branch_of",
+  "o": "Nhà thuốc Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 396",
+   "branch_of",
+   "nhà thuốc long châu"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 576",
+  "r": "branch_of",
+  "o": "Nhà thuốc Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 576",
+   "branch_of",
+   "nhà thuốc long châu"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 629",
+  "r": "branch_of",
+  "o": "Nhà thuốc Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 629",
+   "branch_of",
+   "nhà thuốc long châu"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 673",
+  "r": "branch_of",
+  "o": "Nhà thuốc Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 673",
+   "branch_of",
+   "nhà thuốc long châu"
+  ]
+ },
+ {
+  "s": "Phân hiệu Trường Đại học FPT tại Thành phố Hồ Chí Minh",
+  "r": "branch_of",
+  "o": "Trường Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "phân hiệu trường đại học fpt tại thành phố hồ chí minh",
+   "branch_of",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "Phân hiệu Trường Đại học FPT tại thành phố Cần Thơ",
+  "r": "branch_of",
+  "o": "Trường Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "phân hiệu trường đại học fpt tại thành phố cần thơ",
+   "branch_of",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "Phân hiệu Trường Đại học FPT tại thành phố Đà Nẵng",
+  "r": "branch_of",
+  "o": "Trường Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "phân hiệu trường đại học fpt tại thành phố đà nẵng",
+   "branch_of",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "Phân hiệu Trường Đại học FPT tại tỉnh Gia Lai",
+  "r": "branch_of",
+  "o": "Trường Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "phân hiệu trường đại học fpt tại tỉnh gia lai",
+   "branch_of",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "cơ sở Viện Quản trị và Công nghệ FSB - Tp HCM",
+  "r": "branch_of",
+  "o": "Viện Quản trị và Công nghệ FSB",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "cơ sở viện quản trị và công nghệ fsb tp hcm",
+   "branch_of",
+   "viện quản trị và công nghệ fsb"
+  ]
+ },
+ {
+  "s": "cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+  "r": "branch_of",
+  "o": "Viện Quản trị và Công nghệ FSB",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "cơ sở viện quản trị và công nghệ fsb đà nẵng",
+   "branch_of",
+   "viện quản trị và công nghệ fsb"
+  ]
+ },
+ {
+  "s": "nhà thuốc FPT Long Châu tại thị trấn Di Linh",
+  "r": "branch_of",
+  "o": "FPT Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc fpt long châu tại thị trấn di linh",
+   "branch_of",
+   "fpt long châu"
+  ]
+ },
+ {
+  "s": "FPT Shop",
+  "r": "brand_of",
+  "o": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt shop",
+   "brand_of",
+   "bán lẻ kỹ thuật số fpt"
+  ]
+ },
+ {
+  "s": "FPT Shop",
+  "r": "brand_of",
+  "o": "FPT Retail",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "fpt shop",
+   "brand_of",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "founded_by",
+  "o": "Trương Gia Bình",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "founded_by",
+   "trương gia bình"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "founded_by",
+  "o": "Đỗ Cao Bảo",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "founded_by",
+   "đỗ cao bảo"
+  ]
+ },
+ {
+  "s": "Lê Trường Tùng",
+  "r": "holds_position",
+  "o": "Trường Đại học FPT",
+  "title": "Hiệu trưởng",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "lê trường tùng",
+   "holds_position",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "Mai Thu Huyền",
+  "r": "holds_position",
+  "o": "FPT Media",
+  "title": "Tổng giám đốc",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "mai thu huyền",
+   "holds_position",
+   "fpt media"
+  ]
+ },
+ {
+  "s": "Nguyễn Bạch Điệp",
+  "r": "holds_position",
+  "o": "Long Châu (nhà thuốc, FPT Retail)",
+  "title": "Tổng giám đốc hệ thống nhà thuốc và trung tâm tiêm chủng Long Châu",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nguyễn bạch điệp",
+   "holds_position",
+   "long châu"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "Trường Đại học FPT",
+  "title": "Chủ tịch Hội đồng Quản trị",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "trường đại học fpt"
+  ]
+ },
+ {
+  "s": "Trương Quý Hải",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "chánh văn phòng đoàn thể",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trương quý hải",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Chi nhánh FPT Shop tại Linh Đàm",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "chi nhánh fpt shop tại linh đàm",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Cửa hàng FPT số 20 Đông Các",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "cửa hàng fpt số 20 đông các",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt retail",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "FPT Shop - Số 1 Kim Đồng",
+  "r": "located_in",
+  "o": "Cao Bằng",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt shop số 1 kim đồng",
+   "located_in",
+   "cao bằng"
+  ]
+ },
+ {
+  "s": "FPT Shop chi nhánh số 8 Láng Hạ",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt shop chi nhánh số 8 láng hạ",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Trường THPT FPT Cần Thơ",
+  "r": "located_in",
+  "o": "Cần Thơ",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường thpt fpt cần thơ",
+   "located_in",
+   "cần thơ"
+  ]
+ },
+ {
+  "s": "Trường Tiểu học - THCS - THPT FPT Đà Nẵng",
+  "r": "located_in",
+  "o": "Đà Nẵng",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường tiểu học thcs thpt fpt đà nẵng",
+   "located_in",
+   "đà nẵng"
+  ]
+ },
+ {
+  "s": "Trường Đại học FPT",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường đại học fpt",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "cơ sở Viện Quản trị và Công nghệ FSB - Đà Nẵng",
+  "r": "located_in",
+  "o": "Đà Nẵng",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "cơ sở viện quản trị và công nghệ fsb đà nẵng",
+   "located_in",
+   "đà nẵng"
+  ]
+ },
+ {
+  "s": "Hoàng Nam Tiến",
+  "r": "member_of",
+  "o": "hội đồng sáng lập",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "hoàng nam tiến",
+   "member_of",
+   "hội đồng sáng lập"
+  ]
+ },
+ {
+  "s": "Trương Đình Anh",
+  "r": "member_of",
+  "o": "hội đồng sáng lập",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "trương đình anh",
+   "member_of",
+   "hội đồng sáng lập"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "partner_of",
+  "o": "Silvaco",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "partner_of",
+   "silvaco"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "partner_of",
+  "o": "TreSemi",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "partner_of",
+   "tresemi"
+  ]
+ },
+ {
+  "s": "Microsoft",
+  "r": "partner_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "microsoft",
+   "partner_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trường Đại học FPT",
+  "r": "partner_of",
+  "o": "Tập đoàn Giáo dục Sengsavanh",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường đại học fpt",
+   "partner_of",
+   "giáo dục sengsavanh"
+  ]
+ },
+ {
+  "s": "Công ty TNHH Bán lẻ FPT",
+  "r": "founded_by",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "bán lẻ fpt",
+   "founded_by",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Automotive",
+  "r": "founded_by",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt automotive",
+   "founded_by",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT University",
+  "r": "founded_by",
+  "o": "FPT Software (xuất khẩu phần mềm)",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "fpt university",
+   "founded_by",
+   "fpt software"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_attribute",
+  "bad_attr": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Intel Capital",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_attribute",
+  "bad_attr": "amount",
+  "key": [
+   "intel capital",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "TPG Ventures",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "tpg ventures",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Texas Pacific Group",
+  "r": "invests_in",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "texas pacific group",
+   "invests_in",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Công ty CP Viễn thông FPT (FPT Cloud - FPT Smart Cloud)",
+  "r": "owns",
+  "o": "FPT Play",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "viễn thông fpt",
+   "owns",
+   "fpt play"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "owns",
+   "bán lẻ kỹ thuật số fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "FPT Retail",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "owns",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "owns",
+  "o": "Công ty CP Dược phẩm FPT Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt retail",
+   "owns",
+   "dược phẩm fpt long châu"
+  ]
+ },
+ {
+  "s": "Tập đoàn Synnex",
+  "r": "owns",
+  "o": "Công ty Cổ phần Thương mại FPT (FPT Trading)",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "synnex",
+   "owns",
+   "thương mại fpt"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "TikTok",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "tiktok"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "VPF",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "vpf"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH)",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "đài tiếng nói nhân dân thành phố hồ chí minh"
+  ]
+ },
+ {
+  "s": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "bán lẻ kỹ thuật số fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Công ty CP Dược phẩm FPT Long Châu",
+  "r": "subsidiary_of",
+  "o": "FPT Retail",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "dược phẩm fpt long châu",
+   "subsidiary_of",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Công ty CP FPT Smart Cloud",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt smart cloud",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Công ty CP Viễn thông FPT (FPT Cloud - FPT Smart Cloud)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "viễn thông fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Digital",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt digital",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT IS (FPT Information System)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt is",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Pharma",
+  "r": "subsidiary_of",
+  "o": "FPT Retail",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "fpt pharma",
+   "subsidiary_of",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "fpt retail",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Software (xuất khẩu phần mềm)",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt software",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT Software (xuất khẩu phần mềm)",
+  "r": "subsidiary_of",
+  "o": "FPT Corporation",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "fpt software",
+   "subsidiary_of",
+   "fpt corporation"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt telecom",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "OpenNet",
+  "r": "subsidiary_of",
+  "o": "FPT Telecom",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "opennet",
+   "subsidiary_of",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "Tổ chức Giáo dục FPT",
+  "r": "subsidiary_of",
+  "o": "FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "tổ chức giáo dục fpt",
+   "subsidiary_of",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "founded_by",
+  "o": "Nguyễn Thành Nam",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "founded_by",
+   "nguyễn thành nam"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "founded_by",
+  "o": "Bùi Quang Ngọc",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "founded_by",
+   "bùi quang ngọc"
+  ]
+ },
+ {
+  "s": "Bùi Quang Ngọc",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng Giám đốc",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "bùi quang ngọc",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Bùi Quang Ngọc",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Phó Chủ tịch Hội đồng Quản trị",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "bùi quang ngọc",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Bùi Quang Ngọc",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng Giám đốc FPT",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "bùi quang ngọc",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Bùi Quang Ngọc",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Phó Chủ tịch HĐQT",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "bùi quang ngọc",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Bùi Quang Ngọc",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng giám đốc",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "bùi quang ngọc",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Hoàng Nam Tiến",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Ủy viên HĐQT",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "hoàng nam tiến",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Hoàng Nam Tiến",
+  "r": "holds_position",
+  "o": "FPT Software (xuất khẩu phần mềm)",
+  "title": "Chủ tịch",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "hoàng nam tiến",
+   "holds_position",
+   "fpt software"
+  ]
+ },
+ {
+  "s": "Hoàng Nam Tiến",
+  "r": "holds_position",
+  "o": "FPT Telecom",
+  "title": "Chủ tịch",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "hoàng nam tiến",
+   "holds_position",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "Hoàng Trung Kiên",
+  "r": "holds_position",
+  "o": "FPT Retail",
+  "title": "Tổng giám đốc",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "hoàng trung kiên",
+   "holds_position",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Nguyễn Bạch Điệp",
+  "r": "holds_position",
+  "o": "FPT Retail",
+  "title": "Chủ tịch Hội đồng Quản trị",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nguyễn bạch điệp",
+   "holds_position",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Nguyễn Thành Nam",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng Giám đốc",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nguyễn thành nam",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Thành Nam",
+  "r": "holds_position",
+  "o": "Công ty TNHH Phần mềm FPT (FPT Software)",
+  "title": "Chủ tịch HĐQT",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "nguyễn thành nam",
+   "holds_position",
+   "phần mềm fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Thành Nam",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng giám đốc",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "nguyễn thành nam",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Thành Nam",
+  "r": "holds_position",
+  "o": "FPT Software (xuất khẩu phần mềm)",
+  "title": "Chủ tịch",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nguyễn thành nam",
+   "holds_position",
+   "fpt software"
+  ]
+ },
+ {
+  "s": "Nguyễn Văn Khoa",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Phó Tổng Giám đốc FPT",
+  "decision": "n",
+  "reason": "wrong_attribute",
+  "bad_attr": "since",
+  "key": [
+   "nguyễn văn khoa",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Văn Khoa",
+  "r": "holds_position",
+  "o": "Công ty CP Hệ thống Thông tin FPT (FPT IS)",
+  "title": "Tổng Giám đốc Công ty TNHH Hệ thống Thông tin FPT",
+  "decision": "n",
+  "reason": "wrong_attribute",
+  "bad_attr": "since",
+  "key": [
+   "nguyễn văn khoa",
+   "holds_position",
+   "hệ thống thông tin fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Văn Khoa",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng Giám đốc FPT",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nguyễn văn khoa",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Nguyễn Văn Khoa",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng giám đốc",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "nguyễn văn khoa",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng Giám đốc",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Chủ tịch Hội đồng Quản trị",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Chủ tịch HĐQT",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trương Gia Bình",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng giám đốc",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "trương gia bình",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trương Đình Anh",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Tổng giám đốc",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trương đình anh",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Trương Đình Anh",
+  "r": "holds_position",
+  "o": "FPT Telecom",
+  "title": "Chủ tịch",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trương đình anh",
+   "holds_position",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "Đinh Tiến Dũng",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Trưởng ban Văn hóa Tinh thần",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "đinh tiến dũng",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Đỗ Cao Bảo",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Ủy viên HĐQT",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "đỗ cao bảo",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "Đỗ Cao Bảo",
+  "r": "holds_position",
+  "o": "FPT",
+  "title": "Phó Tổng giám đốc",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "đỗ cao bảo",
+   "holds_position",
+   "fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 396",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 396",
+   "located_in",
+   "hà nội"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 629",
+  "r": "located_in",
+  "o": "Lâm Đồng",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 629",
+   "located_in",
+   "lâm đồng"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 632",
+  "r": "located_in",
+  "o": "Khánh Hòa",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 632",
+   "located_in",
+   "khánh hòa"
+  ]
+ },
+ {
+  "s": "Nhà thuốc Long Châu 673",
+  "r": "located_in",
+  "o": "Đắk Lắk",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc long châu 673",
+   "located_in",
+   "đắk lắk"
+  ]
+ },
+ {
+  "s": "Nhà thuốc số 870",
+  "r": "located_in",
+  "o": "Sơn La",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc số 870",
+   "located_in",
+   "sơn la"
+  ]
+ },
+ {
+  "s": "Trường phổ thông liên cấp FPT Vinh",
+  "r": "located_in",
+  "o": "Nghệ An",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường phổ thông liên cấp fpt vinh",
+   "located_in",
+   "nghệ an"
+  ]
+ },
+ {
+  "s": "Tổ chức Giáo dục FPT",
+  "r": "located_in",
+  "o": "Việt Nam",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "tổ chức giáo dục fpt",
+   "located_in",
+   "việt nam"
+  ]
+ },
+ {
+  "s": "Nguyễn Ngọc Kiều Duy",
+  "r": "member_of",
+  "o": "Đại học FPT",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nguyễn ngọc kiều duy",
+   "member_of",
+   "đại học fpt"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "partner_of",
+  "o": "Mila",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "partner_of",
+   "mila"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "partner_of",
+  "o": "TCL",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt play",
+   "partner_of",
+   "tcl"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "partner_of",
+  "o": "Monomax",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt telecom",
+   "partner_of",
+   "monomax"
+  ]
+ },
+ {
+  "s": "F.Studio By FPT",
+  "r": "brand_of",
+  "o": "FPT Retail",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "f studio by fpt",
+   "brand_of",
+   "fpt retail"
+  ]
+ },
+ {
+  "s": "Intellinet Consulting",
+  "r": "located_in",
+  "o": "Mỹ",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "intellinet consulting",
+   "located_in",
+   "mỹ"
+  ]
+ },
+ {
+  "s": "Intertec International",
+  "r": "located_in",
+  "o": "châu Mỹ Latinh",
+  "title": "",
+  "decision": "n",
+  "reason": "wrong_content",
+  "bad_attr": "",
+  "key": [
+   "intertec international",
+   "located_in",
+   "châu mỹ latinh"
+  ]
+ },
+ {
+  "s": "Tổ hợp giáo dục FPT UniSchool Hà Nam",
+  "r": "located_in",
+  "o": "Hà Nam",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "tổ hợp giáo dục fpt unischool hà nam",
+   "located_in",
+   "hà nam"
+  ]
+ },
+ {
+  "s": "Đại học Công nghệ Swinburne",
+  "r": "located_in",
+  "o": "Australia",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "đại học công nghệ swinburne",
+   "located_in",
+   "australia"
+  ]
+ },
+ {
+  "s": "Trường THPT FPT Quy Nhơn",
+  "r": "located_in",
+  "o": "Quy Nhơn",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "trường thpt fpt quy nhơn",
+   "located_in",
+   "quy nhơn"
+  ]
+ },
+ {
+  "s": "nhà thuốc FPT Long Châu tại thị trấn Di Linh",
+  "r": "located_in",
+  "o": "thị trấn Di Linh",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "nhà thuốc fpt long châu tại thị trấn di linh",
+   "located_in",
+   "thị trấn di linh"
+  ]
+ },
+ {
+  "s": "FPT Long Châu",
+  "r": "located_in",
+  "o": "Quận 11",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt long châu",
+   "located_in",
+   "quận 11"
+  ]
+ },
+ {
+  "s": "FPT Software (xuất khẩu phần mềm)",
+  "r": "located_in",
+  "o": "Hanoi",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt software",
+   "located_in",
+   "hanoi"
+  ]
+ },
+ {
+  "s": "FPT Software (xuất khẩu phần mềm)",
+  "r": "located_in",
+  "o": "Vietnam",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "fpt software",
+   "located_in",
+   "vietnam"
+  ]
+ },
+ {
+  "s": "Công ty CP Bán lẻ Kỹ thuật số FPT (FPT Shop)",
+  "r": "organizes",
+  "o": "Đại hội đồng cổ đông năm 2020",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "bán lẻ kỹ thuật số fpt",
+   "organizes",
+   "đại hội đồng cổ đông năm 2020"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "participates_in",
+  "o": "Lead the Speed - Dẫn đầu tốc độ",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt telecom",
+   "participates_in",
+   "lead the speed dẫn đầu tốc độ"
+  ]
+ },
+ {
+  "s": "Vietnam Airlines",
+  "r": "partner_of",
+  "o": "FPT Telecom",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "vietnam airlines",
+   "partner_of",
+   "fpt telecom"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "partner_of",
+  "o": "Jasmine International",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt telecom",
+   "partner_of",
+   "jasmine international"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "acquired",
+  "o": "RWE IT Slovakia",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "acquired",
+   "rwe it slovakia"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "acquired",
+  "o": "Intellinet Consulting",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "acquired",
+   "intellinet consulting"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "acquired",
+  "o": "Intertec International",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "acquired",
+   "intertec international"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "invests_in",
+  "o": "Base.vn",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "invests_in",
+   "base vn"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "invests_in",
+  "o": "Intertec International",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "invests_in",
+   "intertec international"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "invests_in",
+  "o": "Cardinal Peak",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "invests_in",
+   "cardinal peak"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "invests_in",
+  "o": "Landing AI",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "invests_in",
+   "landing ai"
+  ]
+ },
+ {
+  "s": "FPT Retail",
+  "r": "located_in",
+  "o": "Thành phố Hồ Chí Minh",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt retail",
+   "located_in",
+   "thành phố hồ chí minh"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "owns",
+  "o": "Intellinet Consulting",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "owns",
+   "intellinet consulting"
+  ]
+ },
+ {
+  "s": "RWE IT Slovakia",
+  "r": "subsidiary_of",
+  "o": "Tập đoàn RWE",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "rwe it slovakia",
+   "subsidiary_of",
+   "rwe"
+  ]
+ },
+ {
+  "s": "FPT",
+  "r": "develops",
+  "o": "Tổ hợp giáo dục FPT UniSchool Hà Nam",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt",
+   "develops",
+   "tổ hợp giáo dục fpt unischool hà nam"
+  ]
+ },
+ {
+  "s": "Công ty CP Dược phẩm FPT Long Châu",
+  "r": "produces",
+  "o": "Tiêm Chủng Long Châu",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "dược phẩm fpt long châu",
+   "produces",
+   "tiêm chủng long châu"
+  ]
+ },
+ {
+  "s": "FPT Play",
+  "r": "produces",
+  "o": "FPT Play IQ",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt play",
+   "produces",
+   "fpt play iq"
+  ]
+ },
+ {
+  "s": "FPT Telecom",
+  "r": "produces",
+  "o": "SpeedX",
+  "title": "",
+  "decision": "y",
+  "reason": "",
+  "bad_attr": "",
+  "key": [
+   "fpt telecom",
+   "produces",
+   "speedx"
+  ]
+ },
+ {
+  "s": "Data Center",
+  "r": "located_in",
+  "o": "Hà Nội",
+  "title": "",
+  "decision": "n",
+  "reason": "duplicate",
+  "bad_attr": "",
+  "key": [
+   "data center",
+   "located_in",
+   "hà nội"
+  ]
+ }
+]

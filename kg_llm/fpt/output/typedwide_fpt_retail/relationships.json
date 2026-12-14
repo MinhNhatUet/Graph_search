@@ -1,0 +1,130 @@
+[
+ {
+  "start": "fpt retail",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (tiếng Anh: FPT Digital Retail Joint Stock Company), gọi tắt là FPT Retail được thành lập từ năm 2012 tại Việt Nam, là một thành viên của Tập đoàn FPT."
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "located_in",
+  "end": "việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT (tiếng Anh: FPT Digital Retail Joint Stock Company), gọi tắt là FPT Retail được thành lập từ năm 2012 tại Việt Nam, là một thành viên của Tập đoàn FPT."
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "owns",
+  "end": "fpt shop",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hiện nay, FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 630 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma."
+  }
+ },
+ {
+  "start": "dược phẩm fpt long châu",
+  "type": "subsidiary_of",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+   "unverified_attrs": [
+    "since"
+   ]
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "owns",
+  "end": "dược phẩm fpt long châu",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+   "share_pct": "75%"
+  }
+ },
+ {
+  "start": "dược phẩm fpt long châu",
+  "type": "founded_by",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Trong quý 3, FPT Retail đã thành lập công ty con là Dược phẩm FPT Long Châu với số vốn điều lệ 100 tỷ đồng, trong đó FPT Retail đóng góp 75% vốn điều lệ.",
+   "unverified_attrs": [
+    "date"
+   ]
+  }
+ },
+ {
+  "start": "bán lẻ kỹ thuật số fpt",
+  "type": "organizes",
+  "end": "đại hội đồng cổ đông năm 2020",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 28/5/2020, Công ty Bán lẻ Kỹ thuật số FPT tổ chức họp Đại hội đồng cổ đông năm 2020."
+  }
+ },
+ {
+  "start": "fpt shop",
+  "type": "brand_of",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma."
+  }
+ },
+ {
+  "start": "f studio by fpt",
+  "type": "brand_of",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma."
+  }
+ },
+ {
+  "start": "fpt pharma",
+  "type": "subsidiary_of",
+  "end": "fpt retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hiện FPT Retail đang sở hữu 2 chuỗi bán lẻ là FPT Shop và F.Studio By FPT với tổng số hơn 600 cửa hàng trên khắp 63 tỉnh thành và 1 công ty con là FPT Pharma."
+  }
+ },
+ {
+  "start": "fpt retail",
+  "type": "located_in",
+  "end": "thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Công ty đặt trụ sở chính tại 261 - 263 Khánh Hội, Phường 05, Quận 4, Thành phố Hồ Chí Minh."
+  }
+ }
+]

@@ -1,0 +1,35 @@
+{
+ "relations_in": 80,
+ "edges_out": 38,
+ "nodes_out": 34,
+ "edges_by_type": {
+  "holds_position": 13,
+  "invests_in": 9,
+  "partner_of": 3,
+  "subsidiary_of": 4,
+  "acquired": 3,
+  "founded_by": 3,
+  "located_in": 1,
+  "works_for": 1,
+  "owns": 1
+ },
+ "dropped": {
+  "clause_as_entity": 6,
+  "type_signature_violation:Organization-located_in-Person": 5,
+  "type_signature_violation:Organization-subsidiary_of-Person": 1,
+  "no_evidence_sentence": 11,
+  "direction_fixed_by_type_signature": 4,
+  "type_signature_violation:Organization-acquired-Person": 2,
+  "type_signature_violation:Organization-sponsors-Organization": 1,
+  "self_or_empty": 1,
+  "type_signature_violation:Person-located_in-Organization": 2,
+  "type_signature_violation:Person-partner_of-Organization": 1,
+  "type_signature_violation:Person-located_in-Location": 1,
+  "type_signature_violation:Person-part_of-Organization": 1,
+  "type_signature_violation:Organization-part_of-Organization": 3,
+  "type_signature_violation:Organization-located_in-Organization": 2,
+  "type_signature_violation:Organization-part_of-Person": 1,
+  "off_topic_not_within_2_hops_of_article_subject": 2
+ },
+ "top_unmapped_predicates": []
+}

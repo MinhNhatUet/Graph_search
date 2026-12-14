@@ -1,0 +1,80 @@
+[
+ {
+  "start": "viễn thông fpt",
+  "type": "owns",
+  "end": "fpt play",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển."
+  }
+ },
+ {
+  "start": "viễn thông fpt",
+  "type": "subsidiary_of",
+  "end": "fpt",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "FPT Play là dịch vụ truyền hình và nội dung số của Việt Nam do Công ty Cổ phần Viễn thông FPT (FPT Telecom) thuộc Tập đoàn FPT sở hữu và phát triển."
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "tiktok",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2022 Ngày 5 tháng 7, FPT Play chính thức ký kết biên bản ghi nhớ đối tác chiến lược cùng TikTok, đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam.",
+   "scope": "đẩy mạnh khai thác và quảng bá các nội dung chất lượng cao tại Việt Nam",
+   "unverified_attrs": [
+    "since"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "vpf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Cuối năm, FPT Play và VPF phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League.",
+   "scope": "phối hợp áp dụng công nghệ VAR tại giải bóng đá V.League",
+   "unverified_attrs": [
+    "since"
+   ]
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "đài tiếng nói nhân dân thành phố hồ chí minh",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ngày 10 tháng 7, FPT Play ký biên bản hợp tác chiến lược với Đài Tiếng nói Nhân dân Thành phố Hồ Chí Minh (VOH) nhằm đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục.",
+   "since": "Ngày 10 tháng 7",
+   "scope": "đưa các chương trình phát thanh do hai bên phối hợp sản xuất lên các nền tảng trực thuộc của cả hai trong 5 năm liên tục"
+  }
+ },
+ {
+  "start": "fpt play",
+  "type": "partner_of",
+  "end": "tcl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Từ năm 2019, FPT Play phối hợp cùng TCL đồng thực hiện chương trình \"Rạp phim trường em\" hướng đến đối tượng học sinh vùng sâu, vùng xa khu vực miền Trung Việt Nam.",
+   "scope": "đồng thực hiện chương trình \"Rạp phim trường em\" hướng đến đối tượng học sinh vùng sâu, vùng xa khu vực miền Trung Việt Nam",
+   "since": "2019"
+  }
+ }
+]

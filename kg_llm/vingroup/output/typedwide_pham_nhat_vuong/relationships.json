@@ -1,0 +1,559 @@
+[
+ {
+  "start": "phạm nhật vượng",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông là nhà sáng lập và Chủ tịch Hội đồng quản trị của Tập đoàn Vingroup, tập đoàn tư nhân đa ngành có vốn hóa lớn nhất Việt Nam.",
+   "title": "Chủ tịch Hội đồng quản trị"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "founded_by",
+  "end": "phạm nhật vượng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Ông là nhà sáng lập và Chủ tịch Hội đồng quản trị của Tập đoàn Vingroup, tập đoàn tư nhân đa ngành có vốn hóa lớn nhất Việt Nam."
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "related_to",
+  "end": "phạm nhật quang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Cha Phạm Nhật Vượng là Phạm Nhật Quang (bí danh: Phạm Dương), người xã Mai Phụ, tỉnh Hà Tĩnh, từng là một quân nhân phục vụ trong Không quân nhân dân Việt Nam.",
+   "kind": "cha-con"
+  }
+ },
+ {
+  "start": "phạm nhật quang",
+  "type": "works_for",
+  "end": "không quân nhân dân việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Cha Phạm Nhật Vượng là Phạm Nhật Quang (bí danh: Phạm Dương), người xã Mai Phụ, tỉnh Hà Tĩnh, từng là một quân nhân phục vụ trong Không quân nhân dân Việt Nam.",
+   "role": "quân nhân"
+  }
+ },
+ {
+  "start": "phạm nhật vũ",
+  "type": "holds_position",
+  "end": "an viên group",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Em trai ông là doanh nhân Phạm Nhật Vũ sinh năm 1970, cựu Chủ tịch An Viên Group.",
+   "title": "Chủ tịch"
+  }
+ },
+ {
+  "start": "mobifone",
+  "type": "acquired",
+  "end": "avg",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ông này bị khởi tố, bắt tạm giam năm 2019 về tội Đưa hối lộ trong thương vụ MobiFone mua 95% cổ phần AVG.",
+   "date": "2019"
+  }
+ },
+ {
+  "start": "mobifone",
+  "type": "owns",
+  "end": "avg",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Ông này bị khởi tố, bắt tạm giam năm 2019 về tội Đưa hối lộ trong thương vụ MobiFone mua 95% cổ phần AVG.",
+   "share_pct": "95%"
+  }
+ },
+ {
+  "start": "phạm thu hương",
+  "type": "holds_position",
+  "end": "gsm",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bà hiện giữ chức Chủ Tịch Công ty GSM và Phó Chủ tịch Hội đồng quản trị Tập đoàn Vingroup, đồng thời cũng được Forbes ghi nhận là một tỷ phú USD độc lập.",
+   "title": "Chủ Tịch"
+  }
+ },
+ {
+  "start": "phạm thu hương",
+  "type": "holds_position",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Bà hiện giữ chức Chủ Tịch Công ty GSM và Phó Chủ tịch Hội đồng quản trị Tập đoàn Vingroup, đồng thời cũng được Forbes ghi nhận là một tỷ phú USD độc lập.",
+   "title": "Phó Chủ tịch Hội đồng quản trị"
+  }
+ },
+ {
+  "start": "phạm nhật quân anh",
+  "type": "member_of",
+  "end": "vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiện Quân Anh đang là thành viên hội đồng quản trị VinFast và Tổng Giám Đốc VinMetal, còn Minh Hoàng đang là Phó Tổng Giám Đốc VSmart Future.",
+   "role": "thành viên hội đồng quản trị"
+  }
+ },
+ {
+  "start": "phạm nhật quân anh",
+  "type": "holds_position",
+  "end": "vinmetal",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Hiện Quân Anh đang là thành viên hội đồng quản trị VinFast và Tổng Giám Đốc VinMetal, còn Minh Hoàng đang là Phó Tổng Giám Đốc VSmart Future.",
+   "title": "Tổng Giám Đốc"
+  }
+ },
+ {
+  "start": "phạm nhật minh hoàng",
+  "type": "holds_position",
+  "end": "vsmart future",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Hiện Quân Anh đang là thành viên hội đồng quản trị VinFast và Tổng Giám Đốc VinMetal, còn Minh Hoàng đang là Phó Tổng Giám Đốc VSmart Future.",
+   "title": "Phó Tổng Giám Đốc"
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "related_to",
+  "end": "phạm thu hương",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 1993, Phạm Nhật Vượng tốt nghiệp Đại học MGRI-RSGPU và kết hôn với một người bạn cùng học đại học là bà Phạm Thu Hương.",
+   "kind": "vợ chồng"
+  }
+ },
+ {
+  "start": "thăng long",
+  "type": "founded_by",
+  "end": "phạm nhật vượng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vay mượn tiền từ bạn bè và người thân được 10,000 USD, ông và bà Hương mở một nhà hàng Việt Nam tên là Thăng Long, ở Kyiv, Ukraina."
+  }
+ },
+ {
+  "start": "thăng long",
+  "type": "located_in",
+  "end": "kyiv",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vay mượn tiền từ bạn bè và người thân được 10,000 USD, ông và bà Hương mở một nhà hàng Việt Nam tên là Thăng Long, ở Kyiv, Ukraina."
+  }
+ },
+ {
+  "start": "thăng long",
+  "type": "located_in",
+  "end": "ukraina",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Vay mượn tiền từ bạn bè và người thân được 10,000 USD, ông và bà Hương mở một nhà hàng Việt Nam tên là Thăng Long, ở Kyiv, Ukraina."
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "invests_in",
+  "end": "vinpearl",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2001, Phạm Nhật Vượng bắt đầu đầu tư về Việt Nam thông qua thương hiệu Vinpearl tại Nha Trang."
+  }
+ },
+ {
+  "start": "vinpearl",
+  "type": "located_in",
+  "end": "nha trang",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2001, Phạm Nhật Vượng bắt đầu đầu tư về Việt Nam thông qua thương hiệu Vinpearl tại Nha Trang."
+  }
+ },
+ {
+  "start": "vincom",
+  "type": "located_in",
+  "end": "hà nội",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2002, ông thành lập Vincom để phát triển bất động sản thương mại tại Hà Nội."
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vincom retail",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2024, Vingroup đã bán một phần lớn cổ phần tại Vincom Retail nhưng hệ thống trung tâm thương mại vẫn tiếp tục vận hành trên toàn quốc."
+  }
+ },
+ {
+  "start": "pvf",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 12 năm 2008, Vingroup thành lập Quỹ đào tạo bóng đá trẻ PVF.",
+   "date": "tháng 12 năm 2008"
+  }
+ },
+ {
+  "start": "pvf",
+  "type": "subsidiary_of",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2021, toàn bộ PVF được chuyển giao cho Tập đoàn Giáo dục Văn Lang, không còn thuộc Vingroup.",
+   "until": "Năm 2021"
+  }
+ },
+ {
+  "start": "giáo dục văn lang",
+  "type": "owns",
+  "end": "pvf",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2021, toàn bộ PVF được chuyển giao cho Tập đoàn Giáo dục Văn Lang, không còn thuộc Vingroup.",
+   "since": "Năm 2021"
+  }
+ },
+ {
+  "start": "vinmec",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2012, Vingroup ra mắt hệ thống y tế Vinmec theo mô hình phi lợi nhuận và đến năm 2020 đã vận hành nhiều bệnh viện trên toàn quốc, đồng thời bán một phần cổ phần cho quỹ GIC nhưng vẫn giữ quyền kiểm soát.",
+   "date": "Năm 2012"
+  }
+ },
+ {
+  "start": "gic",
+  "type": "invests_in",
+  "end": "vinmec",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2012, Vingroup ra mắt hệ thống y tế Vinmec theo mô hình phi lợi nhuận và đến năm 2020 đã vận hành nhiều bệnh viện trên toàn quốc, đồng thời bán một phần cổ phần cho quỹ GIC nhưng vẫn giữ quyền kiểm soát.",
+   "date": "năm 2020"
+  }
+ },
+ {
+  "start": "vingroup",
+  "type": "owns",
+  "end": "vinmec",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2012, Vingroup ra mắt hệ thống y tế Vinmec theo mô hình phi lợi nhuận và đến năm 2020 đã vận hành nhiều bệnh viện trên toàn quốc, đồng thời bán một phần cổ phần cho quỹ GIC nhưng vẫn giữ quyền kiểm soát."
+  }
+ },
+ {
+  "start": "vinschool",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2013, Vingroup thành lập Vinschool;",
+   "date": "Năm 2013"
+  }
+ },
+ {
+  "start": "vineco",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Một năm sau, Vingroup thành lập VinEco để phát triển nông nghiệp công nghệ cao và cung cấp thực phẩm cho hệ thống bán lẻ, và chuỗi siêu thị điện máy VinPro nhằm mở rộng sang lĩnh vực điện tử.",
+   "date": "Một năm sau"
+  }
+ },
+ {
+  "start": "vinpro",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Một năm sau, Vingroup thành lập VinEco để phát triển nông nghiệp công nghệ cao và cung cấp thực phẩm cho hệ thống bán lẻ, và chuỗi siêu thị điện máy VinPro nhằm mở rộng sang lĩnh vực điện tử.",
+   "date": "Một năm sau"
+  }
+ },
+ {
+  "start": "masan",
+  "type": "acquired",
+  "end": "vincommerce",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinCommerce và VinEco đều được chuyển nhượng cho Masan vào năm 2019, còn VinPro và Adayroi cũng đóng cửa vào cuối năm đó, chính thức đánh dấu chấm hết cho VinGroup trong mảng bán lẻ.",
+   "date": "2019"
+  }
+ },
+ {
+  "start": "masan",
+  "type": "acquired",
+  "end": "vineco",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinCommerce và VinEco đều được chuyển nhượng cho Masan vào năm 2019, còn VinPro và Adayroi cũng đóng cửa vào cuối năm đó, chính thức đánh dấu chấm hết cho VinGroup trong mảng bán lẻ.",
+   "date": "2019"
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "invests_in",
+  "end": "vinfast",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Phạm Nhật Vượng tiếp tục rót vốn cá nhân hàng tỷ USD vào công ty, duy trì mục tiêu tăng trưởng toàn cầu của công ty.",
+   "amount": "hàng tỷ USD"
+  }
+ },
+ {
+  "start": "vinsmart",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2018, Vingroup thành lập VinSmart để sản xuất điện thoại và thiết bị điện tử, song chỉ ba năm sau, tập đoàn chấm dứt mảng này để tập trung cho VinFast.",
+   "date": "2018"
+  }
+ },
+ {
+  "start": "vinai",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinAI được thành lập năm 2019 với vai trò viện nghiên cứu trí tuệ nhân tạo của Vingroup.",
+   "date": "2019"
+  }
+ },
+ {
+  "start": "nvidia",
+  "type": "acquired",
+  "end": "vinbrain",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 12 năm 2024, NVIDIA mua lại công ty này, kết thúc giai đoạn thuộc Vingroup.",
+   "unverified_attrs": [
+    "date"
+   ]
+  }
+ },
+ {
+  "start": "vinuniversity",
+  "type": "partner_of",
+  "end": "đại học cornell",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đây là trường đại học tư thục không vì lợi nhuận, hợp tác chiến lược với các đại học Mỹ như Đại học Cornell và Đại học Pennsylvania, với tổng mức đầu tư được VinGroup cho là 9.300 tỉ đồng.",
+   "scope": "hợp tác chiến lược"
+  }
+ },
+ {
+  "start": "vinuniversity",
+  "type": "partner_of",
+  "end": "đại học pennsylvania",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Đây là trường đại học tư thục không vì lợi nhuận, hợp tác chiến lược với các đại học Mỹ như Đại học Cornell và Đại học Pennsylvania, với tổng mức đầu tư được VinGroup cho là 9.300 tỉ đồng.",
+   "scope": "hợp tác chiến lược"
+  }
+ },
+ {
+  "start": "gsm",
+  "type": "founded_by",
+  "end": "phạm nhật vượng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2023, Phạm Nhật Vượng thành lập GSM để vận hành taxi điện và cho thuê xe điện.",
+   "date": "2023"
+  }
+ },
+ {
+  "start": "vinspace",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "VinSpace được thành lập năm 2025 để tham gia lĩnh vực hàng không và vũ trụ.",
+   "date": "2025"
+  }
+ },
+ {
+  "start": "vinrobotics",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Tháng 11 năm 2024, Vingroup thành lập VinRobotics để nghiên cứu và phát triển robot công nghiệp và tự động hoá.",
+   "date": "Tháng 11 năm 2024"
+  }
+ },
+ {
+  "start": "vinmotion",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Đầu năm 2025, tập đoàn tiếp tục thành lập VinMotion nhằm phát triển robot đa năng, đặc biệt là robot hình người, và đến tháng 9 năm 2025 thành lập thêm VinDynamics để mở rộng hệ sinh thái robot.",
+   "date": "Đầu năm 2025"
+  }
+ },
+ {
+  "start": "vindynamics",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Đầu năm 2025, tập đoàn tiếp tục thành lập VinMotion nhằm phát triển robot đa năng, đặc biệt là robot hình người, và đến tháng 9 năm 2025 thành lập thêm VinDynamics để mở rộng hệ sinh thái robot.",
+   "date": "tháng 9 năm 2025"
+  }
+ },
+ {
+  "start": "quỹ thiện tâm",
+  "type": "founded_by",
+  "end": "phạm nhật vượng",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2006, Phạm Nhật Vượng cùng Vingroup thành lập Quỹ Thiện Tâm (Kind Heart Foundation), một tổ chức phi lợi nhuận hoạt động nhân đạo và từ thiện.",
+   "date": "2006"
+  }
+ },
+ {
+  "start": "quỹ thiện tâm",
+  "type": "founded_by",
+  "end": "vingroup",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2006, Phạm Nhật Vượng cùng Vingroup thành lập Quỹ Thiện Tâm (Kind Heart Foundation), một tổ chức phi lợi nhuận hoạt động nhân đạo và từ thiện.",
+   "date": "2006"
+  }
+ },
+ {
+  "start": "lê viết lam",
+  "type": "holds_position",
+  "end": "sun group",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "accepted",
+   "confidence": 0.7,
+   "evidence": "Năm 2002, những đơn thư tố cáo được gửi tới Hội người Việt nam tại Ukraina thu thập chữ ký của gần 4.000 tiểu thương tại khu chợ Barabacova, thành phố Kharkov trong đó tố cáo Phạm Nhật Vượng cùng Lê Viết Lam (chủ tịch tập đoàn Sun Group) mang danh nghĩa Chủ tịch Hội đồng hương Ukraina – Việt Nam và quản lý khu chợ Barabacova ăn chặn, bóc lột và cướp đoạt tài sản của hàng ngàn tiểu thương tại đây.",
+   "title": "chủ tịch tập đoàn Sun Group"
+  }
+ },
+ {
+  "start": "phạm nhật vượng",
+  "type": "holds_position",
+  "end": "hội đồng hương ukraina việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2002, những đơn thư tố cáo được gửi tới Hội người Việt nam tại Ukraina thu thập chữ ký của gần 4.000 tiểu thương tại khu chợ Barabacova, thành phố Kharkov trong đó tố cáo Phạm Nhật Vượng cùng Lê Viết Lam (chủ tịch tập đoàn Sun Group) mang danh nghĩa Chủ tịch Hội đồng hương Ukraina – Việt Nam và quản lý khu chợ Barabacova ăn chặn, bóc lột và cướp đoạt tài sản của hàng ngàn tiểu thương tại đây.",
+   "title": "Chủ tịch Hội đồng hương Ukraina – Việt Nam"
+  }
+ },
+ {
+  "start": "lê viết lam",
+  "type": "holds_position",
+  "end": "hội đồng hương ukraina việt nam",
+  "properties": {
+   "source": "kg-gen-typed",
+   "status": "candidate",
+   "confidence": 0.5,
+   "evidence": "Năm 2002, những đơn thư tố cáo được gửi tới Hội người Việt nam tại Ukraina thu thập chữ ký của gần 4.000 tiểu thương tại khu chợ Barabacova, thành phố Kharkov trong đó tố cáo Phạm Nhật Vượng cùng Lê Viết Lam (chủ tịch tập đoàn Sun Group) mang danh nghĩa Chủ tịch Hội đồng hương Ukraina – Việt Nam và quản lý khu chợ Barabacova ăn chặn, bóc lột và cướp đoạt tài sản của hàng ngàn tiểu thương tại đây.",
+   "title": "Chủ tịch Hội đồng hương Ukraina – Việt Nam"
+  }
+ }
+]

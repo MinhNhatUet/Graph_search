@@ -1,0 +1,286 @@
+[
+ {
+  "id": "phạm nhật vượng",
+  "name": "Phạm Nhật Vượng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vingroup",
+  "name": "Vingroup",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm nhật quang",
+  "name": "Phạm Nhật Quang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "không quân nhân dân việt nam",
+  "name": "Không quân nhân dân Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm nhật vũ",
+  "name": "Phạm Nhật Vũ",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "an viên group",
+  "name": "An Viên Group",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "mobifone",
+  "name": "MobiFone",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "avg",
+  "name": "AVG",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm thu hương",
+  "name": "Phạm Thu Hương",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "gsm",
+  "name": "Công ty GSM",
+  "aliases": [
+   "GSM"
+  ],
+  "attrs": {}
+ },
+ {
+  "id": "phạm nhật quân anh",
+  "name": "Phạm Nhật Quân Anh",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinfast",
+  "name": "VinFast",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmetal",
+  "name": "VinMetal",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "phạm nhật minh hoàng",
+  "name": "Phạm Nhật Minh Hoàng",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vsmart future",
+  "name": "VSmart Future",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "thăng long",
+  "name": "Thăng Long",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "kyiv",
+  "name": "Kyiv",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "ukraina",
+  "name": "Ukraina",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpearl",
+  "name": "Vinpearl",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nha trang",
+  "name": "Nha Trang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom",
+  "name": "Vincom",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hà nội",
+  "name": "Hà Nội",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincom retail",
+  "name": "Vincom Retail",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "pvf",
+  "name": "PVF",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "giáo dục văn lang",
+  "name": "Tập đoàn Giáo dục Văn Lang",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmec",
+  "name": "Vinmec",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "gic",
+  "name": "GIC",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinschool",
+  "name": "Vinschool",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vineco",
+  "name": "VinEco",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinpro",
+  "name": "VinPro",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "masan",
+  "name": "Masan",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vincommerce",
+  "name": "VinCommerce",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinsmart",
+  "name": "VinSmart",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinai",
+  "name": "VinAI",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "nvidia",
+  "name": "NVIDIA",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinbrain",
+  "name": "VinBrain",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinuniversity",
+  "name": "VinUniversity",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học cornell",
+  "name": "Đại học Cornell",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "đại học pennsylvania",
+  "name": "Đại học Pennsylvania",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinspace",
+  "name": "VinSpace",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinrobotics",
+  "name": "VinRobotics",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vinmotion",
+  "name": "VinMotion",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "vindynamics",
+  "name": "VinDynamics",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "quỹ thiện tâm",
+  "name": "Quỹ Thiện Tâm",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "lê viết lam",
+  "name": "Lê Viết Lam",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "sun group",
+  "name": "Sun Group",
+  "aliases": [],
+  "attrs": {}
+ },
+ {
+  "id": "hội đồng hương ukraina việt nam",
+  "name": "Hội đồng hương Ukraina – Việt Nam",
+  "aliases": [],
+  "attrs": {}
+ }
+]
