@@ -1,84 +1,115 @@
-# Knowledge Graph POC: Đa miền Việt Nam (`branch_E`)
+# Vietnam Multi-Domain Knowledge Graph & Graph Search (`Graph_search`)
 
-Dựng **Knowledge Graph đa miền** (*Economy & Production*, *People & Lifestyle*, *Society & Events*) từ `data/branch_E.jsonl` bằng pipeline thuần luật (**0 LLM**), làm giàu địa điểm thực tế (POI Overture SQLite + CSV fuzzy), đối soát doanh nghiệp (MST) và danh mục hành chính Việt Nam trước/sau sáp nhập 2025 (63 tỉnh cũ → 34 tỉnh mới), sau đó phủ thêm lớp quan hệ ngữ nghĩa LLM (`kg-gen`) đã duyệt, nạp vào **Neo4j 5** và hỏi đáp tiếng Việt → Cypher không dùng LLM.
+Hệ thống xây dựng **Knowledge Graph đa miền Việt Nam** (*Economy & Production*, *People & Lifestyle*, *Society & Events*) bằng pipeline thuần luật (**0 LLM**), làm giàu địa điểm thực tế (POI Overture SQLite + CSV fuzzy), đối soát doanh nghiệp (MST) và danh mục hành chính Việt Nam trước/sau sáp nhập 2025 (63 tỉnh cũ → 34 tỉnh mới), kết hợp lớp phủ quan hệ ngữ nghĩa LLM (`kg-gen`) đã duyệt tay, nạp vào **Neo4j 5** và hỏi đáp **tiếng Việt → Cypher không dùng LLM**.
 
-> **Lưu ý về đánh giá:** Hiện lớp phủ LLM (`kg-gen`) mới hoàn tất và duyệt cho cụm **FPT** (104 cạnh `source="llm"`), cụm **Vingroup** đang triển khai. Ở phần Text2Cypher, các bộ câu hỏi đã dùng để tinh chỉnh luật không còn là tập giữ kín; con số khách quan nhất là lần chạy đầu của `t2c_multihop_holdout2.jsonl` (**91,7%** EA trên 12 câu đa bước).
+> **Lưu ý về đánh giá:** Lớp phủ LLM (`kg-gen`) hiện đã hoàn tất và duyệt cho cụm **FPT** (104 cạnh `source="llm"`), cụm **Vingroup** đang triển khai. Ở phần Text2Cypher, con số khách quan nhất trên tập giữ kín lần chạy đầu (`t2c_multihop_holdout2.jsonl`, 12 câu đa bước) đạt **91,7% EA**.
 
-## 1. Luồng xử lý
+---
+
+## 1. Kiến trúc & Luồng xử lý
+
+Dự án được tách thành các **module độc lập theo chức năng** (không import chéo giữa các module). Tài nguyên miền dùng chung nằm tại `shared/` và dữ liệu bàn giao giữa các bước đi qua `outputs/`:
 
 ```text
-data/branch_E.jsonl + POI (SQLite/CSV) + Danh mục hành chính 63→34 tỉnh + shared/
-  └─ build rule   kg_builder/src/kg_pipeline.py        (0 LLM) → outputs/rule_graph/ (283.957 node, 569.078 cạnh)
-      └─ phủ LLM  kg_builder/src/merge_llm_overlay.py  (+ kg_llm/fpt đã duyệt) → outputs/final_graph/ (284.012 node, 569.155 cạnh)
-          ├─ kiểm định  kg_builder/src/eval_consistency.py → outputs/final_graph/eval_report.json (0 vi phạm)
-          ├─ nạp        graph_db/src/neo4j_loader.py       → Neo4j 5.26 (bolt://127.0.0.1:7689)
-          ├─ benchmark  graph_db/src/query_runner.py       → 16 kịch bản Multi-hop (1–6 bước)
-          ├─ trực quan  visualization/src/make_viz.py      → outputs/viz/index.html
-          └─ hỏi đáp    text2cypher/src/text2cypher.py / t2c_ui.py (0 LLM) → Cypher tham số hóa + bảng & đồ thị (http://127.0.0.1:8765)
+data/ (raw inputs) + shared/ (ontology, gazetteer, seed)
+  │
+  ├─► [kg_builder]    Dựng KG thuần luật (0 LLM)      ──► outputs/rule_graph/   (283.957 node, 569.078 cạnh)
+  ├─► [kg_llm]        Trích xuất ngữ nghĩa (kg-gen)   ──► kg_llm/<cluster>/output/
+  ├─► [kg_builder]    Phủ lớp LLM + Kiểm định         ──► outputs/final_graph/  (284.012 node, 569.155 cạnh)
+  │
+  ├─► [graph_db]      Nạp Neo4j 5 & Benchmark 16 kịch bản Multi-hop (1–6 bước)
+  ├─► [text2cypher]   Hỏi đáp tiếng Việt → Cypher (0 LLM) + Web UI (http://127.0.0.1:8765)
+  └─► [visualization] Sinh giao diện xem đồ thị offline ──► outputs/viz/index.html
 ```
 
-Mỗi bước xuất kết quả JSON/JSONL rõ ràng vào `outputs/`; bản cuối đang nạp vào Neo4j nằm tại `outputs/final_graph/`. Chi tiết ontology và phạm vi truy vấn xem tại `docs/deliverables/`.
+---
 
-## 2. Tình trạng
+## 2. Cấu trúc thư mục
 
-Số đo trên bản cuối `outputs/final_graph/` (run `run-20261208-170520`, 08/12/2026):
+```text
+Graph_search/
+├── shared/                 # Tài nguyên miền dùng chung cho mọi module
+│   ├── ontology/           # Relationship Ontology v1.0 (ontology.json)
+│   ├── gazetteer/          # Danh mục hành chính VN 63→34 tỉnh (vn_admin/) & thương hiệu (brands.csv)
+│   └── seed/               # Dữ liệu hạt giống đã xác minh (verified_seed.json)
+│
+├── kg_builder/             # [Chức năng 1] Dựng KG thuần luật, phủ lớp LLM & kiểm định toàn vẹn
+│   ├── src/                # kg_pipeline.py, ner_*, vn_admin.py, entity_cleaner.py, merge_llm_overlay.py, eval_consistency.py
+│   ├── eval/               # scripts/ & datasets/ đánh giá luật làm sạch
+│   └── tests/              # Unit & integration tests
+│
+├── kg_llm/                 # [Chức năng 2] Mở rộng quan hệ ngữ nghĩa bằng LLM (kg-gen) & duyệt tay
+│   ├── kg-gen/             # Thư viện kg-gen (cài editable khi chạy trích xuất LLM)
+│   ├── fpt/                # Cụm FPT: src/, config/, tests/, output/
+│   └── vingroup/           # Cụm Vingroup: src/, config/, templates/ (review UI), tests/, output/, review/
+│
+├── graph_db/               # [Chức năng 3] Nạp Neo4j 5 & Benchmark truy vấn Multi-hop
+│   ├── src/                # neo4j_loader.py, query_runner.py
+│   └── queries/            # multi_hop_scenarios.cypher (16 kịch bản 1–6 bước)
+│
+├── text2cypher/            # [Chức năng 4] Hỏi đáp tiếng Việt → Cypher (0 LLM) & Web UI
+│   ├── src/                # text2cypher.py, t2c_ui.py
+│   ├── eval/               # scripts/t2c_eval.py, datasets/ (t2c_*.jsonl), reports/
+│   └── tests/              # Unit tests Text2Cypher
+│
+├── visualization/          # [Chức năng 5] Trình sinh đồ thị HTML offline độc lập
+│   ├── src/                # make_viz.py
+│   └── templates/          # viz_template.html
+│
+├── outputs/                # Kết quả giữa các bước (rule_graph/, final_graph/, viz/)
+├── docker/                 # Dockerfile chung cho các service Python
+├── docker-compose.yml      # Điều phối Neo4j 5, Text2Cypher Web UI & pipeline (build/ingest/evaluate)
+├── requirements.txt        # Thư viện Python cho pipeline chính
+└── docs/deliverables/      # Tài liệu đặc tả Ontology, Query Scope, Báo cáo đánh giá & Text2Cypher
+```
 
-| Bước | Trạng thái | Kết quả chính | Tài liệu / Báo cáo |
+> **Lưu ý về dữ liệu không push lên Git:** Thư mục `data/` (dữ liệu thô đầu vào) và các file export graph dung lượng lớn (`outputs/*/nodes.json`, `outputs/*/relationships.json`) được ignore trong `.gitignore`. Khi chạy thực tế, đặt dữ liệu đầu vào vào `data/` rồi chạy bước `build` (hoặc chép `nodes.json` & `relationships.json` vào `outputs/final_graph/`).
+
+---
+
+## 3. Kết quả hiện tại
+
+Số đo trên bản cuối `outputs/final_graph/` (run `run-20261208-170520`):
+
+| Hạng mục | Trạng thái | Kết quả chính | Báo cáo / Đầu ra |
 |---|---|---|---|
-| Pipeline rule (0 LLM) | xong | 283.957 node, 569.078 cạnh (`outputs/rule_graph/`); loại 14.723 thực thể nhiễu, làm giàu 12.294 POI SQLite + 1.358 doanh nghiệp (MST); độ phủ không gian 76,52% | `outputs/rule_graph/stats.json`, `05_Demo_and_Evaluation_Report.md` |
-| Lớp LLM `kg-gen` (FPT) | xong, đã duyệt tay | +73 node, +104 cạnh ngữ nghĩa (`source="llm"`), gộp 18 cặp node theo review, làm giàu Wikidata cho 2.615 node | `docs/kg_llm/09_quy_trinh_mo_rong_graph_fpt.md` |
-| Lớp LLM `kg-gen` (Vingroup) | đang làm | Pipeline trích xuất & giao diện duyệt (`kg_llm/vingroup/src/review_server.py`, `templates/review_ui.html`) | `kg_llm/vingroup/README.md` |
-| Kiểm định toàn vẹn | xong | **284.012 node**, **569.155 cạnh**; 0 invalid node, 0 dangling edge, 0 duplicate triple, 0 vi phạm ontology/cardinality/DAG | `outputs/final_graph/eval_report.json` |
-| Neo4j 5 & Benchmark Multi-hop | xong | Chạy Neo4j 5.26.0 Community qua Docker; nạp toàn bộ đồ thị trong ~179s; 16 kịch bản truy vấn 1–6 bước | `02_Graph_Query_Scope_Document.md`, `05_Demo_and_Evaluation_Report.md` |
-| Hỏi đáp Text2Cypher (0 LLM) | xong | Cây gắn kết + tìm đường trên `schema_triples.json`; lần chạy đầu `t2c_multihop_holdout2` đạt **91,7%** EA (sau sửa: 100% trên cả 5 bộ) | `kg_builder/README.md`, `Non-LLM Vietnamese Text2Cypher Approaches.txt` |
+| Pipeline rule (0 LLM) | Hoàn tất | 283.957 node, 569.078 cạnh; loại 14.723 thực thể nhiễu; làm giàu 12.294 POI SQLite + 1.358 doanh nghiệp (MST); độ phủ không gian 76,52% | `outputs/rule_graph/stats.json` |
+| Lớp LLM `kg-gen` (FPT) | Hoàn tất, đã duyệt | +73 node, +104 cạnh ngữ nghĩa (`source="llm"`), gộp 18 cặp node theo review, làm giàu Wikidata cho 2.615 node | `kg_llm/fpt/README.md` |
+| Lớp LLM `kg-gen` (Vingroup) | Đang triển khai | Pipeline trích xuất & giao diện web duyệt cạnh (`kg_llm/vingroup/src/review_server.py`) | `kg_llm/vingroup/README.md` |
+| Kiểm định toàn vẹn | Hoàn tất | **284.012 node**, **569.155 cạnh**; 0 invalid node, 0 dangling edge, 0 duplicate triple, 0 vi phạm ontology/cardinality/DAG | `outputs/final_graph/eval_report.json` |
+| Neo4j 5 & Multi-hop | Hoàn tất | Neo4j 5.26.0 Community (Docker); nạp toàn bộ đồ thị ~179s; 16 kịch bản truy vấn 1–6 bước | `docs/deliverables/02_Graph_Query_Scope_Document.md` |
+| Text2Cypher (0 LLM) | Hoàn tất | Cây gắn kết + tìm đường trên `schema_triples.json`; lần chạy đầu `t2c_multihop_holdout2` đạt **91,7% EA** (sau tinh chỉnh: 100% trên 5 bộ) | `text2cypher/eval/reports/` |
 
-**Việc còn mở:** hoàn tất duyệt và ghép lớp LLM cho cụm Vingroup; mở rộng tập kiểm thử giữ kín (holdout) độc lập cho Text2Cypher; bổ sung độ phủ tọa độ/địa chỉ cho các thực thể `Project` (39,25%) và `Event` (19,85%).
-
-## 3. Cấu trúc repo (tách theo chức năng)
-
-| Thư mục / File | Chức năng |
-|---|---|
-| `kg_builder/` | Dựng Knowledge Graph thuần luật (0 LLM), phủ lớp LLM đã duyệt và kiểm định toàn vẹn (`src/`, `eval/`, `tests/`) |
-| `kg_llm/` | Trích xuất quan hệ ngữ nghĩa bằng LLM (`kg-gen`), gồm thư viện `kg-gen/` và 2 cụm độc lập `fpt/`, `vingroup/` |
-| `graph_db/` | Nạp đồ thị vào Neo4j 5 (`src/neo4j_loader.py`) và chạy benchmark 16 kịch bản Multi-hop (`src/query_runner.py`, `queries/`) |
-| `text2cypher/` | Hệ thống hỏi đáp tiếng Việt → Cypher không dùng LLM (`src/text2cypher.py`), Web UI (`src/t2c_ui.py`), bộ đánh giá (`eval/`) và `tests/` |
-| `visualization/` | Trình sinh giao diện xem đồ thị offline (`src/make_viz.py`, `templates/viz_template.html`) |
-| `shared/` | Tài nguyên miền dùng chung cho mọi module: `ontology/ontology.json`, `gazetteer/` (hành chính VN + thương hiệu), `seed/` |
-| `outputs/` | Kết quả sinh ra giữa các bước: `rule_graph/` (bản rule), `final_graph/` (bản cuối nạp Neo4j), `viz/` (HTML đồ thị) |
-| `data/` | Dữ liệu thô đầu vào (ignored bởi Git): `branch_E.jsonl`, POI SQLite/CSV, danh mục 63→34 tỉnh |
-| `docker/` & `docker-compose.yml` | Đóng gói Docker (`docker/Dockerfile`) và điều phối Neo4j 5, Text2Cypher Web UI, pipeline (`build`, `ingest`, `evaluate`) |
-| `docs/` | Tài liệu bàn giao (`docs/deliverables/`, `docs/slide/`) và nhật ký nghiên cứu LLM (`docs/kg_llm/`) |
-| `archives/` | Lưu trữ file `.zip` và bản backup cũ (ignored bởi Git) |
+---
 
 ## 4. Cài đặt và chạy
 
 ### 4.1. Chạy nhanh bằng Docker Compose (Khuyến nghị)
-Yêu cầu **Docker** và **Docker Compose v2**. Chạy tại thư mục gốc của dự án:
+
+Yêu cầu **Docker** và **Docker Compose v2**, chạy tại thư mục gốc:
 
 ```bash
 # 1. Build image và khởi động Neo4j 5 + Text2Cypher Web UI
 docker compose up -d --build
 
-# 2. Nạp dữ liệu Knowledge Graph (kg_rule/export/) vào Neo4j (~3 phút cho 284k node / 569k cạnh)
+# 2. Nạp đồ thị từ outputs/final_graph/ vào Neo4j (~3 phút cho 284k node / 569k cạnh)
 docker compose --profile pipeline run --rm ingest
 
 # 3. (Tuỳ chọn) Chạy bộ benchmark 16 kịch bản Multi-hop trên Neo4j
 docker compose --profile pipeline run --rm evaluate
 
-# 4. (Tuỳ chọn) Build lại toàn bộ graph từ dữ liệu thô data/ + phủ lớp LLM
+# 4. (Tuỳ chọn) Build lại toàn bộ graph từ data/ + phủ lớp LLM
 docker compose --profile pipeline run --rm build
 ```
 
-Sau khi khởi động:
+Truy cập sau khi khởi động:
 - **Text2Cypher Web UI (hỏi đáp tiếng Việt → Cypher + bảng + đồ thị):** `http://127.0.0.1:8765`
 - **Neo4j Browser:** `http://127.0.0.1:7476` (mặc định: `neo4j` / `kgpassword`)
 - **Neo4j Bolt URI:** `bolt://127.0.0.1:7689`
 
-Tuỳ chỉnh cổng/tài khoản qua biến môi trường: `NEO4J_USER`, `NEO4J_PASSWORD`, `NEO4J_HTTP_PORT`, `NEO4J_BOLT_PORT`, `T2C_UI_PORT`.
-Dừng hệ thống: `docker compose down` (thêm `-v` nếu muốn xoá volume dữ liệu Neo4j `kg_poc_kg_poc_neo4j_data`).
+Tuỳ chỉnh cổng/tài khoản qua biến môi trường: `NEO4J_USER`, `NEO4J_PASSWORD`, `NEO4J_HTTP_PORT`, `NEO4J_BOLT_PORT`, `T2C_UI_PORT`. Dừng hệ thống: `docker compose down` (thêm `-v` để xoá volume dữ liệu Neo4j).
 
-### 4.2. Cài đặt môi trường Python (Chạy local không qua Docker)
-Yêu cầu **Python 3.10+**.
+### 4.2. Chạy local bằng Python (Python 3.10+)
 
 ```bash
 python -m venv .venv
@@ -90,16 +121,10 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Chạy pipeline, hỏi đáp Text2Cypher và kiểm thử (từ thư mục gốc dự án):
+Chạy từng chức năng từ thư mục gốc:
 
 ```bash
-# Kiểm thử đơn vị & tích hợp
-python -m unittest discover -s kg_builder/tests -v
-python -m unittest discover -s text2cypher/tests -v
-python -m unittest discover -s kg_llm/fpt/tests -v
-python -m unittest discover -s kg_llm/vingroup/tests -v
-
-# Build bản rule (0 LLM) → phủ lớp LLM đã duyệt → kiểm định toàn vẹn
+# 1. Build graph thuần luật → phủ lớp LLM → kiểm định toàn vẹn
 python kg_builder/src/kg_pipeline.py \
   --input-jsonl data/branch_E.jsonl \
   --poi-company-csv data/branch_E_with_poi_company_fuzzy_strict.csv \
@@ -110,41 +135,51 @@ python kg_builder/src/kg_pipeline.py \
 python kg_builder/src/merge_llm_overlay.py
 python kg_builder/src/eval_consistency.py
 
-# Nạp Neo4j & benchmark
+# 2. Nạp vào Neo4j & chạy benchmark Multi-hop
 python graph_db/src/neo4j_loader.py --wipe
 python graph_db/src/query_runner.py --neo4j
 
-# Hỏi đáp tiếng Việt → Cypher (yêu cầu Neo4j đang chạy ở cổng 7689)
+# 3. Hỏi đáp tiếng Việt → Cypher (CLI & Web UI)
 python text2cypher/src/text2cypher.py --run "Có bao nhiêu cửa hàng Highlands Coffee ở Hà Nội?"
 python text2cypher/src/t2c_ui.py                    # mở http://127.0.0.1:8765
 
-# Sinh trình xem đồ thị offline
-python visualization/src/make_viz.py
+# 4. Sinh trình xem đồ thị offline
+python visualization/src/make_viz.py                # xuất outputs/viz/index.html
 ```
 
-Cài thêm thư viện `kg-gen` nếu muốn chạy lại bước trích xuất LLM trong `kg_llm/` (tuỳ chọn):
+Chạy bộ kiểm thử đơn vị theo từng module:
+
+```bash
+(cd kg_builder && python -m unittest discover -s tests -v)
+(cd text2cypher && python -m unittest discover -s tests -v)
+(cd kg_llm/fpt && python -m unittest discover -s tests -v)
+(cd kg_llm/vingroup && python -m unittest discover -s tests -v)
+```
+
+Cài thêm `kg-gen` nếu muốn chạy trích xuất LLM trong `kg_llm/` (tuỳ chọn):
 
 ```bash
 pip install -e kg_llm/kg-gen
 cp kg_llm/kg-gen/.env.example kg_llm/kg-gen/.env   # điền API key vào .env
 ```
 
-Chi tiết lệnh cập nhật tăng trưởng (`--incremental-jsonl`), làm mới schema (`--refresh-schema`) và chấm điểm Text2Cypher xem tại `kg_builder/README.md`.
+---
 
-## 5. Tài liệu
+## 5. Tài liệu chi tiết
 
 | Tài liệu | Nội dung |
 |---|---|
-| `docs/deliverables/01_Graph_Ontology_Document.md` | Deliverable 1: Đặc tả Relationship Ontology v1.0 (11 loại Node, 30 loại Relationship, ma trận liên miền, ràng buộc DAG/Cardinality) |
-| `docs/deliverables/02_Graph_Query_Scope_Document.md` | Deliverable 2: Phạm vi truy vấn & 16 kịch bản Multi-hop (1–6 bước) kèm giới hạn hệ thống |
-| `docs/deliverables/05_Demo_and_Evaluation_Report.md` | Deliverable 5: Báo cáo Demo nạp Neo4j, benchmark Cypher Multi-hop, đánh giá chất lượng & lớp phủ LLM |
-| `docs/deliverables/Non-LLM Vietnamese Text2Cypher Approaches.txt` | Tài liệu nghiên cứu nền tảng cho hệ thống Text2Cypher tiếng Việt không dùng LLM (`text2cypher/src/text2cypher.py`) |
-| `docs/kg_llm/01`–`09_*.md` | Nhật ký nghiên cứu dữ liệu, phương pháp build graph, NER/relationship, đối soát hành chính và quy trình mở rộng `kg-gen` cụm FPT |
-| `kg_builder/README.md` | Hướng dẫn chi tiết pipeline rule, Text2Cypher, bảng điểm đánh giá và cập nhật tăng trưởng |
-| `kg_llm/fpt/README.md`, `kg_llm/vingroup/README.md` | Hướng dẫn chạy `kg-gen`, lọc/khử trùng lặp và duyệt cạnh cho từng cụm thực thể |
+| `docs/deliverables/01_Graph_Ontology_Document.md` | Đặc tả Relationship Ontology v1.0 (11 loại Node, 30 loại Relationship, ràng buộc DAG/Cardinality) |
+| `docs/deliverables/02_Graph_Query_Scope_Document.md` | Phạm vi truy vấn & 16 kịch bản Multi-hop (1–6 bước) kèm giới hạn hệ thống |
+| `docs/deliverables/05_Demo_and_Evaluation_Report.md` | Báo cáo Demo nạp Neo4j, benchmark Multi-hop, đánh giá chất lượng & lớp phủ LLM |
+| `docs/deliverables/Non-LLM Vietnamese Text2Cypher Approaches.txt` | Nền tảng thiết kế hệ thống Text2Cypher tiếng Việt không dùng LLM |
+| `kg_builder/README.md` | Chi tiết pipeline rule, cập nhật tăng trưởng (`--incremental-jsonl`) và bảng đánh giá |
+| `kg_llm/fpt/README.md`, `kg_llm/vingroup/README.md` | Hướng dẫn chạy `kg-gen`, lọc/khử trùng lặp và giao diện duyệt cạnh |
 
-## 6. Dữ liệu và bảo mật
-- Toàn bộ pipeline chính (`kg_builder/`, `graph_db/`, `text2cypher/`, `visualization/`) vận hành **100% nội bộ (on-premise, 0 LLM)**, không gửi câu hỏi hay dữ liệu đồ thị ra ngoài.
-- Dữ liệu trong `data/` và `outputs/` chứa tên cá nhân, thông tin doanh nghiệp (MST) và địa điểm thực tế — cần giữ kho lưu trữ ở chế độ private và không commit file dữ liệu thô lớn lên Git công khai.
-- Chỉ nhánh mở rộng tùy chọn `kg_llm/` mới gọi API LLM bên ngoài (khi chạy `kg-gen`) và truy vấn Wikidata công khai; khóa API chỉ lưu trong `kg_llm/kg-gen/.env` (đã ignore), không đưa vào mã nguồn hay log.
-- Mọi cạnh sinh từ LLM (`source="llm"`) đều gắn trạng thái kiểm soát, đi qua bước duyệt tay và kiểm định `OntologyValidator` trước khi ghép vào đồ thị chính.
+---
+
+## 6. Bảo mật & Dữ liệu
+
+- Toàn bộ luồng chính (`kg_builder/`, `graph_db/`, `text2cypher/`, `visualization/`) vận hành **100% nội bộ (on-premise, 0 LLM)**, không gửi câu hỏi hay dữ liệu đồ thị ra ngoài.
+- Dữ liệu thực tế trong `data/` và các file graph đầy đủ (`outputs/*/nodes.json`, `relationships.json`) không được commit lên Git.
+- Chỉ nhánh mở rộng tùy chọn `kg_llm/` gọi API LLM bên ngoài; khóa API lưu trong `kg_llm/kg-gen/.env` (đã ignore). Mọi cạnh LLM đều đi qua duyệt tay và `OntologyValidator` trước khi ghép vào đồ thị chính.
